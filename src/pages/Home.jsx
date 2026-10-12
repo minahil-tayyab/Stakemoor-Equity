@@ -6,6 +6,9 @@ import RiskBox from '../components/RiskBox';
 import FloatingIcons from '../components/FloatingIcons';
 import LiveTicker from '../components/LiveTicker';
 import LiveDashboard from '../components/LiveDashboard';
+import sarahPhoto from '../assets/testimonials/sarah.jpg';
+import jamesPhoto from '../assets/testimonials/james.jpg';
+import priyaPhoto from '../assets/testimonials/priya.jpg';
 
 const TRUST = [
   'Start from AU$250 - a small, sensible first step',
@@ -181,6 +184,27 @@ const SAFETY = [
   ['Secure accounts', 'Login protection keeps your account private.'],
   ['Clear terms', 'No hidden fees. Our terms, privacy policy and risk disclosure are easy to find.'],
   ['You stay in control', 'The AI suggests. You decide. Nothing is traded without your settings.'],
+];
+
+const TESTIMONIALS = [
+  {
+    photo: sarahPhoto,
+    quote: 'The signals are easy to follow and I never feel rushed into a trade. It just fits around my day.',
+    name: 'Sarah',
+    city: 'Melbourne, VIC',
+  },
+  {
+    photo: jamesPhoto,
+    quote: 'I had no trading experience at all. The account manager walked me through everything, and I started small.',
+    name: 'James',
+    city: 'Brisbane, QLD',
+  },
+  {
+    photo: priyaPhoto,
+    quote: 'I like that it runs in the browser and keeps me updated while I am at work. Withdrawals have been simple too.',
+    name: 'Priya',
+    city: 'Perth, WA',
+  },
 ];
 
 const FAQ = [
@@ -436,6 +460,31 @@ export default function Home() {
           <a href="#register" className="btn" style={{ marginTop: 6 }}>
             Open My Free Account
           </a>
+        </div>
+      </section>
+
+      {/* Testimonials */}
+      <section className="section section-alt">
+        <div className="container">
+          <h2>What Our Users Say</h2>
+          <div className="grid-3" style={{ marginTop: 22 }}>
+            {TESTIMONIALS.map((t) => (
+              <div className="card" key={t.name}>
+                <div className="t-head">
+                  <img className="tphoto" src={t.photo} alt={t.name} loading="lazy" width="128" height="128" />
+                  <div>
+                    <div className="tstars" aria-label="5 star rating">
+                      ★★★★★
+                    </div>
+                    <p className="tname">
+                      {t.name} <span className="tcity">, {t.city}</span>
+                    </p>
+                  </div>
+                </div>
+                <p className="tquote">“{t.quote}”</p>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 

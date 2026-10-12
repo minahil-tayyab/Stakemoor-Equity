@@ -459,6 +459,51 @@ strong {
   color: var(--accent-strong);
 }
 
+/* ----------------------------- Testimonials ------------------------------ */
+
+.t-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.tphoto {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(212, 169, 78, 0.55);
+  flex-shrink: 0;
+  background: var(--surface-2);
+}
+
+.tstars {
+  color: var(--accent);
+  letter-spacing: 3px;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.tquote {
+  font-size: 15px;
+  color: var(--muted);
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.tname {
+  font-weight: 600;
+  color: var(--text);
+  font-size: 14.5px;
+  margin-bottom: 0;
+}
+
+.tcity {
+  color: var(--faint);
+  font-weight: 400;
+}
+
 /* ------------------------------ CTA panel -------------------------------- */
 
 .cta-panel {
