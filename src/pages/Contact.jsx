@@ -13,9 +13,9 @@ const OPTIONS = [
         <path d="M7 6l5 3 5-3" />
       </svg>
     ),
-    title: 'Phone',
+    title: 'By phone',
     detail: <a href="tel:1800786456">1800 786 456</a>,
-    bestFor: 'Quick questions and account help',
+    bestFor: 'Fast answers and account assistance',
   },
   {
     icon: (
@@ -24,9 +24,9 @@ const OPTIONS = [
         <path d="M3 7l9 6 9-6" />
       </svg>
     ),
-    title: 'Email',
+    title: 'By email',
     detail: <a href="mailto:support@stakemoorequity-au.net">support@stakemoorequity-au.net</a>,
-    bestFor: 'Documents and detailed questions',
+    bestFor: 'Documents and more detailed enquiries',
   },
   {
     icon: (
@@ -35,9 +35,9 @@ const OPTIONS = [
         <path d="M8 11h.01M12 11h.01M16 11h.01" />
       </svg>
     ),
-    title: 'Live chat',
-    detail: 'Available in your dashboard',
-    bestFor: 'Fast answers while you trade',
+    title: 'Online chat',
+    detail: 'Found in your dashboard',
+    bestFor: 'Quick replies while you trade',
   },
   {
     icon: (
@@ -46,9 +46,9 @@ const OPTIONS = [
         <path d="M3 10h18M8 3v4M16 3v4" />
       </svg>
     ),
-    title: 'Callback request',
-    detail: 'Form below',
-    bestFor: 'New users who want a guided start',
+    title: 'Request a callback',
+    detail: 'Use the form below',
+    bestFor: 'New users looking for a guided introduction',
   },
   {
     icon: (
@@ -57,9 +57,9 @@ const OPTIONS = [
         <circle cx="12" cy="10" r="2.5" />
       </svg>
     ),
-    title: 'Registered address',
+    title: 'Registered office',
     detail: 'Level 12, 123 Collins Street, Melbourne VIC 3000, ABN 51 234 567 890',
-    bestFor: 'Formal letters',
+    bestFor: 'For formal correspondence',
   },
 ];
 
@@ -71,8 +71,8 @@ const AFTER = [
         <path d="M3 7l9 6 9-6" />
       </svg>
     ),
-    title: 'We confirm',
-    text: 'We confirm your message by email straight away.',
+    title: 'We acknowledge',
+    text: 'You will receive an email confirming your message right away.',
   },
   {
     icon: (
@@ -81,8 +81,8 @@ const AFTER = [
         <path d="M7 6l5 3 5-3" />
       </svg>
     ),
-    title: 'We reply',
-    text: 'A team member replies within 1 business day for email, or calls you at your chosen time.',
+    title: 'We respond',
+    text: 'A team member responds to emails within 1 business day, or phones you at the time you selected.',
   },
   {
     icon: (
@@ -91,8 +91,8 @@ const AFTER = [
         <path d="M9 12l2 2 4-4" />
       </svg>
     ),
-    title: 'We solve it',
-    text: 'We solve it or guide you to the next step, with no pressure and no sales scripts.',
+    title: 'We resolve it',
+    text: 'We either fix the issue or point you to the next step, without pressure or sales scripts.',
   },
 ];
 
@@ -105,8 +105,8 @@ const SELF_HELP = [
         <path d="M12 17h.01" />
       </svg>
     ),
-    title: 'Sign-up and verification',
-    text: 'See our FAQ',
+    title: 'Registration and identity verification',
+    text: 'Read our FAQ',
     to: '/faq',
   },
   {
@@ -117,7 +117,7 @@ const SELF_HELP = [
         <path d="M4 9h16M8 17h8" />
       </svg>
     ),
-    title: 'How the platform works',
+    title: 'How the platform operates',
     text: 'See How It Works',
     to: '/how-it-works',
   },
@@ -128,23 +128,23 @@ const SELF_HELP = [
         <path d="M11 18h2" />
       </svg>
     ),
-    title: 'Using Stakemoor Equity on your phone',
-    text: 'See our FAQ',
+    title: 'Stakemoor Equity on your mobile phone',
+    text: 'Read our FAQ',
     to: '/faq',
   },
 ];
 
 const TRUST_CHANNELS = [
-  'Phone: 1800 786 456',
-  'Email: addresses ending in @stakemoorequity-au.net',
-  'Website: stakemoorequity-au.net',
+  'Telephone: 1800 786 456',
+  'Email: any address ending in @stakemoorequity-au.net',
+  'Official website: stakemoorequity-au.net',
 ];
 
 const NEVER_ASK = [
-  'Your password',
-  'Your bank PIN',
-  'Remote access to your device',
-  'Payment in gift cards or crypto to a personal wallet',
+  'Your account password',
+  'Your banking PIN',
+  'Remote access to your computer or device',
+  'Payment by gift card or crypto into a personal wallet',
 ];
 
 const COMPLAINTS = [
@@ -155,11 +155,11 @@ const COMPLAINTS = [
         <path d="M3 7l9 6 9-6" />
       </svg>
     ),
-    title: 'Contact us first',
+    title: 'Reach out to us first',
     text: (
       <>
-        Email <a href="mailto:support@stakemoorequity-au.net">support@stakemoorequity-au.net</a> with your account
-        details and what happened.
+        Send an email to <a href="mailto:support@stakemoorequity-au.net">support@stakemoorequity-au.net</a> including
+        your account details and a description of what took place.
       </>
     ),
   },
@@ -170,8 +170,8 @@ const COMPLAINTS = [
         <path d="M12 7v5l3 2" />
       </svg>
     ),
-    title: 'We respond',
-    text: 'We acknowledge your complaint within 1 business day and aim to resolve it within 30 days.',
+    title: 'We get back to you',
+    text: 'We confirm receipt of your complaint within 1 business day and aim to resolve matters within 30 days.',
   },
   {
     icon: (
@@ -180,30 +180,30 @@ const COMPLAINTS = [
         <path d="M9 12l2 2 4-4" />
       </svg>
     ),
-    title: 'Still not happy?',
-    text: 'Complaints about trading or funds held by our partner broker can go to the Australian Financial Complaints Authority (AFCA), a free, independent service: afca.org.au (AFCA member number 112233).',
+    title: 'Still dissatisfied?',
+    text: 'If your complaint concerns trading or funds held by our partner broker, you may take it to the Australian Financial Complaints Authority (AFCA), a free and independent service: afca.org.au (AFCA member number 112233).',
   },
 ];
 
 const FAQ = [
   [
-    'What is the Stakemoor Equity phone number?',
-    <p key="a">You can call our Australian support team on 1800 786 456 during Mon–Fri, 9am–6pm AEST.</p>,
+    'How can I phone Stakemoor Equity?',
+    <p key="a">Our Australian support team can be reached on 1800 786 456 from Mon–Fri, 9am–6pm AEST.</p>,
   ],
   [
-    'How fast does Stakemoor Equity support reply?',
+    'How quickly does Stakemoor Equity support respond?',
     <p key="a">
-      Emails are answered within 1 business day. Callback requests are returned at the time you choose.
+      We answer emails within 1 business day. Callback requests are returned at whatever time you select.
     </p>,
   ],
   [
-    'Can I visit the Stakemoor Equity office?',
-    <p key="a">Visits are by appointment only. Please email <a href="mailto:support@stakemoorequity-au.net">support@stakemoorequity-au.net</a> to arrange one.</p>,
+    'Is it possible to visit the Stakemoor Equity office?',
+    <p key="a">Office visits are available by appointment only. To arrange one, please email <a href="mailto:support@stakemoorequity-au.net">support@stakemoorequity-au.net</a>.</p>,
   ],
   [
-    'How do I make a complaint about Stakemoor Equity?',
+    'What is the process for complaining about Stakemoor Equity?',
     <p key="a">
-      Email <a href="mailto:support@stakemoorequity-au.net">support@stakemoorequity-au.net</a>. If you’re not satisfied with our response, you can contact AFCA, Australia’s free and
+      Send an email to <a href="mailto:support@stakemoorequity-au.net">support@stakemoorequity-au.net</a>. Should our response not satisfy you, you can contact AFCA, Australia’s free and
       independent financial complaints service.
     </p>,
   ],
@@ -214,12 +214,12 @@ export default function Contact() {
     <>
       <Seo
         title="Contact Stakemoor Equity | Phone, Email and Australian Support Team"
-        description="Contact Stakemoor Equity's Australian support team by phone, email or callback request. Get help with sign-up, deposits, withdrawals or your account."
+        description="Contact Stakemoor Equity's Australian support team by phone, email or callback. Help with sign-up, deposits, withdrawals and accounts."
       />
 
       <PageHero
-        title="Contact Stakemoor Equity: Talk to a Real Person in Australia"
-        lead="Questions about getting started, your account or a withdrawal? Our Australian team is here to help. Pick the way that suits you best, and we'll get back to you fast."
+        title="Contact Stakemoor Equity: Speak with a Real Person in Australia"
+        lead="Do you have questions about getting started, your account or a withdrawal? Our Australian team is ready to assist. Choose whichever contact method suits you, and we will reply promptly."
         cta="Request a Callback"
         ctaHref="#register"
       />
@@ -227,7 +227,7 @@ export default function Contact() {
       {/* Contact options - full-width icon rows */}
       <section className="section">
         <div className="container">
-          <h2>Ways to Reach Us</h2>
+          <h2>How to Get in Touch</h2>
           <div style={{ marginTop: 22 }}>
             {OPTIONS.map((o) => (
               <div className="protect-row" key={o.title}>
@@ -241,7 +241,8 @@ export default function Contact() {
             ))}
           </div>
           <p style={{ marginTop: 18 }}>
-            Support hours: Mon–Fri, 9am–6pm AEST. Messages received after hours are answered the next business day.
+            Our support hours are Mon–Fri, 9am–6pm AEST. Anything received outside these hours is answered on the next
+            business day.
           </p>
         </div>
       </section>
@@ -251,10 +252,10 @@ export default function Contact() {
         <div className="container">
           <div className="cta-panel">
             <div>
-                            <h2>Request a Free Callback</h2>
+                            <h2>Arrange a Free Callback</h2>
               <p className="lead">
-                Prefer to talk it through? Leave your details and an account manager will call you at a time that suits
-                you.
+                Would you rather discuss things in person? Leave your details, and an account manager will phone you at
+                a time convenient for you.
               </p>
             </div>
             <RegistrationForm
@@ -270,7 +271,7 @@ export default function Contact() {
       {/* What happens next - icon cards */}
       <section className="section">
         <div className="container">
-          <h2>What Happens After You Contact Us</h2>
+          <h2>What to Expect After You Get in Touch</h2>
           <div className="grid-3" style={{ marginTop: 22 }}>
             {AFTER.map((a) => (
               <div className="card" key={a.title}>
@@ -286,8 +287,8 @@ export default function Contact() {
       {/* Self help - link cards */}
       <section className="section section-alt">
         <div className="container">
-          <h2>Need a Quick Answer?</h2>
-          <p className="lead">Many common questions are already answered here:</p>
+          <h2>Looking for a Fast Answer?</h2>
+          <p className="lead">Answers to many common questions are already available here:</p>
           <div className="grid-3" style={{ marginTop: 22 }}>
             {SELF_HELP.map((s) => (
               <Link className="card" to={s.to} key={s.title} style={{ color: 'var(--text)' }}>
@@ -305,22 +306,22 @@ export default function Contact() {
       {/* Verify us - trust channels vs never ask */}
       <section className="section">
         <div className="container">
-          <h2>How to Know It’s Really Stakemoor Equity</h2>
-          <p className="lead">Scammers sometimes pretend to be trusted companies. Our team will only contact you from:</p>
+          <h2>How to Confirm You Are Dealing with Stakemoor Equity</h2>
+          <p className="lead">Fraudsters sometimes pose as well-known companies. Our team will only ever contact you through:</p>
           <div className="grid-2" style={{ marginTop: 22 }}>
             <div className="card">
-              <h3>Only Trust These Channels</h3>
+              <h3>Trust Only These Channels</h3>
               <ul className="check-list" style={{ marginBottom: 0 }}>
                 {TRUST_CHANNELS.map((c) => (
                   <li key={c}>{c}</li>
                 ))}
               </ul>
               <p style={{ marginTop: 14, marginBottom: 0 }}>
-                If something feels wrong, hang up and call us back on our official number.
+                If anything feels off, end the call and ring us back on our official number.
               </p>
             </div>
             <div className="card redflag-card">
-              <h3>We Will Never Ask For</h3>
+              <h3>What We Will Never Request</h3>
               <ul className="cross-list" style={{ marginBottom: 0 }}>
                 {NEVER_ASK.map((n) => (
                   <li key={n}>{n}</li>
@@ -336,11 +337,11 @@ export default function Contact() {
               </svg>
             </span>
             <div>
-              <b>Report a Scam Using Our Name</b>
+              <b>Report a Scam That Uses Our Name</b>
               <span>
-                If someone contacts you pretending to be Stakemoor Equity, email{' '}
+                If someone contacts you claiming to be Stakemoor Equity, email{' '}
                 <a href="mailto:support@stakemoorequity-au.net">support@stakemoorequity-au.net</a> with “Scam report” in
-                the subject line. You can also report it to Scamwatch (scamwatch.gov.au) and contact your bank if you
+                the subject line. You can also report it to Scamwatch (scamwatch.gov.au), and contact your bank if you
                 have sent money.
               </span>
             </div>
@@ -351,8 +352,8 @@ export default function Contact() {
       {/* Complaints - connected flow */}
       <section className="section section-alt">
         <div className="container">
-          <h2>Making a Complaint</h2>
-          <p className="lead">We take every complaint seriously and aim to fix problems quickly and fairly.</p>
+          <h2>How to Make a Complaint</h2>
+          <p className="lead">Every complaint matters to us, and we aim to resolve issues promptly and fairly.</p>
           <div className="flow" style={{ marginTop: 22 }}>
             {COMPLAINTS.map((c) => (
               <div className="flow-step" key={c.title}>
@@ -371,10 +372,10 @@ export default function Contact() {
       <section className="section">
         <div className="container">
           <div className="mission-panel">
-                        <h2>New to Stakemoor Equity?</h2>
+                        <h2>Just Getting Started with Stakemoor Equity?</h2>
             <p className="mission-statement" style={{ fontSize: 17, color: 'var(--muted)' }}>
-              Registration is free and takes 2 minutes. Your account manager will call you to answer every question
-              before you invest a cent.
+              Signing up costs nothing and takes 2 minutes. Your account manager will phone you to answer any questions
+              before you invest a single cent.
             </p>
             <Link to="/" className="btn">
               Create My Free Account
@@ -386,7 +387,7 @@ export default function Contact() {
       {/* FAQ */}
       <section className="section section-alt">
         <div className="container">
-          <h2>Frequently Asked Questions</h2>
+          <h2>Common Questions, Answered</h2>
           <FaqList items={FAQ} />
           <RiskBox>
             Trading crypto, forex, shares and CFDs involves high risk and may not suit every investor. Most retail

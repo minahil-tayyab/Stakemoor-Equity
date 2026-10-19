@@ -7,63 +7,63 @@ import RiskBox from '../components/RiskBox';
 
 const STEPS = [
   {
-    title: 'Step 1: Learn the Basics',
+    title: 'Step 1: Get Comfortable with the Basics',
     text: (
       <>
-        Understand a few key terms first: signal, stop-loss, take-profit and leverage. Our{' '}
-        <Link to="/what-is-ai-trading">What Is AI Trading</Link> guide explains them in plain English.
+        Start by getting to know a handful of essential terms: signal, stop-loss, take-profit and leverage. Our{' '}
+        <Link to="/what-is-ai-trading">What Is AI Trading</Link> guide explains each one in everyday language.
       </>
     ),
   },
   {
-    title: 'Step 2: Decide How Much You Can Afford to Lose',
+    title: 'Step 2: Work Out What You Can Afford to Lose',
     text: (
       <>
-        Only trade money you could lose without it affecting your bills, savings or lifestyle. On Stakemoor Equity,
-        you can start with AU$250.
+        Only trade with money whose loss would not affect your bills, savings or lifestyle. With Stakemoor Equity, you
+        can begin with AU$250.
       </>
     ),
   },
   {
-    title: 'Step 3: Choose a Licensed, Transparent Platform',
+    title: 'Step 3: Pick a Platform That Is Licensed and Transparent',
     text: (
       <>
-        Check that the broker holds an Australian Financial Services Licence (AFSL) on the ASIC Professional Register,
-        and avoid anyone promising guaranteed profits.
+        Confirm that the broker holds an Australian Financial Services Licence (AFSL) on the ASIC Professional Register,
+        and steer clear of anyone promising guaranteed profits.
       </>
     ),
   },
   {
-    title: 'Step 4: Start in Signal Mode',
+    title: 'Step 4: Begin in Signal Mode',
     text: (
       <>
-        Let the AI suggest trades while you approve each one. You’ll learn how it thinks before handing over more
-        control.
+        Let the AI propose trades while you give the go-ahead for each one. You will see how it reaches decisions before
+        giving it more control.
       </>
     ),
   },
   {
-    title: 'Step 5: Set Your Risk Limits',
+    title: 'Step 5: Establish Your Risk Limits',
     text: (
       <>
-        Set a stop-loss on every trade, a daily loss limit and a small risk per trade. See our{' '}
+        Place a stop-loss on every trade, set a daily loss limit and keep the risk per trade small. Take a look at our{' '}
         <Link to="/risk-management-tools">Risk Management Tools</Link>.
       </>
     ),
   },
   {
-    title: 'Step 6: Pick 1–2 Markets',
+    title: 'Step 6: Focus on Just 1–2 Markets',
     text: (
       <>
-        Focus on markets you understand. Spreading across too many markets too soon makes it harder to learn.
+        Concentrate on markets you already understand. Trying to cover too many markets too early makes learning harder.
       </>
     ),
   },
   {
-    title: 'Step 7: Review Weekly, Then Adjust',
+    title: 'Step 7: Check In Each Week, Then Fine-Tune',
     text: (
       <>
-        Check your results once a week. Talk to your account manager before changing settings or switching to
+        Look over your results once a week. Speak with your account manager before altering settings or moving to
         Automated mode.
       </>
     ),
@@ -77,53 +77,53 @@ const MONEY = [
 ];
 
 const MARKETS = [
-  ['Major forex (AUD/USD)', 'Lower to medium', '24/5', 'Steady, lots of learning material'],
-  ['Gold (XAU/USD)', 'Medium', '~24/5', 'Popular, reacts to clear news events'],
-  ['Indices (ASX 200)', 'Medium', 'Market hours', 'Spread risk across many companies'],
-  ['Shares', 'Medium to high', 'Market hours', 'Watch out for earnings gaps'],
-  ['Crypto', 'High', '24/7', 'Big swings, start very small'],
+  ['Major forex (AUD/USD)', 'Low to moderate', '24/5', 'Steady, with plenty of learning resources'],
+  ['Gold (XAU/USD)', 'Moderate', '~24/5', 'Popular and responds to clear news events'],
+  ['Indices (ASX 200)', 'Moderate', 'During market hours', 'Spreads your risk across many companies'],
+  ['Shares', 'Moderate to high', 'During market hours', 'Keep an eye out for earnings gaps'],
+  ['Crypto', 'High', '24/7', 'Large swings, so begin very small'],
 ];
 
 const WEEK = [
-  ['Day 1', 'Register, verify your ID and meet your account manager'],
-  ['Day 2', 'Explore the dashboard and demo account'],
-  ['Day 3', 'Deposit, set your stop-loss, daily limit and risk per trade'],
-  ['Day 4', 'Turn on Signal mode for 1–2 markets'],
-  ['Day 5', 'Approve your first small trade and watch how it is managed'],
-  ['Day 6–7', 'Review every trade: why it opened, how it closed, what you learned'],
+  ['Day 1', 'Sign up, confirm your identity and get acquainted with your account manager'],
+  ['Day 2', 'Take a look around the dashboard and the demo account'],
+  ['Day 3', 'Make your deposit and set your stop-loss, daily limit and per-trade risk'],
+  ['Day 4', 'Switch on Signal mode for 1–2 markets'],
+  ['Day 5', 'Give the go-ahead to your first small trade and follow how it is handled'],
+  ['Day 6–7', 'Go through each trade: why it opened, how it closed and what you learned'],
 ];
 
 const FAQ = [
   [
-    'Can a complete beginner use AI trading?',
+    'Is AI trading suitable for a complete beginner?',
     <p key="a">
-      Yes. AI trading for beginners works best on platforms built for new traders, like Stakemoor Equity, with guided
-      setup, Signal mode and a dedicated account manager.
+      Yes. AI trading for beginners tends to work best on platforms designed for new traders, such as Stakemoor Equity,
+      where you get guided setup, Signal mode and a dedicated account manager.
     </p>,
   ],
   [
-    'What is the best AI trading platform for beginners in Australia?',
+    'Which AI trading platform suits beginners in Australia best?',
     <p key="a">
-      Look for an ASIC-licensed broker, a low minimum deposit, simple risk controls, real human support and honest,
-      no-guarantee marketing.
+      Look for a broker licensed by ASIC, a low minimum deposit, straightforward risk controls, genuine human support
+      and honest marketing that makes no promises about returns.
     </p>,
   ],
   [
-    'How much should a beginner invest?',
-    <p key="a">Only what you can afford to lose. Many beginners start with the AU$250 minimum and grow slowly.</p>,
+    'What amount should a beginner invest?',
+    <p key="a">Only an amount you are prepared to lose. A lot of beginners begin with the AU$250 minimum and build up gradually.</p>,
   ],
   [
-    'How long does it take to learn?',
+    'How much time does learning take?',
     <p key="a">
-      Most people understand the basics in a few weeks, but building good habits takes months. Review your trades
-      weekly.
+      Most people pick up the basics within a few weeks, though building sound habits takes months. Go over your trades
+      every week.
     </p>,
   ],
   [
-    'Should beginners use automated trading?',
+    'Is automated trading a good idea for beginners?',
     <p key="a">
-      Start with Signal mode so you learn how the AI works, then consider Automated mode once you’re comfortable with
-      your settings.
+      Begin with Signal mode to understand how the AI operates, then think about Automated mode once you feel confident
+      with your settings.
     </p>,
   ],
 ];
@@ -133,23 +133,24 @@ export default function Beginners() {
     <>
       <Seo
         title="AI Trading for Beginners: A 7-Step Guide for Australians (2026)"
-        description="New to AI trading? Learn how to start safely in 7 simple steps: how much money you need, which markets suit beginners, how to set risk limits and the mistakes to avoid."
+        description="New to AI trading? Learn how to start safely in 7 steps: how much money you need, which markets suit beginners, risk limits and mistakes to avoid."
       />
 
       <PageHero
-        title="AI Trading for Beginners: How to Start Safely in 7 Steps"
-        lead="You don't need a finance degree or coding skills to start trading with AI. But you do need a plan. This AI trading for beginners guide walks you through everything a beginner should know, from your first deposit to your first trade, without the hype."
+        title="AI Trading for Beginners: A Safe Way to Start in 7 Steps"
+        lead="A finance degree or coding skills are not required to begin trading with AI. What you do need is a plan. This guide for beginners covers everything you should know, from making your first deposit to placing your first trade, minus the hype."
         cta="Start Free - Register in 2 Minutes"
       />
 
       {/* Quick answer */}
       <section className="section">
         <div className="container">
-          <h2>Is AI Trading Good for Beginners?</h2>
+          <h2>Is AI Trading a Good Fit for Beginners?</h2>
           <p>
-            Yes, AI trading can be a good starting point for beginners because the AI does the heavy research and
-            follows rules without emotion. The key is to start small, use a stop-loss on every trade, approve trades
-            yourself at first, and choose a licensed platform. AI makes trading easier, but it does not remove risk.
+            Yes, AI trading can be a sensible place for beginners to start, because the AI handles the heavy research and
+            sticks to rules without letting emotion interfere. What matters is starting small, using a stop-loss on every
+            trade, approving trades yourself at the outset and picking a licensed platform. AI makes trading simpler, but
+            risk remains.
           </p>
         </div>
       </section>
@@ -157,7 +158,7 @@ export default function Beginners() {
       {/* Roadmap */}
       <section className="section section-alt">
         <div className="container">
-          <h2>Your 7-Step Roadmap to Start AI Trading</h2>
+          <h2>A 7-Step Roadmap for Getting Started with AI Trading</h2>
           <div className="grid-2">
             {STEPS.map((s) => (
               <div className="card" key={s.title}>
@@ -172,18 +173,18 @@ export default function Beginners() {
       {/* Money maths */}
       <section className="section">
         <div className="container">
-          <h2>How Much Money Do You Need to Start?</h2>
+          <h2>What Starting Amount Do You Need?</h2>
           <p>
-            You can start AI trading on Stakemoor Equity with AU$250. Many traders use the “1–2% rule”: never risk
-            more than 1–2% of your balance on one trade. Here is what that looks like:
+            You can begin AI trading on Stakemoor Equity with AU$250. A lot of traders apply the “1–2% rule”: never put
+            more than 1–2% of your balance at risk on a single trade. Here is how that works out:
           </p>
           <div className="table-wrap">
             <table>
               <thead>
                 <tr>
-                  <th>Account balance</th>
-                  <th>Risk per trade at 1%</th>
-                  <th>Risk per trade at 2%</th>
+                  <th>Balance in your account</th>
+                  <th>Risk on each trade at 1%</th>
+                  <th>Risk on each trade at 2%</th>
                 </tr>
               </thead>
               <tbody>
@@ -198,7 +199,8 @@ export default function Beginners() {
             </table>
           </div>
           <p>
-            Small risk per trade means a few losses in a row won’t wipe out your account, giving you time to learn.
+            Keeping risk per trade small means a run of losses will not clear out your account, which gives you time to
+            learn.
           </p>
         </div>
       </section>
@@ -206,15 +208,15 @@ export default function Beginners() {
       {/* Markets for beginners */}
       <section className="section section-alt">
         <div className="container">
-          <h2>Which Markets Suit Beginners?</h2>
+          <h2>Which Markets Are a Good Fit for Beginners?</h2>
           <div className="table-wrap">
             <table>
               <thead>
                 <tr>
                   <th>Market</th>
-                  <th>Volatility</th>
-                  <th>Hours</th>
-                  <th>Beginner notes</th>
+                  <th>Volatility level</th>
+                  <th>Trading hours</th>
+                  <th>Notes for beginners</th>
                 </tr>
               </thead>
               <tbody>
@@ -230,7 +232,7 @@ export default function Beginners() {
             </table>
           </div>
           <p style={{ marginTop: 18 }}>
-            Explore each market: <Link to="/ai-forex-trading">AI Forex Trading</Link> |{' '}
+            Take a closer look at each market: <Link to="/ai-forex-trading">AI Forex Trading</Link> |{' '}
             <Link to="/ai-gold-trading">AI Gold Trading</Link> |{' '}
             <Link to="/ai-stock-trading">AI Stock Trading</Link> |{' '}
             <Link to="/ai-crypto-trading">AI Crypto Trading</Link>
@@ -241,13 +243,13 @@ export default function Beginners() {
       {/* First week plan */}
       <section className="section">
         <div className="container">
-          <h2>Your First Week: A Simple Plan</h2>
+          <h2>A Simple Plan for Your First Week</h2>
           <div className="table-wrap">
             <table>
               <thead>
                 <tr>
                   <th>Day</th>
-                  <th>What to do</th>
+                  <th>Your task</th>
                 </tr>
               </thead>
               <tbody>
@@ -266,17 +268,17 @@ export default function Beginners() {
       {/* Mistakes */}
       <section className="section section-alt">
         <div className="container">
-          <h2>7 Beginner Mistakes to Avoid</h2>
+          <h2>7 Mistakes Beginners Should Avoid</h2>
           <ul className="cross-list">
-            <li>Trading money you can’t afford to lose.</li>
-            <li>Skipping the stop-loss “just this once”.</li>
-            <li>Using high leverage before you understand it.</li>
-            <li>Chasing losses by trading bigger to win it back.</li>
-            <li>Switching on full automation on day one.</li>
-            <li>Checking every five minutes and reacting emotionally.</li>
+            <li>Using money you cannot afford to lose.</li>
+            <li>Leaving out the stop-loss “just this once”.</li>
+            <li>Relying on high leverage before you grasp how it works.</li>
+            <li>Trying to recover losses by trading larger positions.</li>
+            <li>Turning on full automation from day one.</li>
+            <li>Watching every five minutes and letting emotions drive decisions.</li>
             <li>
-              Trusting “signal groups” or “AI bots” that promise guaranteed profits. ASIC has warned about these
-              repeatedly.
+              Putting faith in “signal groups” or “AI bots” that claim guaranteed profits. ASIC has issued repeated
+              warnings about them.
             </li>
           </ul>
         </div>
@@ -285,11 +287,11 @@ export default function Beginners() {
       {/* Expectations */}
       <section className="section">
         <div className="container">
-          <h2>Set Realistic Expectations</h2>
+          <h2>Keep Your Expectations Realistic</h2>
           <p>
-            Trading is risky, and ASIC research shows most retail clients lose money trading CFDs. AI can help you stay
-            disciplined and save time, but it can’t promise profits. Think of your first months as learning time.
-            Success early on means following your plan and protecting your balance, not making big gains.
+            Trading carries risk, and ASIC research shows that most retail clients lose money trading CFDs. AI can help
+            you remain disciplined and save time, but it cannot promise profits. Treat your first months as a learning
+            period. Early success means sticking to your plan and protecting your balance, not chasing large gains.
           </p>
         </div>
       </section>
@@ -297,14 +299,14 @@ export default function Beginners() {
       {/* Checklist */}
       <section className="section section-alt">
         <div className="container">
-          <h2>Beginner Checklist Before Your First Trade</h2>
+          <h2>Checklist for Beginners Before the First Trade</h2>
           <ul className="check-list">
-            <li>I’m only using money I can afford to lose</li>
-            <li>My broker holds an ASIC licence (AFSL)</li>
-            <li>I have a stop-loss set</li>
-            <li>I’m risking 1–2% or less per trade</li>
-            <li>I’ve set a daily loss limit</li>
-            <li>I know how to pause trading</li>
+            <li>I am using only money I can afford to lose</li>
+            <li>My broker has an ASIC licence (AFSL)</li>
+            <li>A stop-loss is in place</li>
+            <li>I am risking no more than 1–2% on each trade</li>
+            <li>A daily loss limit is set</li>
+            <li>I know where to pause trading</li>
           </ul>
         </div>
       </section>
@@ -314,10 +316,10 @@ export default function Beginners() {
         <div className="container">
           <div className="cta-panel">
             <div>
-                            <h2>Start Your AI Trading Journey Today</h2>
+                            <h2>Begin Your AI Trading Journey Today</h2>
               <p className="lead">
-                Create your free account in 2 minutes. Your account manager will help you set safe limits and place
-                your first trade with confidence.
+                Open your free account in 2 minutes. Your account manager will guide you in setting safe limits and
+                placing your first trade with confidence.
               </p>
             </div>
             <RegistrationForm compact />
@@ -328,7 +330,7 @@ export default function Beginners() {
       {/* FAQ */}
       <section className="section section-alt">
         <div className="container">
-          <h2>Frequently Asked Questions</h2>
+          <h2>Common Questions</h2>
           <FaqList items={FAQ} />
           <RiskBox>
             This guide is general information only and does not consider your objectives, financial situation or needs.

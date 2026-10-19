@@ -7,96 +7,97 @@ export default function TermsAndConditions() {
     <>
       <Seo
         title="Terms & Conditions | Stakemoor Equity Trading"
-        description="The terms and conditions for using the Stakemoor Equity website and AI trading platform."
+        description="Read the terms and conditions for using the Stakemoor Equity website and AI trading platform, including deposits and withdrawals."
       />
       <section className="section">
         <div className="container" style={{ maxWidth: 840 }}>
-                    <h1>Terms &amp; Conditions</h1>
+                    <h1>Terms &amp; Conditions of Use</h1>
           <p>Last updated: October 2026</p>
 
-          <h2 style={{ marginTop: 30 }}>1. Acceptance of Terms</h2>
+          <h2 style={{ marginTop: 30 }}>1. Agreeing to the Terms</h2>
           <p>
-            Using the {SITE.name} website ({SITE.domain}) and platform means you accept these Terms &amp; Conditions
-            in full. If any part of these terms is not acceptable to you, please do not use our services.
+            By accessing the {SITE.name} website ({SITE.domain}) and platform, you agree to be bound by these Terms
+            &amp; Conditions in their entirety. If you do not accept any part of these terms, you should not use our
+            services.
           </p>
 
-          <h2 style={{ marginTop: 30 }}>2. Eligibility</h2>
+          <h2 style={{ marginTop: 30 }}>2. Who Can Use the Platform</h2>
           <p>
-            To use this platform you must be at least 18 years old and reside in Australia. You must be legally able
-            to enter into binding contracts, and it is your responsibility to ensure that using the platform is lawful
-            where you live.
+            You must be aged 18 or over and live in Australia to use this platform. You must have the legal capacity to
+            enter into binding contracts, and you are responsible for confirming that your use of the platform is
+            lawful in the place where you live.
           </p>
 
-          <h2 style={{ marginTop: 30 }}>3. Account Registration</h2>
+          <h2 style={{ marginTop: 30 }}>3. Creating an Account</h2>
           <p>
-            When you create an account, you agree to provide accurate and complete information and to keep it current.
-            You are responsible for keeping your login credentials confidential and for all activity that takes place
-            under your account. Account verification under Australian AML/KYC rules requires a valid photo ID and
+            By creating an account, you agree to supply accurate and complete information and to keep it up to date.
+            You are responsible for maintaining the confidentiality of your login credentials and for every activity
+            carried out under your account. Verification under Australian AML/KYC rules requires a valid photo ID and
             proof of address.
           </p>
 
-          <h2 style={{ marginTop: 30 }}>4. Deposits and Withdrawals</h2>
+          <h2 style={{ marginTop: 30 }}>4. Paying In and Withdrawing Funds</h2>
           <p>
-            The minimum deposit is AU$250. Funds are held by our partner broker in your own trading account, not by{' '}
-            {SITE.name}. You can request a withdrawal from your dashboard at any time; withdrawals are paid back to
-            the same method you used to deposit, and additional verification may be required for security and
-            compliance.
+            The minimum deposit amount is AU$250. Your funds are held in your own trading account by our partner
+            broker, not by {SITE.name}. You may request a withdrawal from your dashboard at any time; withdrawals are
+            returned to the same method you used to make your deposit, and further verification may be required for
+            security and compliance purposes.
           </p>
 
-          <h2 style={{ marginTop: 30 }}>5. Trading and AI Signals</h2>
+          <h2 style={{ marginTop: 30 }}>5. Trading and AI-Generated Signals</h2>
           <p>
-            The platform provides AI-generated trade signals and automated trading tools as general information only.
-            Signals do not consider your personal objectives, financial situation or needs, and are not personal
-            financial advice. Trades are executed through a partner broker, and all trading decisions and their
-            outcomes remain your responsibility.
+            The platform offers AI-generated trade signals and automated trading tools purely as general information.
+            Signals do not take into account your personal objectives, financial situation or needs, and do not
+            constitute personal financial advice. Trades are carried out through a partner broker, and every trading
+            decision, together with its outcome, remains your responsibility.
           </p>
 
-          <h2 style={{ marginTop: 30 }}>6. Risk Acknowledgment</h2>
+          <h2 style={{ marginTop: 30 }}>6. Acknowledging the Risks</h2>
           <p>
-            Trading in financial markets carries substantial risk, up to and including the loss of your entire
-            deposit. You acknowledge that no AI system can guarantee profits, that past performance is no guide to
-            future results, and that you trade only with capital you can afford to lose. Please read our{' '}
-            <Link to="/risk-disclosure">Risk Disclosure</Link> in full before trading.
+            Trading in financial markets involves substantial risk, including the possible loss of your entire
+            deposit. You acknowledge that no AI system can guarantee profits, that past performance does not indicate
+            future results, and that you should trade only with capital you can afford to lose. Please read our{' '}
+            <Link to="/risk-disclosure">Risk Disclosure</Link> in full before you begin trading.
           </p>
 
-          <h2 style={{ marginTop: 30 }}>7. Fees</h2>
+          <h2 style={{ marginTop: 30 }}>7. Charges and Fees</h2>
           <p>
-            Registration is free. Trading costs, such as spreads, are charged by the broker and shown in your
-            dashboard before you trade. Any fee schedule may be updated from time to time, with changes published on
-            the platform.
+            Creating an account is free of charge. Trading costs, including spreads, are charged by the broker and
+            displayed in your dashboard before you trade. Fee schedules may be revised from time to time, and any
+            changes will be published on the platform.
           </p>
 
-          <h2 style={{ marginTop: 30 }}>8. Acceptable Use</h2>
-          <p>You agree not to:</p>
+          <h2 style={{ marginTop: 30 }}>8. Permitted Use</h2>
+          <p>You agree that you will not:</p>
           <ul className="cross-list">
-            <li>Use the platform for any unlawful purpose.</li>
-            <li>Attempt to gain unauthorised access to our systems or other users’ accounts.</li>
-            <li>Interfere with the operation of the platform.</li>
-            <li>Provide false or misleading information.</li>
+            <li>Use the platform for any illegal purpose.</li>
+            <li>Try to obtain unauthorised access to our systems or to other users’ accounts.</li>
+            <li>Disrupt the operation of the platform.</li>
+            <li>Submit information that is false or misleading.</li>
           </ul>
 
-          <h2 style={{ marginTop: 30 }}>9. Intellectual Property</h2>
+          <h2 style={{ marginTop: 30 }}>9. Ownership of Content</h2>
           <p>
-            All content on this website - text, graphics, logos and software - belongs to {SITE.name} or its licensors
-            and is protected by intellectual property laws. You may not reproduce or distribute it without our prior
-            written consent.
+            All content on this website, including text, graphics, logos and software, belongs to {SITE.name} or its
+            licensors and is protected by intellectual property laws. You may not copy or distribute it without our
+            prior written consent.
           </p>
 
-          <h2 style={{ marginTop: 30 }}>10. Limitation of Liability</h2>
+          <h2 style={{ marginTop: 30 }}>10. Limits on Our Liability</h2>
           <p>
-            To the fullest extent permitted by law, {SITE.name} is not liable for indirect, incidental or consequential
-            losses arising from your use of the platform, including trading losses. Nothing in these terms limits
-            rights you may have under the Australian Consumer Law.
+            To the maximum extent allowed by law, {SITE.name} accepts no liability for indirect, incidental or
+            consequential losses resulting from your use of the platform, including trading losses. Nothing in these
+            terms restricts any rights you may have under the Australian Consumer Law.
           </p>
 
-          <h2 style={{ marginTop: 30 }}>11. Changes to These Terms</h2>
+          <h2 style={{ marginTop: 30 }}>11. Updates to These Terms</h2>
           <p>
-            These Terms &amp; Conditions may be amended at any time. Continuing to use the platform after changes take
-            effect means you accept the revised terms.
+            We may amend these Terms &amp; Conditions at any time. If you continue to use the platform after changes
+            come into effect, you are deemed to accept the revised terms.
           </p>
 
           <p style={{ marginTop: 30 }}>
-            Questions about these terms? Contact us on our <Link to="/contact">Contact</Link> page.
+            If you have questions about these terms, you can reach us through our <Link to="/contact">Contact</Link> page.
           </p>
         </div>
       </section>

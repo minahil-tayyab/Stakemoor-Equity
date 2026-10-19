@@ -14,8 +14,8 @@ const WHY = [
         <path d="M12 7v5l3 2" />
       </svg>
     ),
-    title: 'Runs 24 Hours, 5 Days',
-    text: 'AI never needs a break.',
+    title: 'Runs 24 Hours, 5 Days a Week',
+    text: 'The AI never needs to pause.',
   },
   {
     icon: (
@@ -23,8 +23,8 @@ const WHY = [
         <path d="M13 2L4.5 13.5H11L9.5 22 19 9.5h-6.5z" />
       </svg>
     ),
-    title: 'News Moves Prices Fast',
-    text: 'RBA, US Fed and jobs data can shift a pair in seconds.',
+    title: 'News Can Shift Prices Quickly',
+    text: 'RBA and US Fed decisions, along with jobs data, can move a pair within seconds.',
   },
   {
     icon: (
@@ -32,8 +32,8 @@ const WHY = [
         <path d="M4 6h16M4 12h16M4 18h16" />
       </svg>
     ),
-    title: 'Many Pairs, Many Signals',
-    text: 'AI can track dozens of pairs at once.',
+    title: 'Dozens of Pairs, Plenty of Signals',
+    text: 'The AI can follow dozens of pairs simultaneously.',
   },
   {
     icon: (
@@ -42,68 +42,68 @@ const WHY = [
         <path d="M15 7h6v6" />
       </svg>
     ),
-    title: 'Small Moves Add Up',
-    text: 'AI reacts to price changes too quick for most people to catch.',
+    title: 'Little Moves Add Up Over Time',
+    text: 'The AI responds to price shifts that are too fast for most people to notice.',
   },
 ];
 
 const STATS = [
-  ['US$9.6T', 'Traded every day in forex (2025 BIS Triennial Survey)'],
-  ['US$201B', 'Daily turnover in Australia alone (RBA, 2025)'],
-  ['41%', 'Of AU turnover is AUD/USD (RBA, 2025)'],
-  ['Why it matters', 'That size and speed make forex a natural fit for AI.'],
+  ['US$9.6T', 'Daily forex trading volume (2025 BIS Triennial Survey)'],
+  ['US$201B', 'Daily turnover within Australia (RBA, 2025)'],
+  ['41%', 'Share of Australian turnover in AUD/USD (RBA, 2025)'],
+  ['Why this matters', 'Scale and speed like this make forex a natural home for AI.'],
 ];
 
 const FLOW = [
-  ['Tracks the economic calendar', 'RBA rate decisions, US Fed meetings, CPI and jobs reports.'],
-  ['Reads price action', 'Trends, support and resistance levels across every session.'],
-  ['Measures market mood', 'News headlines and risk-on or risk-off sentiment.'],
-  ['Applies your rules', 'Every trade must pass your stop-loss, take-profit and daily limits.'],
-  ['Acts or alerts', 'Trades automatically in Automated mode, or sends a signal in Signal mode.'],
+  ['Monitors the economic calendar', 'RBA rate calls, US Fed meetings, CPI figures and jobs reports.'],
+  ['Studies price action', 'Trends along with support and resistance levels in every session.'],
+  ['Assesses market mood', 'Headlines and whether sentiment is risk-on or risk-off.'],
+  ['Honours your rules', 'Each trade has to clear your stop-loss, take-profit and daily limits.'],
+  ['Acts or notifies you', 'Executes automatically in Automated mode, or issues a signal in Signal mode.'],
 ];
 
 const SESSIONS = [
-  ['Sydney', '8:00am - 5:00pm', 'Quieter start, AUD and NZD pairs active'],
-  ['Tokyo', '10:00am - 7:00pm', 'JPY pairs active, overlaps with Sydney'],
-  ['London', '6:00pm - 3:00am', 'Highest volatility of the day'],
-  ['New York', '11:00pm - 8:00am', 'Big US data releases, USD pairs move'],
+  ['Sydney', '8:00am - 5:00pm', 'A calm start, with AUD and NZD pairs trading'],
+  ['Tokyo', '10:00am - 7:00pm', 'JPY pairs are active and the session overlaps Sydney'],
+  ['London', '6:00pm - 3:00am', 'The most volatile part of the day'],
+  ['New York', '11:00pm - 8:00am', 'Major US data lands, and USD pairs react'],
 ];
 
 const PAIRS = [
-  ['AUD/USD', 'Australia’s most traded pair, tied to commodities and RBA policy'],
-  ['EUR/USD', 'The world’s most traded pair, deep liquidity'],
-  ['USD/JPY', 'Moves on interest rate gaps between the US and Japan'],
-  ['GBP/USD', 'Volatile and active during the London session'],
-  ['NZD/USD', 'Closely linked to AUD, active in the Sydney session'],
-  ['AUD/JPY', 'Popular “risk mood” pair in Asian hours'],
-  ['USD/CAD', 'Active in the New York session'],
+  ['AUD/USD', 'The most traded Australian pair, shaped by commodities and RBA policy'],
+  ['EUR/USD', 'The most heavily traded pair globally, with deep liquidity'],
+  ['USD/JPY', 'Driven by interest rate differences between the US and Japan'],
+  ['GBP/USD', 'Lively and very active through the London session'],
+  ['NZD/USD', 'Tied closely to AUD and busy during the Sydney session'],
+  ['AUD/JPY', 'A favoured “risk mood” pair during Asian hours'],
+  ['USD/CAD', 'Busy during the New York session'],
 ];
 
 const STRATEGIES = [
-  ['Trend following', 'Rides strong moves in one direction', 'Clear, steady trends'],
-  ['Breakout', 'Enters when price breaks a key level', 'Session opens, big news'],
-  ['Range trading', 'Buys near support, sells near resistance', 'Quiet, sideways markets'],
-  ['News / event trading', 'Reacts to data like CPI or rate decisions', 'High-impact news days'],
-  ['Carry analysis', 'Weighs interest rate differences between currencies', 'Longer-term positions'],
+  ['Following trends', 'Rides powerful moves in a single direction', 'Steady, clearly defined trends'],
+  ['Breakouts', 'Opens a position as price clears a key level', 'At session opens or on major news'],
+  ['Trading ranges', 'Purchases near support and sells near resistance', 'Calm, sideways conditions'],
+  ['Trading news and events', 'Responds to releases such as CPI or rate decisions', 'Days with high-impact news'],
+  ['Interest rate carry analysis', 'Considers the interest rate gap between currencies', 'Positions held for longer'],
 ];
 
 const LEVERAGE = [
-  ['Major currency pairs', '30:1'],
-  ['Minor pairs, gold, major indices', '20:1'],
-  ['Other commodities, minor indices', '10:1'],
+  ['Leading currency pairs', '30:1'],
+  ['Minor pairs, gold and major indices', '20:1'],
+  ['Other commodities and minor indices', '10:1'],
   ['Shares', '5:1'],
   ['Crypto', '2:1'],
 ];
 
 const RISKS = [
-  ['Leverage risk', 'Use low leverage, especially when starting out.'],
-  ['News spikes', 'Prices can jump on surprise data. Set a stop-loss on every trade.'],
-  ['Weekend gaps', 'Prices can open far from Friday’s close. Consider closing trades before the weekend.'],
-  ['No AI is perfect', 'Past results don’t guarantee future returns.'],
+  ['The risk of leverage', 'Keep leverage low, particularly in the beginning.'],
+  ['Sudden news spikes', 'Surprise data can send prices jumping. Put a stop-loss on every trade.'],
+  ['Gaps over the weekend', 'Markets can reopen well away from Friday’s closing level. Think about closing positions before the weekend.'],
+  ['No AI is flawless', 'Previous results are no promise of future returns.'],
   [
-    'Scams',
+    'Fraudulent schemes',
     <>
-      Avoid any “forex robot” that promises fixed or guaranteed profits. Learn how to spot fakes in our{' '}
+      Steer clear of any “forex robot” offering fixed or guaranteed profits. Find out how to recognise fakes in our{' '}
       <Link to="/review">Stakemoor Equity Review</Link>.
     </>,
   ],
@@ -111,40 +111,41 @@ const RISKS = [
 
 const FAQ = [
   [
-    'Does AI forex trading work?',
+    'Does AI forex trading actually work?',
     <p key="a">
-      AI can analyse more data, faster, and trade without emotion. That helps with discipline, but it can’t predict
-      every move. Losses still happen.
+      AI can examine more data, more quickly, and trade without emotion. That supports discipline, though it cannot
+      foresee every move. Losses still occur.
     </p>,
   ],
   [
-    'What is the best time to trade forex in Australia?',
+    'When is the best time for Australians to trade forex?',
     <p key="a">
-      The London and New York overlap, roughly 11pm to 3am AEST, is usually the busiest. Stakemoor Equity’s AI can
-      trade during these hours while you sleep.
+      The overlap between London and New York, roughly 11pm to 3am AEST, tends to be the busiest period. Stakemoor
+      Equity’s AI can trade through these hours while you sleep.
     </p>,
   ],
   [
-    'How much do I need to start forex trading with Stakemoor Equity?',
-    <p key="a">The minimum deposit is AU$250.</p>,
+    'What is the minimum needed to start forex trading with Stakemoor Equity?',
+    <p key="a">You need a minimum deposit of AU$250.</p>,
   ],
   [
-    'What leverage can I use in Australia?',
+    'Which leverage is available to me in Australia?',
     <p key="a">
-      ASIC limits retail leverage to 30:1 on major currency pairs and 20:1 on minor pairs.
+      For retail traders, ASIC caps leverage at 30:1 on major currency pairs and 20:1 on minor pairs.
     </p>,
   ],
   [
-    'Is a forex trading bot the same as AI trading?',
+    'Are forex trading bots the same thing as AI trading?',
     <p key="a">
-      Not quite. Many bots follow fixed rules. AI trading uses machine learning to adapt as market conditions change.
+      Not exactly. A lot of bots stick to fixed rules, whereas AI trading applies machine learning to adjust when
+      market conditions shift.
     </p>,
   ],
   [
-    'Do I pay tax on forex profits in Australia?',
+    'Are forex profits taxed in Australia?',
     <p key="a">
-      Generally, yes. Forex gains may be taxed as income or capital gains depending on your situation. Speak with a
-      registered tax agent.
+      In most cases, yes. Depending on your circumstances, forex gains may be taxed as income or as capital gains.
+      Talk to a registered tax agent.
     </p>,
   ],
 ];
@@ -154,17 +155,17 @@ export default function AIForexTrading() {
     <>
       <Seo
         title="AI Forex Trading in Australia | Trade AUD/USD 24/5 with Stakemoor Equity"
-        description="Trade AUD/USD, EUR/USD and more with an AI that watches every forex session, even while you sleep. Built-in risk limits and a low AU$250 start. Register free."
+        description="Trade AUD/USD, EUR/USD and more with an AI that watches every forex session while you sleep. Built-in risk limits and a low AU$250 start."
       />
 
       <PageHero
-        title="AI Forex Trading in Australia: Trade Currencies Smarter, Day and Night"
-        lead="The biggest forex moves often happen while Australia sleeps, when London and New York are open. Stakemoor Equity's AI watches every session, reads economic news in real time and trades currency pairs inside the limits you set. You wake up to results, not missed chances."
+        title="AI Forex Trading in Australia: Smarter Currency Trading, Day and Night"
+        lead="Some of the largest forex moves take place while Australia is asleep and London and New York are trading. Stakemoor Equity's AI monitors each session, follows economic news as it happens and trades currency pairs within the limits you choose. You wake up to results rather than opportunities you missed."
         bullets={[
-          'AUD/USD, EUR/USD, USD/JPY and more',
-          'Covers the London and New York sessions overnight',
-          'Start from AU$250',
-          'Stop-loss and daily limits on every trade',
+          'AUD/USD, EUR/USD, USD/JPY and others',
+          'Follows the London and New York sessions overnight',
+          'Begin from AU$250',
+          'A stop-loss and daily limits on every trade',
         ]}
         chips={[
           ['AUD/USD', '0.6582', '+0.12%', true],
@@ -177,23 +178,23 @@ export default function AIForexTrading() {
       {/* Definition */}
       <section className="section">
         <div className="container">
-          <h2>What Is AI Forex Trading?</h2>
+          <h2>AI Forex Trading Explained</h2>
           <div className="stat-quote" style={{ fontSize: 17 }}>
-            AI forex trading uses artificial intelligence to analyse currency markets and place or suggest trades. The
-            AI studies price charts, interest rates, economic data and news, then spots patterns in pairs like AUD/USD.
-            It can trade automatically or send you signals to approve.
+            AI forex trading applies artificial intelligence to study currency markets and either place trades or
+            suggest them. The AI examines price charts, interest rates, economic data and news, then detects patterns
+            in pairs such as AUD/USD. It can act automatically or send you signals for approval.
           </div>
         </div>
       </section>
 
-      {/* Why forex + AI — stats and icon cards */}
+      {/* Why forex + AI - stats and icon cards */}
       <section className="section section-alt">
         <div className="container">
-          <h2>Why the Forex Market Suits AI</h2>
+          <h2>Why Forex Is a Natural Fit for AI</h2>
           <p className="lead">
-            Forex is the largest financial market in the world, with about US$9.6 trillion traded every day, according
-            to the 2025 BIS Triennial Survey. In Australia alone, daily turnover hit US$201 billion, and AUD/USD made
-            up 41% of it (RBA, 2025).
+            Forex is the biggest financial market globally, with roughly US$9.6 trillion changing hands daily,
+            according to the 2025 BIS Triennial Survey. Within Australia, daily turnover reached US$201 billion, and
+            AUD/USD accounted for 41% of that total (RBA, 2025).
           </p>
           <div className="fact-grid" style={{ marginTop: 22 }}>
             {STATS.map(([v, l]) => (
@@ -217,12 +218,12 @@ export default function AIForexTrading() {
         </div>
       </section>
 
-      {/* How the AI trades — flow + live dashboard */}
+      {/* How the AI trades - flow + live dashboard */}
       <section className="section">
         <div className="container">
           <div className="split">
             <div>
-              <h2>How Stakemoor Equity’s AI Trades Forex</h2>
+              <h2>The Way Stakemoor Equity’s AI Trades Forex</h2>
               <div className="flow" style={{ marginTop: 22 }}>
                 {FLOW.map(([title, text]) => (
                   <div className="flow-step" key={title}>
@@ -248,13 +249,13 @@ export default function AIForexTrading() {
         </div>
       </section>
 
-      {/* AU market hours — fact cards */}
+      {/* AU market hours - fact cards */}
       <section className="section section-alt">
         <div className="container">
-          <h2>Forex Market Hours in Australia (AEST)</h2>
+          <h2>Australian Forex Market Hours (AEST)</h2>
           <p className="lead">
-            The forex market opens at about 8am AEST Monday and closes at about 8am AEST Saturday. Here is when each
-            session runs:
+            Forex trading begins around 8am AEST on Monday and wraps up around 8am AEST on Saturday. Below is the
+            schedule for each session:
           </p>
           <div className="fact-grid" style={{ marginTop: 22 }}>
             {SESSIONS.map(([s, h, w]) => (
@@ -268,17 +269,17 @@ export default function AIForexTrading() {
             ))}
           </div>
           <p style={{ marginTop: 18 }}>
-            The busiest window is 11pm to 3am AEST, when London and New York overlap. That is exactly when most
-            Australians are asleep, and when Stakemoor Equity’s AI keeps working. (Times shift slightly with daylight
-            saving.)
+            The busiest window is 11pm to 3am AEST, when London and New York overlap. That is precisely when most
+            Australians are asleep, and when Stakemoor Equity’s AI carries on working. (Times shift slightly with
+            daylight saving.)
           </p>
         </div>
       </section>
 
-      {/* Pairs — full-width rows */}
+      {/* Pairs - full-width rows */}
       <section className="section">
         <div className="container">
-          <h2>Currency Pairs You Can Trade</h2>
+          <h2>Currency Pairs Available to Trade</h2>
           <div style={{ marginTop: 22 }}>
             {PAIRS.map(([p, w]) => (
               <div className="protect-row" key={p}>
@@ -293,10 +294,10 @@ export default function AIForexTrading() {
         </div>
       </section>
 
-      {/* Strategies — rows with best-for notes */}
+      {/* Strategies - rows with best-for notes */}
       <section className="section section-alt">
         <div className="container">
-          <h2>Forex Strategies the AI Uses</h2>
+          <h2>Strategies the AI Applies to Forex</h2>
           <div style={{ marginTop: 22 }}>
             {STRATEGIES.map(([s, w, b]) => (
               <div className="protect-row" key={s}>
@@ -311,13 +312,13 @@ export default function AIForexTrading() {
         </div>
       </section>
 
-      {/* ASIC leverage — fact cards */}
+      {/* ASIC leverage - fact cards */}
       <section className="section">
         <div className="container">
-          <h2>Forex Leverage in Australia: ASIC Limits Explained</h2>
+          <h2>Leverage on Forex in Australia: Understanding ASIC Limits</h2>
           <p className="lead">
-            Leverage lets you control a bigger trade with a smaller deposit. It can grow profits, but it grows losses
-            just as fast. To protect retail traders, ASIC caps leverage on CFDs:
+            Leverage allows you to control a larger trade with a smaller deposit. It can amplify gains, yet it
+            magnifies losses just as quickly. To safeguard retail traders, ASIC sets leverage caps on CFDs:
           </p>
           <div className="fact-grid" style={{ marginTop: 22 }}>
             {LEVERAGE.slice(0, 4).map(([a, l]) => (
@@ -332,17 +333,17 @@ export default function AIForexTrading() {
             </div>
           </div>
           <p style={{ marginTop: 18 }}>
-            Retail clients of ASIC-licensed brokers also get negative balance protection, so you can’t lose more than
-            the money in your account. ASIC research shows most retail CFD clients lose money, which is why Stakemoor
-            Equity’s AI always works within strict risk limits.
+            Retail clients of ASIC-licensed brokers also receive negative balance protection, meaning you cannot lose
+            more than the funds in your account. ASIC research indicates that most retail CFD clients lose money, which is
+            why Stakemoor Equity’s AI operates within firm risk limits at all times.
           </p>
         </div>
       </section>
 
-      {/* Risks — full-width rows */}
+      {/* Risks - full-width rows */}
       <section className="section section-alt">
         <div className="container">
-          <h2>Risks of Trading Forex with AI (and How to Manage Them)</h2>
+          <h2>Forex AI Trading Risks (and How to Handle Them)</h2>
           <div style={{ marginTop: 22 }}>
             {RISKS.map(([title, text]) => (
               <div className="protect-row" key={title}>
@@ -365,12 +366,12 @@ export default function AIForexTrading() {
       {/* Legal */}
       <section className="section">
         <div className="container">
-          <h2>Is AI Forex Trading Legal in Australia?</h2>
+          <h2>Is It Legal to Trade Forex with AI in Australia?</h2>
           <p className="lead">
-            Yes. Australians can legally trade forex with AI tools. Forex brokers offering CFDs to Australians must
-            hold an Australian Financial Services Licence (AFSL) from ASIC. Stakemoor Equity’s trades are placed
-            through Vertex Markets, AFSL 412345. Always check a broker’s licence on the ASIC Professional Register
-            before you deposit.
+            Yes. Australians are free to trade forex using AI tools. Brokers that offer CFDs to Australian clients
+            need an Australian Financial Services Licence (AFSL) from ASIC. Stakemoor Equity’s trades go through Vertex
+            Markets, AFSL 412345. Before depositing, always confirm a broker’s licence on the ASIC Professional
+            Register.
           </p>
         </div>
       </section>
@@ -380,14 +381,14 @@ export default function AIForexTrading() {
         <div className="container">
           <div className="cta-panel">
             <div>
-              <h2>Start Trading Forex with AI in 3 Steps</h2>
+              <h2>Begin Trading Forex with AI in 3 Steps</h2>
               <ul className="check-list">
-                <li>Register free in 2 minutes.</li>
-                <li>Fund your account from AU$250.</li>
-                <li>Choose your pairs, set your limits and let the AI watch the markets for you.</li>
+                <li>Sign up free in 2 minutes.</li>
+                <li>Add funds from AU$250.</li>
+                <li>Select your pairs, define your limits and let the AI monitor the markets on your behalf.</li>
               </ul>
               <p>
-                Also explore: <Link to="/ai-crypto-trading">AI Crypto Trading</Link> |{' '}
+                You can also look at: <Link to="/ai-crypto-trading">AI Crypto Trading</Link> |{' '}
                 <Link to="/ai-gold-trading">AI Gold Trading</Link> |{' '}
                 <Link to="/why-invest">Why Invest with Stakemoor Equity</Link>
               </p>
@@ -400,7 +401,7 @@ export default function AIForexTrading() {
       {/* FAQ */}
       <section className="section">
         <div className="container">
-          <h2>Frequently Asked Questions</h2>
+          <h2>Common Questions About AI Forex Trading</h2>
           <FaqList items={FAQ} />
           <RiskBox>
             Forex and CFDs are complex products and come with a high risk of losing money rapidly due to leverage.

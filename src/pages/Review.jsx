@@ -5,14 +5,14 @@ import FaqList from '../components/FaqList';
 import RiskBox from '../components/RiskBox';
 
 const GLANCE = [
-  ['Platform type', 'Browser-based AI trading platform'],
-  ['Available in', 'Australia only'],
-  ['Minimum deposit', 'AU$250'],
-  ['Markets', 'Crypto, forex, stocks, commodities, indices'],
-  ['Trading modes', 'Automated mode and Signal mode'],
-  ['App needed?', 'No, it runs in any web browser'],
-  ['Support', 'Dedicated account manager'],
-  ['Registration fee', 'Free'],
+  ['Type of platform', 'AI trading platform accessed through a web browser'],
+  ['Where it is available', 'Australia only'],
+  ['Smallest deposit', 'AU$250'],
+  ['Markets offered', 'Crypto, forex, stocks, commodities, indices'],
+  ['Ways to trade', 'Automated mode and Signal mode'],
+  ['Is an app required?', 'No, it works in any web browser'],
+  ['Customer support', 'A dedicated account manager'],
+  ['Cost to register', 'Free'],
 ];
 
 const STEPS = [
@@ -23,8 +23,8 @@ const STEPS = [
         <path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5" />
       </svg>
     ),
-    title: 'Register for free',
-    text: 'Fill in a short form with your name, email and phone number.',
+    title: 'Sign up at no cost',
+    text: 'Complete a brief form with your name, email and phone number.',
   },
   {
     icon: (
@@ -33,8 +33,8 @@ const STEPS = [
         <path d="M7 6l5 3 5-3" />
       </svg>
     ),
-    title: 'Speak with your account manager',
-    text: 'A team member calls to explain the platform, check your goals and help with verification.',
+    title: 'Talk with your account manager',
+    text: 'A member of our team calls to explain how the platform works, discuss your goals and assist with verification.',
   },
   {
     icon: (
@@ -43,8 +43,8 @@ const STEPS = [
         <path d="M3 10h18M7 15h4" />
       </svg>
     ),
-    title: 'Fund your account',
-    text: 'Deposit a minimum of AU$250 with the partner broker.',
+    title: 'Add funds to your account',
+    text: 'Make a deposit of at least AU$250 with the partner broker.',
   },
   {
     icon: (
@@ -55,8 +55,8 @@ const STEPS = [
         <path d="M15 17.4H7a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3h11a3 3 0 0 1 3 3v3" />
       </svg>
     ),
-    title: 'Choose your mode and set limits',
-    text: 'Pick Automated or Signal mode. Set your stop-loss, take-profit and daily limits.',
+    title: 'Pick your mode and define limits',
+    text: 'Select Automated or Signal mode. Define your stop-loss, take-profit and daily limits.',
   },
   {
     icon: (
@@ -65,8 +65,8 @@ const STEPS = [
         <path d="M3 9h18M8 17h8" />
       </svg>
     ),
-    title: 'Track and adjust',
-    text: 'Watch every trade on your dashboard. Pause, change settings or request a withdrawal at any time.',
+    title: 'Monitor and fine-tune',
+    text: 'Follow every trade from your dashboard. You can pause, revise settings or ask for a withdrawal whenever you wish.',
   },
 ];
 
@@ -77,8 +77,8 @@ const FEATURES = [
         <path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z" />
       </svg>
     ),
-    title: '24/7 AI Market Scanning',
-    text: 'The AI keeps watching markets while you work or sleep, so you get alerts on moves you might miss.',
+    title: 'AI Market Scanning, 24/7',
+    text: 'The AI continues monitoring markets while you work or sleep, alerting you to movements you might otherwise miss.',
   },
   {
     icon: (
@@ -87,8 +87,8 @@ const FEATURES = [
         <path d="M15 7h6v6" />
       </svg>
     ),
-    title: 'Two Ways to Trade',
-    text: 'Automated mode suits busy people. Signal mode suits those who want to approve every trade.',
+    title: 'Two Trading Approaches',
+    text: 'Automated mode works well for busy people. Signal mode is for those who prefer to approve every trade.',
   },
   {
     icon: (
@@ -99,8 +99,8 @@ const FEATURES = [
         <path d="M15 17.4H7a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3h11a3 3 0 0 1 3 3v3" />
       </svg>
     ),
-    title: 'Risk Controls You Set',
-    text: 'Stop-loss, take-profit and daily limits keep the AI inside your comfort zone.',
+    title: 'Risk Limits Chosen by You',
+    text: 'Stop-loss, take-profit and daily limits keep the AI within boundaries you are comfortable with.',
   },
   {
     icon: (
@@ -109,8 +109,8 @@ const FEATURES = [
         <path d="M3.5 9h17M3.5 15h17M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18" />
       </svg>
     ),
-    title: 'No App Download',
-    text: 'Stakemoor Equity works on desktop, tablet and phone through your browser.',
+    title: 'Nothing to Download',
+    text: 'Stakemoor Equity runs on desktop, tablet and phone via your browser.',
   },
   {
     icon: (
@@ -121,8 +121,8 @@ const FEATURES = [
         <path d="M19 20v-2.5a3.5 3.5 0 0 0-3.5-3.5h-7A3.5 3.5 0 0 0 5 17.5V20" />
       </svg>
     ),
-    title: 'Human Support',
-    text: 'Every user gets a dedicated account manager for setup and questions.',
+    title: 'Support from Real People',
+    text: 'Each user receives a dedicated account manager for setup and any questions.',
   },
   {
     icon: (
@@ -131,58 +131,58 @@ const FEATURES = [
         <path d="M3 13l9 5 9-5" />
       </svg>
     ),
-    title: 'Multi-Market Access',
-    text: 'Crypto, forex, stocks, commodities and indices from one account.',
+    title: 'Access to Multiple Markets',
+    text: 'Crypto, forex, stocks, commodities and indices through a single account.',
   },
 ];
 
 const PROS_CONS = [
   [
-    'Free registration',
-    'Low AU$250 starting deposit',
-    'Automated and manual options',
-    'Beginner-friendly dashboard',
-    'Personal account manager',
+    'Registration at no cost',
+    'Starting deposit as low as AU$250',
+    'Both automated and manual trading options',
+    'Dashboard designed for beginners',
+    'Your own account manager',
   ],
   [
-    'Trading can lose money, even with AI',
-    'Australian users only',
-    'No native mobile app (browser only)',
-    'AI signals are not guaranteed to be right',
-    'Broker spreads/fees apply to trades',
+    'Trading can result in losses, even with AI',
+    'Available only to Australian users',
+    'No dedicated mobile app (browser only)',
+    'There is no guarantee that AI signals will be correct',
+    'Broker spreads and fees apply to each trade',
   ],
 ];
 
 const FEES = [
-  ['Registration', 'Free'],
-  ['Minimum deposit', 'AU$250'],
-  ['Trading costs', 'Standard broker spreads apply to each trade'],
-  ['Withdrawal fees', 'None'],
-  ['Withdrawal time', '1–3 business days'],
+  ['Sign-up', 'Free'],
+  ['Smallest deposit', 'AU$250'],
+  ['Cost of trading', 'Each trade is subject to standard broker spreads'],
+  ['Fees for withdrawals', 'None'],
+  ['Time to withdraw', '1–3 business days'],
 ];
 
 const CHECKS = [
-  'Funds are held by a broker, not Stakemoor Equity. Check the broker’s licence on the ASIC Professional Register: Vertex Markets, AFSL 412345.',
-  'No guaranteed profits. Any platform that promises guaranteed returns is a red flag. Stakemoor Equity does not.',
-  'Start small. You can begin with the AU$250 minimum and test a withdrawal before adding more.',
-  'Your data is encrypted with 256-bit SSL.',
-  'We will never ask for your passwords, bank PINs or remote access to your computer. If anyone does, hang up and contact us.',
+  'Your money is held by a broker, not by Stakemoor Equity. Confirm the broker’s licence on the ASIC Professional Register: Vertex Markets, AFSL 412345.',
+  'There are no guaranteed profits. Any platform offering guaranteed returns is a warning sign. Stakemoor Equity makes no such promise.',
+  'Begin modestly. You can start with the AU$250 minimum and try a withdrawal before putting in more.',
+  'Your information is protected with 256-bit SSL encryption.',
+  'We will never request your passwords, bank PINs or remote access to your computer. Should anyone do so, end the call and get in touch with us.',
 ];
 
 const RED_FLAGS = [
-  'A website address that is not stakemoorequity-au.net',
-  'Anyone promising guaranteed or fixed daily profits',
-  'Pressure to deposit more money quickly or “before the offer ends”',
-  'Requests for remote access to your computer (AnyDesk, TeamViewer)',
-  'Payment requests in gift cards or crypto to a personal wallet',
-  'A “Stakemoor Equity app” on the App Store or Google Play (we do not have one)',
+  'A web address other than stakemoorequity-au.net',
+  'Anyone offering guaranteed or fixed daily profits',
+  'Pressure to deposit more money fast or “before the offer closes”',
+  'Requests to remotely access your computer (AnyDesk, TeamViewer)',
+  'Requests to pay with gift cards or crypto into a personal wallet',
+  'Any “Stakemoor Equity app” in the App Store or Google Play (no such app exists)',
 ];
 
 const WHAT_TO_DO = [
-  ['Stop all contact', 'And do not send any money.'],
-  ['Contact your bank', 'Straight away if you have already paid.'],
-  ['Report it', 'To Scamwatch (scamwatch.gov.au) and ReportCyber (cyber.gov.au).'],
-  ['Let us know', 'At support@stakemoorequity-au.net so we can warn other users.'],
+  ['End all contact', 'And send no money.'],
+  ['Get in touch with your bank', 'Immediately, if you have already paid.'],
+  ['Report the incident', 'To Scamwatch (scamwatch.gov.au) and ReportCyber (cyber.gov.au).'],
+  ['Tell us about it', 'By emailing support@stakemoorequity-au.net so we can alert other users.'],
 ];
 
 const SIGNUP = [
@@ -193,8 +193,8 @@ const SIGNUP = [
         <path d="M5 9.5V20h14V9.5" />
       </svg>
     ),
-    title: 'Fill in the registration form',
-    text: 'Go to the Stakemoor Equity homepage and fill in the registration form.',
+    title: 'Complete the registration form',
+    text: 'Head to the Stakemoor Equity homepage and complete the sign-up form.',
   },
   {
     icon: (
@@ -203,8 +203,8 @@ const SIGNUP = [
         <path d="M7 6l5 3 5-3" />
       </svg>
     ),
-    title: 'Wait for your call',
-    text: 'Wait for a call from your account manager.',
+    title: 'Await your phone call',
+    text: 'Your account manager will give you a call.',
   },
   {
     icon: (
@@ -213,8 +213,8 @@ const SIGNUP = [
         <path d="M9 12l2 2 4-4" />
       </svg>
     ),
-    title: 'Verify and deposit',
-    text: 'Verify your identity and deposit AU$250 or more.',
+    title: 'Complete verification and deposit',
+    text: 'Confirm your identity and deposit at least AU$250.',
   },
   {
     icon: (
@@ -225,42 +225,42 @@ const SIGNUP = [
         <path d="M15 17.4H7a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3h11a3 3 0 0 1 3 3v3" />
       </svg>
     ),
-    title: 'Set limits and pick a mode',
-    text: 'Set your risk limits and pick a trading mode.',
+    title: 'Choose a mode and set limits',
+    text: 'Define your risk limits and select a trading mode.',
   },
 ];
 
 const FAQ = [
   [
-    'Is Stakemoor Equity scam?',
+    'Could Stakemoor Equity be a scam?',
     <p key="a">
-      Stakemoor Equity is a registered AI trading platform that works with a licensed partner broker Vertex Markets,
-      AFSL 412345. To stay safe, only use the official website, check the broker’s ASIC licence and never share
-      passwords or give remote access.
+      Stakemoor Equity is a registered AI trading platform working alongside a licensed partner broker, Vertex Markets,
+      AFSL 412345. To remain safe, use only the official website, verify the broker’s ASIC licence, and never share
+      your passwords or grant remote access.
     </p>,
   ],
   [
-    'Is Stakemoor Equity legit?',
+    'Is Stakemoor Equity trustworthy?',
     <p key="a">
-      Stakemoor Equity works with a partner broker that holds client funds. Check the broker’s ASIC licence and start
-      with a small deposit to test it yourself.
+      Stakemoor Equity works with a partner broker that holds client funds. Verify the broker’s ASIC licence and begin
+      with a modest deposit so you can test the platform for yourself.
     </p>,
   ],
   [
-    'How much do I need to start with Stakemoor Equity?',
-    <p key="a">The minimum deposit is AU$250. Registration is free.</p>,
+    'What amount do I need to begin using Stakemoor Equity?',
+    <p key="a">The smallest deposit is AU$250, and signing up costs nothing.</p>,
   ],
   [
-    'Can I withdraw my money from Stakemoor Equity?',
-    <p key="a">Yes. You can request a withdrawal from your dashboard at any time.</p>,
+    'Can I take my money out of Stakemoor Equity?',
+    <p key="a">Yes. A withdrawal request can be made from your dashboard whenever you choose.</p>,
   ],
   [
-    'Is Stakemoor Equity available outside Australia?',
-    <p key="a">No. Stakemoor Equity currently serves Australian users only.</p>,
+    'Can people outside Australia use Stakemoor Equity?',
+    <p key="a">No. At present, Stakemoor Equity serves Australian users exclusively.</p>,
   ],
   [
-    'Does Stakemoor Equity guarantee profits?',
-    <p key="a">No. AI helps with speed and analysis, but all trading carries risk of loss.</p>,
+    'Are profits guaranteed with Stakemoor Equity?',
+    <p key="a">No. AI assists with speed and analysis, yet every form of trading carries the risk of loss.</p>,
   ],
 ];
 
@@ -269,19 +269,19 @@ export default function Review() {
     <>
       <Seo
         title="Is Stakemoor Equity Scam or Legit? Honest Stakemoor Equity Review 2026"
-        description="Is Stakemoor Equity scam or legit? Read our honest Stakemoor Equity review: how it works, the AU$250 deposit, fees, pros and cons, and how to spot fake Stakemoor Equity sites."
+        description="Is Stakemoor Equity scam or legit? Read our honest review: how it works, the AU$250 deposit, fees, pros and cons, and how to spot fake sites."
       />
 
       <PageHero
-        title="Stakemoor Equity Review 2026: An Honest Look at the AI Trading Platform"
-        lead="Thinking about trying Stakemoor Equity? This page answers the questions most Australians ask before they sign up: what Stakemoor Equity is, how it works, what it costs, and how to check it is safe. We also share the downsides, because trading always carries risk and you deserve the full picture."
+        title="Stakemoor Equity Review 2026: A Candid Look at the AI Trading Platform"
+        lead="Considering Stakemoor Equity? This page addresses the questions most Australians have before registering: what Stakemoor Equity is, how it operates, what it costs and how to confirm it is secure. We also cover the drawbacks, since trading always carries risk and you deserve the complete picture."
         cta="Register Free with Stakemoor Equity"
       />
 
       {/* Quick summary - fact cards */}
       <section className="section">
         <div className="container">
-          <h2>Stakemoor Equity at a Glance</h2>
+          <h2>Stakemoor Equity: Key Facts</h2>
           <div className="fact-grid">
             {GLANCE.map(([label, value]) => (
               <div className="fact-card" key={label}>
@@ -290,7 +290,7 @@ export default function Review() {
               </div>
             ))}
             <div className="fact-card fact-wide">
-              <span className="fact-label">Broker partner</span>
+              <span className="fact-label">Partner broker</span>
               <span className="fact-value">Vertex Markets, AFSL 412345</span>
             </div>
           </div>
@@ -300,14 +300,14 @@ export default function Review() {
       {/* What is it */}
       <section className="section section-alt">
         <div className="container">
-          <h2>What Is Stakemoor Equity?</h2>
+          <h2>What Exactly Is Stakemoor Equity?</h2>
           <p className="lead">
-            Stakemoor Equity is an AI trading platform built for Australians. It uses machine learning to scan price
-            charts, market news and trends around the clock. It then turns that data into clear trade signals.
+            Stakemoor Equity is an AI trading platform created for Australians. Machine learning scans price charts,
+            market news and trends continuously, then converts that data into clear trade signals.
           </p>
           <p>
-            You can act on those signals yourself, or let the platform place trades automatically within limits you
-            set. Trades are placed through a partner broker, which holds your funds.
+            You may act on those signals personally, or allow the platform to place trades automatically within limits
+            you define. All trades go through a partner broker, which holds your funds.
           </p>
         </div>
       </section>
@@ -315,7 +315,7 @@ export default function Review() {
       {/* How it works - connected flow */}
       <section className="section">
         <div className="container">
-          <h2>How Does Stakemoor Equity Work?</h2>
+          <h2>How Does the Stakemoor Equity Platform Work?</h2>
           <div className="flow" style={{ marginTop: 22 }}>
             {STEPS.map((s) => (
               <div className="flow-step" key={s.title}>
@@ -333,7 +333,7 @@ export default function Review() {
       {/* Key features - icon cards */}
       <section className="section section-alt">
         <div className="container">
-          <h2>Key Features in This Stakemoor Equity Review</h2>
+          <h2>Important Features Covered in This Review</h2>
           <div className="grid-3" style={{ marginTop: 22 }}>
             {FEATURES.map((f) => (
               <div className="card" key={f.title}>
@@ -349,10 +349,10 @@ export default function Review() {
       {/* Pros and cons */}
       <section className="section">
         <div className="container">
-          <h2>Stakemoor Equity Pros and Cons</h2>
+          <h2>The Advantages and Drawbacks of Stakemoor Equity</h2>
           <div className="compare">
             <div className="card">
-              <h3>Pros</h3>
+              <h3>Advantages</h3>
               <ul className="check-list" style={{ marginBottom: 0 }}>
                 {PROS_CONS[0].map((p) => (
                   <li key={p}>{p}</li>
@@ -360,7 +360,7 @@ export default function Review() {
               </ul>
             </div>
             <div className="card">
-              <h3>Cons</h3>
+              <h3>Drawbacks</h3>
               <ul className="cross-list" style={{ marginBottom: 0 }}>
                 {PROS_CONS[1].map((c) => (
                   <li key={c}>{c}</li>
@@ -374,7 +374,7 @@ export default function Review() {
       {/* Fees - fact cards */}
       <section className="section section-alt">
         <div className="container">
-          <h2>Stakemoor Equity Fees and Minimum Deposit</h2>
+          <h2>Stakemoor Equity Costs and Smallest Deposit</h2>
           <div className="fact-grid">
             {FEES.slice(0, 4).map(([label, value]) => (
               <div className="fact-card" key={label}>
@@ -387,22 +387,22 @@ export default function Review() {
               <span className="fact-value">{FEES[4][1]}</span>
             </div>
           </div>
-          <p style={{ marginTop: 18 }}>Always read the broker’s fee schedule before you deposit.</p>
+          <p style={{ marginTop: 18 }}>Make a point of reading the broker’s fee schedule before making a deposit.</p>
         </div>
       </section>
 
       {/* Scam or legit - check card vs red flags */}
       <section className="section">
         <div className="container">
-          <h2>Is Stakemoor Equity Scam or Legit?</h2>
+          <h2>Is Stakemoor Equity Genuine or a Scam?</h2>
           <p className="lead">
-            Many people search “is Stakemoor Equity scam” before signing up, and for a good reason. Online trading has
-            many fake platforms, and checking before you deposit is smart. Instead of asking you to just trust us, here
-            is how Stakemoor Equity works and how you can check every point yourself:
+            Plenty of people search “is Stakemoor Equity scam” before registering, and with good cause. Online trading
+            is home to many fake platforms, so verifying things before you deposit is wise. Rather than simply asking
+            for your trust, here is how Stakemoor Equity operates and how you can verify each point on your own:
           </p>
           <div className="grid-2" style={{ marginTop: 22 }}>
             <div className="card">
-              <h3>How to Check It Yourself</h3>
+              <h3>Ways to Verify It Yourself</h3>
               <ul className="check-list" style={{ marginBottom: 0 }}>
                 {CHECKS.map((c) => (
                   <li key={c}>{c}</li>
@@ -410,10 +410,10 @@ export default function Review() {
               </ul>
             </div>
             <div className="card redflag-card">
-              <h3>Warning Signs: Fake Sites and Impersonators</h3>
+              <h3>Warning Signs: Imitation Sites and Fraudsters</h3>
               <p style={{ fontSize: 14.5 }}>
-                Popular brand names often get copied. Scammers may build clone websites, run fake ads or call people
-                while pretending to be from Stakemoor Equity. Watch for these red flags:
+                Well-known brand names are frequently copied. Fraudsters may create imitation websites, place fake ads
+                or telephone people while claiming to represent Stakemoor Equity. Be alert to these warning signs:
               </p>
               <ul className="cross-list" style={{ marginBottom: 0 }}>
                 {RED_FLAGS.map((r) => (
@@ -424,7 +424,7 @@ export default function Review() {
           </div>
 
           {/* What to do */}
-          <h3 style={{ marginTop: 34 }}>What to Do If You Spot a Fake Stakemoor Equity Site</h3>
+          <h3 style={{ marginTop: 34 }}>What to Do If You Find a Fake Stakemoor Equity Website</h3>
           <div className="grid-4" style={{ marginTop: 18 }}>
             {WHAT_TO_DO.map(([title, text]) => (
               <div className="card" key={title}>
@@ -441,11 +441,11 @@ export default function Review() {
         <div className="container">
           <div className="split">
             <div>
-              <h2>Is There a Stakemoor Equity App?</h2>
+              <h2>Does Stakemoor Equity Have an App?</h2>
               <p>
-                No. There is no Stakemoor Equity app to download from the App Store or Google Play. Stakemoor Equity
-                runs fully in your web browser. If you see an app using the Stakemoor Equity name, it is not ours. Only
-                use the official website.
+                No. You will not find a Stakemoor Equity app on the App Store or Google Play. The platform runs
+                entirely in your web browser. If you come across an app bearing the Stakemoor Equity name, it is not
+                ours. Use only the official website.
               </p>
             </div>
             <div className="card">
@@ -455,9 +455,9 @@ export default function Review() {
                   <path d="M8 20h8M12 16v4" />
                 </svg>
               </span>
-              <h3>Browser Only. No Downloads.</h3>
+              <h3>Runs in the Browser. Nothing to Download.</h3>
               <p style={{ marginBottom: 0 }}>
-                Works on desktop, tablet and phone through any web browser. Any “Stakemoor Equity app” you see in an
+                It works on desktop, tablet and phone through any web browser. Any “Stakemoor Equity app” found in an
                 app store is not ours.
               </p>
             </div>
@@ -468,15 +468,15 @@ export default function Review() {
       {/* Australia */}
       <section className="section">
         <div className="container">
-          <h2>Stakemoor Equity in Australia</h2>
+          <h2>Stakemoor Equity for Australian Users</h2>
           <p className="lead">
-            Stakemoor Equity is built for Australian users only. Deposits are in AUD, support runs on Australian hours,
-            and markets include local favourites like the ASX 200 and AUD/USD.
+            Stakemoor Equity is designed exclusively for Australian users. Deposits are made in AUD, support follows
+            Australian hours, and the markets include local favourites such as the ASX 200 and AUD/USD.
           </p>
           <div className="badge-row">
-            <span className="badge">Deposits in AUD</span>
-            <span className="badge">Support on Australian hours</span>
-            <span className="badge">ASX 200 &amp; AUD/USD included</span>
+            <span className="badge">AUD deposits</span>
+            <span className="badge">Support during Australian hours</span>
+            <span className="badge">Includes ASX 200 &amp; AUD/USD</span>
           </div>
         </div>
       </section>
@@ -484,22 +484,22 @@ export default function Review() {
       {/* Who should use */}
       <section className="section section-alt">
         <div className="container">
-          <h2>Who Should Use Stakemoor Equity?</h2>
+          <h2>Who Is Stakemoor Equity Designed For?</h2>
           <div className="grid-2" style={{ marginTop: 22 }}>
             <div className="card">
-              <h3>Stakemoor Equity may suit you if you:</h3>
+              <h3>Stakemoor Equity could be a good fit if you:</h3>
               <ul className="check-list" style={{ marginBottom: 0 }}>
-                <li>Are new to trading and want simple, guided signals</li>
-                <li>Are busy and can’t watch markets all day</li>
-                <li>Want to start small with AU$250</li>
+                <li>Are new to trading and prefer clear, guided signals</li>
+                <li>Have a busy schedule and cannot monitor markets all day</li>
+                <li>Would like to begin small with AU$250</li>
               </ul>
             </div>
             <div className="card">
-              <h3>Stakemoor Equity may not suit you if you:</h3>
+              <h3>Stakemoor Equity may not be right for you if you:</h3>
               <ul className="cross-list" style={{ marginBottom: 0 }}>
-                <li>Can’t afford to lose the money you deposit</li>
-                <li>Want guaranteed or fixed returns</li>
-                <li>Live outside Australia</li>
+                <li>Cannot afford to lose the money you deposit</li>
+                <li>Are looking for guaranteed or fixed returns</li>
+                <li>Reside outside Australia</li>
               </ul>
             </div>
           </div>
@@ -509,7 +509,7 @@ export default function Review() {
       {/* How to sign up - icon steps */}
       <section className="section">
         <div className="container">
-          <h2>How to Sign Up with Stakemoor Equity</h2>
+          <h2>How to Register with Stakemoor Equity</h2>
           <div className="grid-4" style={{ marginTop: 22 }}>
             {SIGNUP.map((s) => (
               <div className="card" key={s.title}>
@@ -526,12 +526,12 @@ export default function Review() {
       <section className="section section-alt">
         <div className="container">
           <div className="mission-panel">
-                        <h2>Final Verdict: Our Stakemoor Equity Review</h2>
+                        <h2>Our Verdict: The Stakemoor Equity Review</h2>
             <p className="mission-statement" style={{ fontSize: 17, color: 'var(--muted)' }}>
-              Stakemoor Equity offers an easy way for Australians to try AI-assisted trading. It has a low starting
-              deposit, works in the browser, and gives you a choice between automated and manual trading. The main
-              thing to remember is that no AI can remove risk. Start small, set your limits, and only trade money you
-              can afford to lose.
+              Stakemoor Equity provides a simple way for Australians to explore AI-assisted trading. It comes with a
+              low starting deposit, runs in the browser and lets you choose between automated and manual trading. Above
+              all, remember that no AI can eliminate risk. Begin modestly, set your limits and trade only money you can
+              afford to lose.
             </p>
             <Link to="/" className="btn" style={{ marginTop: 10 }}>
               Create My Free Stakemoor Equity Account
@@ -543,7 +543,7 @@ export default function Review() {
       {/* FAQ */}
       <section className="section">
         <div className="container">
-          <h2>Stakemoor Equity Review FAQs</h2>
+          <h2>Stakemoor Equity Review: Your Questions</h2>
           <FaqList items={FAQ} />
           <RiskBox>
             Trading crypto, forex and CFDs involves high risk and may not suit every investor. You could lose some or

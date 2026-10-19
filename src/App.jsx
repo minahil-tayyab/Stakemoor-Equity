@@ -22,6 +22,8 @@ import ThankYou from './pages/ThankYou';
 import PrivacyPolicy from './pages/PrivacyPolicy';
 import TermsAndConditions from './pages/TermsAndConditions';
 import RiskDisclosure from './pages/RiskDisclosure';
+import Features from './pages/Features';
+import Reviews from './pages/Reviews';
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -58,6 +60,8 @@ export default function App() {
           <Route path="/privacy-policy" element={<PrivacyPolicy />} />
           <Route path="/terms-and-conditions" element={<TermsAndConditions />} />
           <Route path="/risk-disclosure" element={<RiskDisclosure />} />
+          <Route path="/features" element={<Features />} />
+          <Route path="/reviews" element={<Reviews />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>
       </Routes>

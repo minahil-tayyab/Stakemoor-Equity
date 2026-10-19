@@ -17,7 +17,8 @@ const NAV = [
   { to: '/', label: 'Home', end: true },
   { to: '/about', label: 'About' },
   { to: '/how-it-works', label: 'How It Works' },
-  { to: '/review', label: 'Review' },
+  { to: '/features', label: 'Features' },
+  { to: '/reviews', label: 'Reviews' },
   { to: '/faq', label: 'FAQ' },
   { to: '/contact', label: 'Contact' },
 ];

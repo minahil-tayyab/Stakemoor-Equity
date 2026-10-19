@@ -14,8 +14,8 @@ const WHY = [
         <path d="M12 7v5l3 2" />
       </svg>
     ),
-    title: 'It Runs 24/7/365',
-    text: 'No person can watch it all the time. AI can.',
+    title: 'It Keeps Going, 24/7/365',
+    text: 'No human can monitor the market at every hour. AI can.',
   },
   {
     icon: (
@@ -23,8 +23,8 @@ const WHY = [
         <path d="M13 2L4.5 13.5H11L9.5 22 19 9.5h-6.5z" />
       </svg>
     ),
-    title: 'It Moves Fast',
-    text: 'Prices can swing 10% in hours. AI reacts in seconds.',
+    title: 'Speed Is Everything',
+    text: 'Prices can move 10% within hours. AI responds within seconds.',
   },
   {
     icon: (
@@ -34,8 +34,8 @@ const WHY = [
         <path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" />
       </svg>
     ),
-    title: 'A Flood of Data',
-    text: 'Thousands of coins, charts and news posts. AI can process it all at once.',
+    title: 'A Constant Stream of Data',
+    text: 'Countless coins, charts and news updates. AI can take in all of it simultaneously.',
   },
   {
     icon: (
@@ -44,91 +44,91 @@ const WHY = [
         <path d="M9.5 21h5" />
       </svg>
     ),
-    title: 'Emotions Run High',
-    text: 'FOMO and panic selling are common. AI follows rules, not feelings.',
+    title: 'Emotions Can Take Over',
+    text: 'FOMO and panic selling are widespread. AI sticks to rules rather than emotions.',
   },
 ];
 
 const FLOW = [
-  ['Scans the market', 'Tracks live prices, volume and order flow across major coins.'],
-  ['Reads sentiment', 'Checks news and market mood for signs of hype or fear.'],
-  ['Finds a setup', 'Spots trends, breakouts or reversals using machine learning.'],
-  ['Applies your rules', 'Filters every idea through your stop-loss, take-profit and daily limits.'],
-  ['Acts or alerts', 'Trades automatically in Automated mode or sends a signal in Signal mode.'],
+  ['Surveys the market', 'Monitors live prices, volume and order flow across leading coins.'],
+  ['Gauges sentiment', 'Reviews news and the overall mood for hints of hype or fear.'],
+  ['Locates a setup', 'Identifies trends, breakouts or reversals through machine learning.'],
+  ['Checks your rules', 'Runs every idea against your stop-loss, take-profit and daily limits.'],
+  ['Takes action or alerts', 'Places trades automatically in Automated mode, or sends a signal in Signal mode.'],
 ];
 
 const STRATEGIES = [
-  ['Trend following', 'Rides strong upward or downward moves', 'Clear bull or bear markets'],
-  ['Breakout / momentum', 'Enters when price breaks a key level', 'Fast, news-driven moves'],
-  ['Range (grid) trading', 'Buys low and sells high inside a price range', 'Sideways, choppy markets'],
-  ['Dollar-cost averaging (DCA)', 'Buys in small amounts over time', 'Long-term, lower-stress investing'],
-  ['Sentiment analysis', 'Reads news and market mood', 'Spotting hype or fear early'],
+  ['Following trends', 'Goes with strong moves in either direction', 'Markets with clear bull or bear trends'],
+  ['Momentum and breakouts', 'Opens a trade as price clears a key level', 'Quick moves driven by news'],
+  ['Trading in ranges (grid)', 'Purchases low and sells high within a set range', 'Flat, choppy conditions'],
+  ['Gradual buying over time (DCA)', 'Adds small amounts at regular intervals', 'Patient, long-term investing'],
+  ['Reading sentiment', 'Tracks news and overall market mood', 'Catching hype or fear early'],
 ];
 
 const COINS = [
-  ['Bitcoin (BTC)', 'The largest and most traded crypto'],
-  ['Ethereum (ETH)', 'Powers DeFi, NFTs and smart contracts'],
-  ['Solana (SOL)', 'Fast, low-fee network with high trading volume'],
-  ['XRP', 'Popular for payments and cross-border use'],
-  ['Cardano (ADA)', 'Popular altcoin with a strong developer community'],
+  ['Bitcoin (BTC)', 'The biggest cryptocurrency by market size and trading volume'],
+  ['Ethereum (ETH)', 'Supports DeFi, NFTs and smart contracts'],
+  ['Solana (SOL)', 'A quick, low-cost network with heavy trading activity'],
+  ['XRP', 'Widely used for payments and transfers across borders'],
+  ['Cardano (ADA)', 'A well-liked altcoin backed by an active developer base'],
 ];
 
 const VS_BOT = [
-  ['Setup', 'API keys, settings, sometimes code', 'Register and go, with guided setup'],
-  ['Strategy', 'You build or buy one', 'AI chooses based on market conditions'],
-  ['Support', 'Forums and help docs', 'Dedicated account manager'],
-  ['Risk controls', 'Easy to misconfigure', 'Built in and simple to set'],
-  ['Markets', 'Usually crypto only', 'Crypto plus forex, stocks, gold and indices'],
+  ['Getting started', 'API keys, configuration, sometimes code', 'Sign up and start, with guided setup'],
+  ['Approach', 'You create or purchase one', 'AI selects according to market conditions'],
+  ['Help and support', 'Forums and documentation', 'A dedicated account manager'],
+  ['Risk management', 'Easy to set up incorrectly', 'Built in and easy to configure'],
+  ['Available markets', 'Typically crypto only', 'Crypto, plus forex, stocks, gold and indices'],
 ];
 
 const RISKS = [
-  ['Extreme volatility', 'Prices can fall sharply in minutes. Always use a stop-loss.'],
-  ['Flash crashes', 'Sudden drops can trigger losses before markets recover. Keep position sizes small.'],
-  ['No AI is perfect', 'Strategies that worked in the past may not work in the future.'],
+  ['Severe volatility', 'Prices can drop fast within minutes. Always set a stop-loss.'],
+  ['Sudden crashes', 'Rapid falls can cause losses before the market bounces back. Keep positions modest.'],
+  ['No AI gets it right every time', 'What worked previously may fail going forward.'],
   [
-    'Scams',
+    'Fraudulent schemes',
     <>
-      Fake “AI crypto bots” promising guaranteed returns are common. Read how to spot them in our{' '}
+      Bogus “AI crypto bots” that promise guaranteed profits are widespread. Learn how to identify them in our{' '}
       <Link to="/review">Stakemoor Equity Review</Link>.
     </>,
   ],
 ];
 
 const TAX = [
-  ['Selling crypto for AUD', 'A taxable event'],
-  ['Swapping one coin for another', 'Also taxable'],
-  ['Holding over 12 months', 'Investors may get a 50% CGT discount'],
-  ['Frequent traders', 'May be treated as running a business and taxed on income'],
+  ['Selling crypto into AUD', 'Counts as a taxable event'],
+  ['Exchanging one coin for another', 'Also a taxable event'],
+  ['Holding for more than 12 months', 'Investors may qualify for a 50% CGT discount'],
+  ['Active frequent traders', 'May be viewed as operating a business and taxed on income'],
 ];
 
 const FAQ = [
   [
-    'Does AI crypto trading really work?',
+    'Does AI crypto trading actually work?',
     <p key="a">
-      AI can analyse data faster and trade without emotion, which helps many traders stay disciplined. But it cannot
-      predict the market perfectly, and losses still happen.
+      AI can process data more quickly and trade without emotion, which helps plenty of traders remain disciplined.
+      Still, it cannot read the market with perfect accuracy, and losses do occur.
     </p>,
   ],
   [
-    'Is trading crypto with AI good for beginners?',
-    <p key="a">Yes, if you start small. Stakemoor Equity’s Signal mode lets you approve each trade while you learn.</p>,
+    'Is AI crypto trading a good choice for beginners?',
+    <p key="a">Yes, provided you begin with small amounts. In Signal mode, Stakemoor Equity lets you approve every trade as you build experience.</p>,
   ],
-  ['How much do I need to start?', <p key="a">You can start with AU$250 on Stakemoor Equity.</p>],
+  ['What amount do I need to get started?', <p key="a">On Stakemoor Equity, you can begin with AU$250.</p>],
   [
-    'Is a crypto trading bot the same as AI trading?',
+    'Are crypto trading bots and AI trading the same thing?',
     <p key="a">
-      Not always. Basic bots follow fixed rules. AI trading uses machine learning to adapt to changing market
-      conditions.
+      Not in every case. Simple bots stick to fixed rules, while AI trading applies machine learning to adjust to
+      shifting market conditions.
     </p>,
   ],
   [
-    'Can AI trade crypto while I sleep?',
-    <p key="a">Yes. In Automated mode, the AI trades 24/7 within your limits.</p>,
+    'Can the AI keep trading crypto overnight?',
+    <p key="a">Yes. Automated mode lets the AI trade 24/7 while staying within your limits.</p>,
   ],
   [
-    'Do I pay tax on crypto trading profits in Australia?',
+    'Are crypto trading profits taxed in Australia?',
     <p key="a">
-      Yes. Gains are generally subject to CGT or income tax. Speak with a registered tax agent for your situation.
+      Yes. Profits are usually subject to CGT or income tax. Talk to a registered tax agent about your own circumstances.
     </p>,
   ],
 ];
@@ -138,17 +138,17 @@ export default function AICryptoTrading() {
     <>
       <Seo
         title="AI Crypto Trading in Australia | Trade Bitcoin 24/7 with Stakemoor Equity"
-        description="Trade Bitcoin, Ethereum and more with an AI trading platform built for Australians. 24/7 market scanning, built-in risk controls and a low AU$250 start. Register free."
+        description="Trade Bitcoin, Ethereum and more with an AI trading platform built for Australians. 24/7 scanning, built-in risk controls and a low AU$250 start."
       />
 
       <PageHero
-        title="AI Crypto Trading in Australia: Trade Bitcoin and Altcoins Smarter"
-        lead="Crypto never closes. Prices can jump or crash at 3am on a Sunday. Stakemoor Equity's AI watches the crypto market around the clock, spots trading opportunities in seconds and acts inside the limits you set, so you don't have to stare at charts all day."
+        title="AI Crypto Trading in Australia: Smarter Ways to Trade Bitcoin and Altcoins"
+        lead="The crypto market never shuts. Prices can leap or plunge at 3am on a Sunday. Stakemoor Equity's AI keeps a constant watch on crypto, identifies trading chances within seconds and acts within the limits you choose, so you can get on with your day instead of watching charts."
         bullets={[
-          'Bitcoin, Ethereum, Solana and more',
-          '24/7 AI market scanning',
-          'Start from AU$250',
-          'Built-in stop-loss and daily limits',
+          'Bitcoin, Ethereum, Solana plus others',
+          'AI scanning the market 24/7',
+          'Begin from AU$250',
+          'Stop-loss and daily limits built in',
         ]}
         chips={[
           ['BTC/USD', '68,410', '+1.84%', true],
@@ -161,23 +161,24 @@ export default function AICryptoTrading() {
       {/* Definition */}
       <section className="section">
         <div className="container">
-          <h2>What Is AI Crypto Trading?</h2>
+          <h2>AI Crypto Trading Explained</h2>
           <div className="stat-quote" style={{ fontSize: 17 }}>
-            AI crypto trading uses artificial intelligence to analyse cryptocurrency markets and place or suggest
-            trades. The AI studies price charts, trading volume, market news and social sentiment, then spots patterns
-            and creates buy or sell signals. It can trade automatically or alert you so you decide.
+            AI crypto trading applies artificial intelligence to study cryptocurrency markets and either place trades
+            or suggest them. The AI examines price charts, trading volume, market news and social sentiment, then
+            detects patterns and generates buy or sell signals. It can act automatically or alert you so the choice
+            stays in your hands.
           </div>
         </div>
       </section>
 
-      {/* Why AI + crypto — stat + icon cards */}
+      {/* Why AI + crypto - stat + icon cards */}
       <section className="section section-alt">
         <div className="container">
-          <h2>Why AI and Crypto Are a Strong Match</h2>
+          <h2>Why AI and Crypto Work So Well Together</h2>
           <p className="lead">
-            Crypto is now mainstream in Australia. A record 33% of Australians hold crypto, according to the
-            Independent Reserve Cryptocurrency Index 2026. But crypto is also one of the hardest markets to trade by
-            hand:
+            Crypto has become mainstream in Australia. A record 33% of Australians hold crypto, according to the
+            Independent Reserve Cryptocurrency Index 2026. Yet crypto is also among the hardest markets to trade
+            manually:
           </p>
           <div className="grid-4" style={{ marginTop: 22 }}>
             {WHY.map((w) => (
@@ -191,12 +192,12 @@ export default function AICryptoTrading() {
         </div>
       </section>
 
-      {/* How the AI trades — flow + live dashboard */}
+      {/* How the AI trades - flow + live dashboard */}
       <section className="section">
         <div className="container">
           <div className="split">
             <div>
-              <h2>How Stakemoor Equity’s AI Trades Crypto</h2>
+              <h2>The Way Stakemoor Equity’s AI Trades Crypto</h2>
               <div className="flow" style={{ marginTop: 22 }}>
                 {FLOW.map(([title, text]) => (
                   <div className="flow-step" key={title}>
@@ -222,10 +223,10 @@ export default function AICryptoTrading() {
         </div>
       </section>
 
-      {/* Strategies — rows with best-for notes */}
+      {/* Strategies - rows with best-for notes */}
       <section className="section section-alt">
         <div className="container">
-          <h2>Crypto Trading Strategies the AI Uses</h2>
+          <h2>Trading Strategies the AI Applies to Crypto</h2>
           <div style={{ marginTop: 22 }}>
             {STRATEGIES.map(([s, w, b]) => (
               <div className="protect-row" key={s}>
@@ -240,10 +241,10 @@ export default function AICryptoTrading() {
         </div>
       </section>
 
-      {/* Coins — fact cards */}
+      {/* Coins - fact cards */}
       <section className="section">
         <div className="container">
-          <h2>Cryptocurrencies You Can Trade with AI</h2>
+          <h2>Cryptocurrencies Available for AI Trading</h2>
           <div className="fact-grid" style={{ marginTop: 22 }}>
             {COINS.slice(0, 4).map(([c, w]) => (
               <div className="fact-card" key={c}>
@@ -263,13 +264,13 @@ export default function AICryptoTrading() {
         </div>
       </section>
 
-      {/* vs DIY bot — comparison table */}
+      {/* vs DIY bot - comparison table */}
       <section className="section section-alt">
         <div className="container">
-          <h2>Stakemoor Equity vs a DIY Crypto Trading Bot</h2>
+          <h2>Stakemoor Equity Compared with a DIY Crypto Trading Bot</h2>
           <p className="lead">
-            Many crypto trading bots need coding skills, exchange API keys and hours of setup. Stakemoor Equity is
-            built to be simpler:
+            Plenty of crypto trading bots require coding skills, exchange API keys and hours of setup. Stakemoor Equity
+            is designed to be more straightforward:
           </p>
           <div className="table-wrap" style={{ marginTop: 22 }}>
             <table>
@@ -294,11 +295,11 @@ export default function AICryptoTrading() {
         </div>
       </section>
 
-      {/* Risks — full-width rows */}
+      {/* Risks - full-width rows */}
       <section className="section">
         <div className="container">
-          <h2>Risks of Trading Crypto with AI (and How to Manage Them)</h2>
-          <p className="lead">AI can help, but crypto is still high risk. Know these before you start:</p>
+          <h2>Crypto AI Trading Risks (and Ways to Handle Them)</h2>
+          <p className="lead">AI is useful, yet crypto remains high risk. Understand these points before you begin:</p>
           <div style={{ marginTop: 22 }}>
             {RISKS.map(([title, text]) => (
               <div className="protect-row" key={title}>
@@ -316,7 +317,7 @@ export default function AICryptoTrading() {
             ))}
           </div>
           <p style={{ marginTop: 16 }}>
-            Smart habits: start with the minimum, spread across several coins, and review your results weekly.
+            Good habits: begin with the smallest amount, diversify across a few coins and check your results each week.
           </p>
         </div>
       </section>
@@ -324,14 +325,14 @@ export default function AICryptoTrading() {
       {/* Legal + tax */}
       <section className="section section-alt">
         <div className="container">
-          <h2>Is AI Crypto Trading Legal in Australia?</h2>
+          <h2>Is It Legal to Trade Crypto with AI in Australia?</h2>
           <p className="lead">
-            Yes. Using AI to trade crypto is legal in Australia. Crypto exchanges must register with AUSTRAC, and
-            anyone giving personal financial advice, including through AI, must hold the right licence from ASIC.
-            Before using any platform, check who holds your funds and what licences they have.
+            Yes. Australians may use AI to trade crypto. Crypto exchanges are required to register with AUSTRAC, and
+            anyone offering personal financial advice, including via AI, needs the appropriate licence from ASIC.
+            Before you use a platform, find out who holds your funds and which licences they hold.
           </p>
-          <h2 style={{ marginTop: 36 }}>Crypto Tax in Australia: Quick Guide</h2>
-          <p className="lead">The ATO treats crypto as property for Capital Gains Tax (CGT). Key points:</p>
+          <h2 style={{ marginTop: 36 }}>A Short Guide to Crypto Tax in Australia</h2>
+          <p className="lead">For Capital Gains Tax (CGT) purposes, the ATO treats crypto as property. Main points:</p>
           <div className="fact-grid" style={{ marginTop: 22 }}>
             {TAX.map(([t, w]) => (
               <div className="fact-card" key={t}>
@@ -343,8 +344,8 @@ export default function AICryptoTrading() {
             ))}
           </div>
           <p style={{ marginTop: 18 }}>
-            Stakemoor Equity lets you download your trade history to share with your accountant. This is general
-            information, not tax advice.
+            On Stakemoor Equity, you can download your trade history to pass on to your accountant. This is general
+            information only, not tax advice.
           </p>
         </div>
       </section>
@@ -354,14 +355,14 @@ export default function AICryptoTrading() {
         <div className="container">
           <div className="cta-panel">
             <div>
-              <h2>Get Started in 3 Simple Steps</h2>
+              <h2>Get Started in 3 Easy Steps</h2>
               <ul className="check-list">
-                <li>Register free in 2 minutes.</li>
-                <li>Fund your account from AU$250.</li>
-                <li>Pick your coins, set your limits and let the AI get to work.</li>
+                <li>Sign up free in 2 minutes.</li>
+                <li>Add funds from AU$250.</li>
+                <li>Choose your coins, define your limits and let the AI take over.</li>
               </ul>
               <p>
-                Also explore: <Link to="/ai-forex-trading">AI Forex Trading</Link> |{' '}
+                You might also like: <Link to="/ai-forex-trading">AI Forex Trading</Link> |{' '}
                 <Link to="/ai-gold-trading">AI Gold Trading</Link> |{' '}
                 <Link to="/why-invest">Why Invest with Stakemoor Equity</Link>
               </p>
@@ -374,7 +375,7 @@ export default function AICryptoTrading() {
       {/* FAQ */}
       <section className="section section-alt">
         <div className="container">
-          <h2>Frequently Asked Questions</h2>
+          <h2>Common Questions About AI Crypto Trading</h2>
           <FaqList items={FAQ} />
           <RiskBox>
             Cryptocurrency trading is highly risky and prices can be extremely volatile. You could lose some or all of

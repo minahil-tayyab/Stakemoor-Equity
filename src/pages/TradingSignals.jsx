@@ -6,12 +6,12 @@ import FaqList from '../components/FaqList';
 import RiskBox from '../components/RiskBox';
 
 const READ_FIELDS = [
-  ['Direction', 'Buy means the AI expects the price to rise. Sell means it expects a fall.'],
-  ['Entry', 'The price level where the trade should open.'],
-  ['Stop-loss', 'Where the trade closes to cap your loss if the idea is wrong.'],
-  ['Take-profit', 'Where the trade closes to lock in gains if the idea is right.'],
-  ['Risk / reward', '1:2 means you risk AU$10 to aim for AU$20.'],
-  ['Confidence and reason', 'How strong the setup looks and why. No black box.'],
+  ['Trade direction', 'A Buy means the AI thinks the price will climb. A Sell means it expects a decline.'],
+  ['Entry price', 'The level at which the trade is meant to open.'],
+  ['Stop-loss level', 'The point where the trade closes to limit your loss if the setup fails.'],
+  ['Take-profit level', 'The point where the trade closes to secure gains if the setup works.'],
+  ['Risk-to-reward ratio', 'A 1:2 ratio means risking AU$10 in pursuit of AU$20.'],
+  ['Confidence and reasoning', 'How convincing the setup is, and the thinking behind it. Nothing hidden.'],
 ];
 
 const INPUTS = [
@@ -22,8 +22,8 @@ const INPUTS = [
         <path d="M15 7h6v6" />
       </svg>
     ),
-    title: 'Technical analysis',
-    text: 'Trends, support and resistance, momentum and volume.',
+    title: 'Chart analysis',
+    text: 'Trends, support and resistance, momentum, plus volume.',
   },
   {
     icon: (
@@ -32,8 +32,8 @@ const INPUTS = [
         <path d="M3 10h18M8 3v4M16 3v4" />
       </svg>
     ),
-    title: 'Economic calendar',
-    text: 'RBA and US Fed decisions, inflation and jobs data.',
+    title: 'The economic calendar',
+    text: 'Decisions from the RBA and US Fed, inflation figures and jobs data.',
   },
   {
     icon: (
@@ -42,8 +42,8 @@ const INPUTS = [
         <path d="M8 8h8M8 11h5" />
       </svg>
     ),
-    title: 'Market sentiment',
-    text: 'News headlines and risk-on or risk-off mood.',
+    title: 'Market mood',
+    text: 'Headlines and whether the mood is risk-on or risk-off.',
   },
   {
     icon: (
@@ -54,17 +54,17 @@ const INPUTS = [
         <path d="M15 17.4H7a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3h11a3 3 0 0 1 3 3v3" />
       </svg>
     ),
-    title: 'Volatility filter',
-    text: 'Skips setups when markets are too wild or too thin.',
+    title: 'A volatility filter',
+    text: 'Avoids setups when markets are overly erratic or too thinly traded.',
   },
 ];
 
 const SIGNAL_TYPES = [
-  ['Buy / Sell signal', 'A new trade idea with entry, stop-loss and take-profit'],
-  ['Breakout alert', 'Price has broken a key level'],
-  ['Trend alert', 'A new trend may be forming'],
-  ['Exit alert', 'The AI suggests closing or adjusting an open trade'],
-  ['Risk alert', 'Big news or high volatility is coming up'],
+  ['Buy or sell signal', 'A fresh trade idea including entry, stop-loss and take-profit'],
+  ['Breakout notification', 'Price has cleared a key level'],
+  ['Trend notification', 'A new trend could be taking shape'],
+  ['Exit notification', 'The AI recommends closing or adjusting a trade that is open'],
+  ['Risk notification', 'Major news or elevated volatility is approaching'],
 ];
 
 const ACT = [
@@ -75,8 +75,8 @@ const ACT = [
         <path d="M9 12l2 2 4-4" />
       </svg>
     ),
-    title: 'Signal Mode: You Decide',
-    text: 'Review each signal and place it with one click, change the size, or skip it.',
+    title: 'Signal Mode: You Stay in Charge',
+    text: 'Look over every signal, then place it in a single click, adjust the size or skip it.',
   },
   {
     icon: (
@@ -85,10 +85,10 @@ const ACT = [
         <path d="M12 8v4l3 2" />
       </svg>
     ),
-    title: 'Automated Mode: The AI Acts',
+    title: 'Automated Mode: The AI Takes Over',
     text: (
       <>
-        Let the AI place signals automatically within your risk rules. See our{' '}
+        Allow the AI to act on signals automatically within your risk rules. Visit our{' '}
         <Link to="/automated-trading">Automated Trading</Link> page.
       </>
     ),
@@ -101,71 +101,71 @@ const ACT = [
         <circle cx="12" cy="15.5" r="0.5" />
       </svg>
     ),
-    title: 'Instant Alerts',
-    text: 'Get notified by email, SMS or browser push the moment a new signal appears.',
+    title: 'Immediate Alerts',
+    text: 'Receive a notification by email, SMS or browser push as soon as a new signal arrives.',
   },
 ];
 
 const VS_GROUPS = [
-  ['Where delivered', 'Public or private chat groups', 'Your secure, private dashboard'],
-  ['Who is behind them', 'Often anonymous “star traders”', 'A named company ABN 51 234 567 890 with a licensed broker partner'],
-  ['Risk controls', 'Rarely included', 'Stop-loss and take-profit on every signal'],
-  ['Track record', 'Screenshots, easy to fake', 'Full trade log in your account'],
-  ['Pressure to deposit', 'Common', 'Never'],
+  ['Where they arrive', 'Public and private chat groups', 'Your own secure, private dashboard'],
+  ['Who runs them', 'Frequently anonymous “star traders”', 'A named company, ABN 51 234 567 890, working with a licensed broker partner'],
+  ['Risk management', 'Seldom included', 'A stop-loss and take-profit attached to every signal'],
+  ['Performance history', 'Screenshots, which are easy to fake', 'A complete trade log inside your account'],
+  ['Pressure to deposit money', 'Frequent', 'Never'],
 ];
 
 const RED_FLAGS = [
-  'Promises of guaranteed or “90% win rate” profits',
-  'Invites to WhatsApp or Telegram from strangers or “celebrities”',
-  'Pressure to act fast or pay a fee to withdraw',
-  'No company name, no licence and no address',
+  'Promises of guaranteed returns or a “90% win rate”',
+  'Invitations to WhatsApp or Telegram from strangers or so-called “celebrities”',
+  'Pressure to move quickly, or a fee demanded before you can withdraw',
+  'No company name, licence or physical address',
 ];
 
 const TIPS = [
-  ['Never skip the stop-loss', 'It is your safety net.'],
-  ['Risk a small share per trade', 'Such as 1-2% of your balance.'],
-  ['Don’t chase late signals', 'If the price has moved far past entry, let it go.'],
-  ['Stick to markets you understand', 'Turn off the rest in settings.'],
-  ['Review weekly, not every hour', 'A steady plan beats constant checking.'],
+  ['Always use a stop-loss', 'Think of it as your safety net.'],
+  ['Risk only a small portion per trade', 'For instance, 1-2% of your balance.'],
+  ['Avoid chasing late signals', 'If price has already moved well beyond the entry, skip it.'],
+  ['Focus on markets you understand', 'Switch the others off in your settings.'],
+  ['Check in weekly, not constantly', 'A consistent plan works better than endless checking.'],
 ];
 
 const FAQ = [
   [
-    'Do AI trading signals really work?',
+    'Do AI trading signals actually work?',
     <p key="a">
-      They can help you find clearer setups faster, but none are right every time. They work best with a stop-loss,
-      small position sizes and a steady plan.
+      They can help you spot clearer setups more quickly, though no signal is correct every time. They perform best
+      alongside a stop-loss, modest position sizes and a consistent plan.
     </p>,
   ],
   [
-    'Are Stakemoor Equity signals free?',
+    'Do Stakemoor Equity signals cost anything?',
     <p key="a">
-      Signals are included with your Stakemoor Equity account. Registration is free, and the minimum deposit to trade
-      is AU$250.
+      Signals come with your Stakemoor Equity account. Creating an account is free, and the minimum deposit for
+      trading is AU$250.
     </p>,
   ],
   [
-    'Which markets do you send signals for?',
+    'Which markets do your signals cover?',
     <p key="a">
-      Crypto (like Bitcoin and Ethereum), forex pairs (like AUD/USD), gold and silver, and major indices.
+      Crypto (such as Bitcoin and Ethereum), forex pairs (such as AUD/USD), gold and silver, and major indices.
     </p>,
   ],
   [
-    'How many signals will I get?',
+    'How frequently will I receive signals?',
     <p key="a">
-      It depends on market conditions and the markets you choose. The AI only sends signals when a setup meets its
-      rules, so quiet days may have few or none.
+      That depends on market conditions and the markets you select. The AI only issues a signal when a setup
+      satisfies its rules, so quieter days may bring very few, or none.
     </p>,
   ],
   [
-    'Can I get signals without auto-trading?',
-    <p key="a">Yes. In Signal mode, you receive every signal and decide whether to place the trade yourself.</p>,
+    'Can I receive signals without automated trading?',
+    <p key="a">Yes. With Signal mode, every signal reaches you and you choose whether to place the trade manually.</p>,
   ],
   [
-    'Are Telegram trading signal groups safe?',
+    'Are trading signal groups on Telegram safe?',
     <p key="a">
-      Many are not. ASIC has repeatedly warned that scammers use chat app groups to promote fake platforms and
-      pump-and-dump schemes. Always check the provider’s company details and licence.
+      Many are not. ASIC has warned repeatedly that scammers use chat app groups to promote fake platforms and
+      pump-and-dump schemes. Always verify the provider’s company details and licence.
     </p>,
   ],
 ];
@@ -175,17 +175,17 @@ export default function TradingSignals() {
     <>
       <Seo
         title="AI Trading Signals for Australians | Crypto, Forex and Gold Signals"
-        description="Get AI trading signals for crypto, forex and gold with a clear entry, stop-loss and take-profit, delivered to your private dashboard, not a WhatsApp group. Start from AU$250."
+        description="Get AI trading signals for crypto, forex and gold with a clear entry, stop-loss and take-profit, delivered to a private dashboard, not a chat group."
       />
 
       <PageHero
-        title="AI Trading Signals: Clear Trade Ideas, Straight to Your Dashboard"
-        lead="Most traders don't fail from a lack of ideas. They fail from unclear ideas and no plan for risk. Every Stakemoor Equity signal comes with an entry, a stop-loss, a take-profit and the reason behind it. Signals go straight to your secure dashboard, not a random chat group, and you decide what happens next."
+        title="AI Trading Signals: Clear Trade Ideas, Delivered Straight to Your Dashboard"
+        lead="Most traders do not fail because they lack ideas. They struggle when ideas are unclear and there is no plan for risk. Every Stakemoor Equity signal includes an entry, a stop-loss, a take-profit and the reasoning behind it. Signals arrive directly in your secure dashboard rather than a random chat group, and the next move is yours to decide."
         bullets={[
-          'Signals for crypto, forex, gold and indices',
-          'Entry, stop-loss and take-profit on every signal',
-          'Act in one click, or let the AI trade for you',
-          'Start from AU$250',
+          'Signals across crypto, forex, gold and indices',
+          'Every signal includes entry, stop-loss and take-profit',
+          'Act with one click, or let the AI trade on your behalf',
+          'Begin from AU$250',
         ]}
         chips={[
           ['XAU/USD', '4,152.40', '+0.62%', true],
@@ -198,23 +198,23 @@ export default function TradingSignals() {
       {/* Definition */}
       <section className="section">
         <div className="container">
-          <h2>What Are AI Trading Signals?</h2>
+          <h2>AI Trading Signals Explained</h2>
           <div className="stat-quote" style={{ fontSize: 17 }}>
-            AI trading signals are trade ideas created by artificial intelligence. The AI analyses prices, chart
-            patterns, economic data and market news, then suggests when to buy or sell an asset. A good signal
-            includes an entry price, a stop-loss to limit losses and a take-profit target.
+            AI trading signals are trade ideas produced by artificial intelligence. The AI examines prices, chart
+            patterns, economic data and market news, then recommends when to buy or sell an asset. A well-built signal
+            contains an entry price, a stop-loss to cap losses and a take-profit target.
           </div>
         </div>
       </section>
 
-      {/* Anatomy — visual signal card */}
+      {/* Anatomy - visual signal card */}
       <section className="section section-alt">
         <div className="container">
           <div className="split">
             <div>
-              <h2>Anatomy of a Stakemoor Equity Signal</h2>
+              <h2>What a Stakemoor Equity Signal Contains</h2>
               <p className="lead">
-                Here is what a signal looks like on your dashboard. (Illustrative example only, not a real trade or
+                This is how a signal appears on your dashboard. (Illustrative example only, not a real trade or
                 recommendation.)
               </p>
             </div>
@@ -226,28 +226,28 @@ export default function TradingSignals() {
               </div>
               <div className="signal-grid">
                 <div>
-                  <span className="signal-label">Entry</span>
+                  <span className="signal-label">Entry price</span>
                   <b>4,150.00</b>
                 </div>
                 <div>
-                  <span className="signal-label">Stop-loss</span>
+                  <span className="signal-label">Stop-loss level</span>
                   <b>4,120.00</b>
                 </div>
                 <div>
-                  <span className="signal-label">Take-profit</span>
+                  <span className="signal-label">Take-profit level</span>
                   <b>4,210.00</b>
                 </div>
                 <div>
-                  <span className="signal-label">Risk / reward</span>
+                  <span className="signal-label">Risk to reward</span>
                   <b>1 : 2</b>
                 </div>
               </div>
               <div className="signal-reason">
-                <span className="signal-label">Why</span>
-                <span>Price broke above resistance after softer US jobs data</span>
+                <span className="signal-label">Reason</span>
+                <span>Price pushed through resistance after weaker US jobs figures</span>
               </div>
               <div className="signal-foot">
-                <span>Valid until: 4 hours from issue</span>
+                <span>Valid for 4 hours from issue</span>
                 <span className="signal-tag">Illustrative example</span>
               </div>
             </div>
@@ -255,10 +255,10 @@ export default function TradingSignals() {
         </div>
       </section>
 
-      {/* How to read — fact cards */}
+      {/* How to read - fact cards */}
       <section className="section">
         <div className="container">
-          <h2>How to Read a Trading Signal</h2>
+          <h2>Making Sense of a Trading Signal</h2>
           <div className="fact-grid" style={{ gridTemplateColumns: 'repeat(3, 1fr)', marginTop: 22 }}>
             {READ_FIELDS.map(([t, w]) => (
               <div className="fact-card" key={t}>
@@ -272,11 +272,11 @@ export default function TradingSignals() {
         </div>
       </section>
 
-      {/* Inputs — icon cards */}
+      {/* Inputs - icon cards */}
       <section className="section section-alt">
         <div className="container">
-          <h2>Where Our Signals Come From</h2>
-          <p className="lead">Each signal combines four layers of analysis:</p>
+          <h2>How Our Signals Are Generated</h2>
+          <p className="lead">Every signal draws on four layers of analysis:</p>
           <div className="grid-4" style={{ marginTop: 22 }}>
             {INPUTS.map((i) => (
               <div className="card" key={i.title}>
@@ -292,10 +292,10 @@ export default function TradingSignals() {
         </div>
       </section>
 
-      {/* Signal types — fact cards */}
+      {/* Signal types - fact cards */}
       <section className="section">
         <div className="container">
-          <h2>Types of Signals You’ll Receive</h2>
+          <h2>The Kinds of Signals You’ll Receive</h2>
           <div className="fact-grid" style={{ marginTop: 22 }}>
             {SIGNAL_TYPES.slice(0, 4).map(([t, w]) => (
               <div className="fact-card" key={t}>
@@ -315,10 +315,10 @@ export default function TradingSignals() {
         </div>
       </section>
 
-      {/* Act your way — icon cards */}
+      {/* Act your way - icon cards */}
       <section className="section section-alt">
         <div className="container">
-          <h2>Act on Signals Your Way</h2>
+          <h2>Use Signals the Way You Prefer</h2>
           <div className="grid-3" style={{ marginTop: 22 }}>
             {ACT.map((a) => (
               <div className="card" key={a.title}>
@@ -331,14 +331,14 @@ export default function TradingSignals() {
         </div>
       </section>
 
-      {/* vs signal groups — table + red flags */}
+      {/* vs signal groups - table + red flags */}
       <section className="section">
         <div className="container">
-          <h2>Stakemoor Equity Signals vs WhatsApp and Telegram “Signal Groups”</h2>
+          <h2>Stakemoor Equity Signals Compared with WhatsApp and Telegram “Signal Groups”</h2>
           <p className="lead">
-            In 2026, ASIC warned Australians several times about fake trading groups on WhatsApp and Telegram. Scammers
-            pose as expert traders, post fake wins, and push people to fake platforms or “pump and dump” shares. Here
-            is how Stakemoor Equity is different:
+            During 2026, ASIC repeatedly warned Australians about fake trading groups on WhatsApp and Telegram.
+            Scammers pretend to be expert traders, share fabricated wins and steer people toward fake platforms or
+            “pump and dump” shares. Here is how Stakemoor Equity differs:
           </p>
           <div className="table-wrap" style={{ marginTop: 22 }}>
             <table>
@@ -361,7 +361,7 @@ export default function TradingSignals() {
             </table>
           </div>
           <div className="card redflag-card" style={{ marginTop: 26 }}>
-            <h3>Red Flags of Fake Signal Providers</h3>
+            <h3>Warning Signs of Fake Signal Providers</h3>
             <ul className="cross-list" style={{ marginBottom: 0 }}>
               {RED_FLAGS.map((r) => (
                 <li key={r}>{r}</li>
@@ -369,7 +369,7 @@ export default function TradingSignals() {
             </ul>
           </div>
           <p style={{ marginTop: 18 }}>
-            If in doubt, check the ASIC Professional Register and report scams to Scamwatch. Learn more in our{' '}
+            If you are unsure, check the ASIC Professional Register and report scams to Scamwatch. Find out more in our{' '}
             <Link to="/review">Stakemoor Equity Review</Link>.
           </p>
         </div>
@@ -378,20 +378,20 @@ export default function TradingSignals() {
       {/* Accuracy */}
       <section className="section section-alt">
         <div className="container">
-          <h2>How Accurate Are AI Trading Signals?</h2>
+          <h2>How Reliable Are AI Trading Signals?</h2>
           <div className="stat-quote" style={{ fontSize: 17, marginBottom: 26 }}>
-            No signal is right every time, and anyone who claims otherwise is not being honest. What matters is how
-            wins and losses balance out. For example, with a 1:2 risk/reward, a trader can lose half their trades and
-            still come out ahead before costs. That is why every Stakemoor Equity signal includes a stop-loss and a
-            clear target.
+            No signal is correct on every occasion, and anyone who says otherwise is not being truthful. What counts
+            is how wins and losses balance out. For instance, with a 1:2 risk/reward, a trader can lose half of their
+            trades and still finish ahead before costs. That is why every Stakemoor Equity signal carries a stop-loss
+            and a clear target.
           </div>
         </div>
       </section>
 
-      {/* Tips — numbered flow */}
+      {/* Tips - numbered flow */}
       <section className="section">
         <div className="container">
-          <h2>5 Tips for Using Trading Signals Well</h2>
+          <h2>5 Tips for Getting the Most from Trading Signals</h2>
           <div className="flow" style={{ marginTop: 22 }}>
             {TIPS.map(([title, text], i) => (
               <div className="flow-step" key={title}>
@@ -411,11 +411,12 @@ export default function TradingSignals() {
       {/* Legal */}
       <section className="section section-alt">
         <div className="container">
-          <h2>Are Trading Signals Legal in Australia?</h2>
+          <h2>Is It Legal to Use Trading Signals in Australia?</h2>
           <p className="lead">
-            Yes. Trading signals are legal in Australia. Signals that are general information can be shared widely, but
-            signals tailored to a person’s own financial situation are personal advice and need a licence from ASIC.
-            Stakemoor Equity signals are general information only and do not consider your personal circumstances.
+            Yes. Trading signals are legal here. Signals presented as general information may be shared broadly, but
+            anything tailored to an individual’s financial situation counts as personal advice and requires a licence
+            from ASIC. Stakemoor Equity signals are general information only and do not take your personal
+            circumstances into account.
           </p>
         </div>
       </section>
@@ -425,14 +426,14 @@ export default function TradingSignals() {
         <div className="container">
           <div className="cta-panel">
             <div>
-              <h2>Start Getting AI Signals in 3 Steps</h2>
+              <h2>Begin Receiving AI Signals in 3 Steps</h2>
               <ul className="check-list">
-                <li>Register free in 2 minutes.</li>
-                <li>Fund your account from AU$250.</li>
-                <li>Pick your markets and start receiving signals on your dashboard.</li>
+                <li>Sign up free in 2 minutes.</li>
+                <li>Add funds from AU$250.</li>
+                <li>Select your markets and begin receiving signals in your dashboard.</li>
               </ul>
               <p>
-                Explore markets: <Link to="/ai-crypto-trading">AI Crypto Trading</Link> |{' '}
+                Browse markets: <Link to="/ai-crypto-trading">AI Crypto Trading</Link> |{' '}
                 <Link to="/ai-forex-trading">AI Forex Trading</Link> |{' '}
                 <Link to="/ai-gold-trading">AI Gold Trading</Link>
               </p>
@@ -445,7 +446,7 @@ export default function TradingSignals() {
       {/* FAQ */}
       <section className="section section-alt">
         <div className="container">
-          <h2>Frequently Asked Questions</h2>
+          <h2>Common Questions About Trading Signals</h2>
           <FaqList items={FAQ} />
           <RiskBox>
             Trading signals are general information only and do not consider your objectives, financial situation or

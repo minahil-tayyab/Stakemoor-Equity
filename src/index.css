@@ -504,6 +504,13 @@ strong {
   font-weight: 400;
 }
 
+.tdate {
+  font-size: 12.5px;
+  color: var(--faint);
+  margin-top: 4px;
+  margin-bottom: 0;
+}
+
 /* ------------------------------ CTA panel -------------------------------- */
 
 .cta-panel {

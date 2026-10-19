@@ -7,14 +7,14 @@ import RiskBox from '../components/RiskBox';
 import LiveDashboard from '../components/LiveDashboard';
 
 const FEATURES = [
-  ['Virtual balance', 'AU$10,000'],
-  ['Live market prices', 'Yes'],
-  ['AI signals', 'Yes'],
+  ['Simulated balance', 'AU$10,000'],
+  ['Live market pricing', 'Yes'],
+  ['Signals from the AI', 'Yes'],
   ['Automated mode', 'Yes'],
-  ['Risk tools (stop-loss, limits, kill switch)', 'Yes'],
-  ['Account manager support', 'Yes'],
-  ['Time limit', '30 days'],
-  ['Everything included', 'The full dashboard, exactly as it will look when you trade live.'],
+  ['Risk controls (stop-loss, limits, kill switch)', 'Yes'],
+  ['Support from your account manager', 'Yes'],
+  ['How long it lasts', '30 days'],
+  ['What’s included', 'The complete dashboard, just as it appears when you trade with real money.'],
 ];
 
 const STEPS = [
@@ -25,8 +25,8 @@ const STEPS = [
         <path d="M8 10h8M8 14h5" />
       </svg>
     ),
-    title: 'Fill in the registration form',
-    text: 'The short form takes about 2 minutes.',
+    title: 'Complete the registration form',
+    text: 'The form is short and takes around 2 minutes.',
   },
   {
     icon: (
@@ -35,8 +35,8 @@ const STEPS = [
         <path d="M3 7l9 6 9-6" />
       </svg>
     ),
-    title: 'Confirm your email address',
-    text: 'One click and your account is ready.',
+    title: 'Verify your email address',
+    text: 'A single click and your account is set up.',
   },
   {
     icon: (
@@ -45,8 +45,8 @@ const STEPS = [
         <path d="M3 9h18M8 17h8" />
       </svg>
     ),
-    title: 'Select “Demo”',
-    text: 'Log in and select “Demo” at the top of your dashboard.',
+    title: 'Choose “Demo”',
+    text: 'Sign in and choose “Demo” from the top of your dashboard.',
   },
   {
     icon: (
@@ -55,42 +55,42 @@ const STEPS = [
         <path d="M15 7h6v6" />
       </svg>
     ),
-    title: 'Start practising',
-    text: 'Start practising with your virtual balance.',
+    title: 'Begin practising',
+    text: 'Put your virtual balance to work as you practise.',
   },
 ];
 
 const DEMO_VS_LIVE = [
-  ['Money used', 'Virtual funds', 'Real money (from AU$250)'],
-  ['Market prices', 'Live', 'Live'],
-  ['Profits and losses', 'Not real', 'Real'],
-  ['Emotions', 'Low pressure', 'Real pressure'],
-  ['Order fills', 'Ideal conditions', 'Can include slippage'],
-  ['Best for', 'Learning and testing settings', 'Trading for real'],
+  ['Funds used', 'Simulated funds', 'Real money (from AU$250)'],
+  ['Market prices', 'Real-time', 'Real-time'],
+  ['Gains and losses', 'Simulated', 'Real'],
+  ['Emotional pressure', 'Minimal', 'Genuine'],
+  ['Trade execution', 'Perfect conditions', 'May involve slippage'],
+  ['Ideal for', 'Learning and trying out settings', 'Real trading'],
 ];
 
 const PLAN = [
-  ['Days 1-3', 'Explore the dashboard, read signals and learn each field'],
-  ['Days 4-7', 'Approve trades in Signal mode with a stop-loss on each'],
-  ['Days 8-10', 'Test different risk settings and see how results change'],
-  ['Days 11-14', 'Try Automated mode and practise using the kill switch'],
+  ['Days 1-3', 'Look around the dashboard, read signals and get to know each field'],
+  ['Days 4-7', 'Approve trades in Signal mode, with a stop-loss on every one'],
+  ['Days 8-10', 'Try out various risk settings and observe how results shift'],
+  ['Days 11-14', 'Test Automated mode and practise using the kill switch'],
 ];
 
 const FAQ = [
-  ['Is the Stakemoor Equity demo account free?', <p key="a">Yes. The demo account is free and needs no deposit.</p>],
+  ['Does the Stakemoor Equity demo account cost anything?', <p key="a">No. The demo account is free of charge and requires no deposit.</p>],
   [
-    'How long does the demo account last?',
-    <p key="a">The demo account lasts 30 days. If you need more time, your account manager can extend it.</p>,
+    'How long can I use the demo account?',
+    <p key="a">The demo account remains available for 30 days. Should you need longer, your account manager can extend it.</p>,
   ],
   [
-    'Does the AI work the same on demo?',
-    <p key="a">Yes. The AI uses the same live market data and signals on demo as on a live account.</p>,
+    'Does the AI behave the same way in demo?',
+    <p key="a">Yes. In demo, the AI draws on the same live market data and signals as it does on a live account.</p>,
   ],
-  ['Can I reset my demo balance?', <p key="a">Yes. You can reset your demo balance from your dashboard settings.</p>],
+  ['Is it possible to reset my demo balance?', <p key="a">Yes. You can reset the balance of your demo from the settings in your dashboard.</p>],
   [
-    'Do demo results guarantee live results?',
+    'Will demo results carry over to live trading?',
     <p key="a">
-      No. Live trading involves real money, emotions, slippage and costs, so results can be different.
+      No. Live trading brings real money, emotions, slippage and costs into play, so outcomes may differ.
     </p>,
   ],
 ];
@@ -100,17 +100,17 @@ export default function DemoAccount() {
     <>
       <Seo
         title="Stakemoor Equity Demo Account | Practise AI Trading with Virtual Funds"
-        description="Try AI trading risk-free with a free Stakemoor Equity demo account. Practise with AU$10,000 in virtual funds, test Signal and Automated mode, then go live when you're ready."
+        description="Try AI trading risk-free with a free Stakemoor Equity demo account. Practise with AU$10,000 in virtual funds and test Signal and Automated modes."
       />
 
       <PageHero
-        title="Stakemoor Equity Demo Account: Practise AI Trading, Risk-Free"
-        lead="Want to see how the AI trades before you use real money? A free Stakemoor Equity demo account gives you virtual funds, live market prices and the full dashboard, so you can learn at your own pace with nothing to lose."
+        title="Stakemoor Equity Demo Account: Try AI Trading with No Risk"
+        lead="Interested in seeing how the AI trades before putting real money on the line? A free Stakemoor Equity demo account provides virtual funds, live market prices and the complete dashboard, so you can learn at your own pace with nothing at stake."
         bullets={[
-          'AU$10,000 in virtual funds',
-          'Real-time prices on crypto, forex, gold and shares',
-          'Try Signal mode and Automated mode',
-          'No deposit needed',
+          'AU$10,000 of virtual funds',
+          'Live prices across crypto, forex, gold and shares',
+          'Test Signal mode and Automated mode',
+          'No deposit required',
         ]}
         cta="Open My Free Demo Account"
       />
@@ -118,21 +118,21 @@ export default function DemoAccount() {
       {/* Definition */}
       <section className="section">
         <div className="container">
-          <h2>What Is a Demo Trading Account?</h2>
+          <h2>What Does a Demo Trading Account Mean?</h2>
           <div className="stat-quote" style={{ fontSize: 17 }}>
-            A demo trading account lets you practise trading with virtual money in real market conditions. Prices,
-            charts and tools work just like a live account, but no real money is at risk. It is the safest way to
-            learn how a platform and its AI work before you invest.
+            A demo trading account allows you to practise trading with virtual money under real market conditions.
+            Prices, charts and tools behave just as they do in a live account, but no real money is at risk. It is the
+            safest way to learn how a platform and its AI operate before you invest.
           </div>
         </div>
       </section>
 
-      {/* Features — fact cards + live dashboard */}
+      {/* Features - fact cards + live dashboard */}
       <section className="section section-alt">
         <div className="container">
           <div className="split">
             <div>
-              <h2>What You Get with a Stakemoor Equity Demo Account</h2>
+              <h2>What a Stakemoor Equity Demo Account Includes</h2>
               <div className="fact-grid" style={{ gridTemplateColumns: 'repeat(2, 1fr)', marginTop: 22 }}>
                 {FEATURES.map(([f, inc]) => (
                   <div className="fact-card" key={f}>
@@ -149,10 +149,10 @@ export default function DemoAccount() {
         </div>
       </section>
 
-      {/* How to open — icon steps */}
+      {/* How to open - icon steps */}
       <section className="section">
         <div className="container">
-          <h2>How to Open Your Demo Account</h2>
+          <h2>Steps to Open Your Demo Account</h2>
           <div className="grid-4" style={{ marginTop: 22 }}>
             {STEPS.map((s) => (
               <div className="card" key={s.title}>
@@ -165,10 +165,10 @@ export default function DemoAccount() {
         </div>
       </section>
 
-      {/* Comparison — table */}
+      {/* Comparison - table */}
       <section className="section section-alt">
         <div className="container">
-          <h2>Demo Account vs Live Account</h2>
+          <h2>Demo Account Compared with a Live Account</h2>
           <div className="table-wrap" style={{ marginTop: 22 }}>
             <table>
               <thead>
@@ -192,10 +192,10 @@ export default function DemoAccount() {
         </div>
       </section>
 
-      {/* 2-week plan — fact cards */}
+      {/* 2-week plan - fact cards */}
       <section className="section">
         <div className="container">
-          <h2>Make the Most of Your Demo: A 2-Week Plan</h2>
+          <h2>Getting the Most from Your Demo: A 2-Week Plan</h2>
           <div className="fact-grid" style={{ marginTop: 22 }}>
             {PLAN.map(([d, f]) => (
               <div className="fact-card" key={d}>
@@ -207,8 +207,8 @@ export default function DemoAccount() {
             ))}
           </div>
           <p style={{ marginTop: 18 }}>
-            New to trading? Read our <Link to="/ai-trading-for-beginners">AI Trading for Beginners</Link> guide
-            alongside your demo.
+            Just starting out? Read our <Link to="/ai-trading-for-beginners">AI Trading for Beginners</Link> guide
+            while you use your demo.
           </p>
         </div>
       </section>
@@ -218,19 +218,19 @@ export default function DemoAccount() {
         <div className="container">
           <div className="split">
             <div>
-              <h2>What a Demo Can’t Teach You</h2>
+              <h2>What a Demo Cannot Prepare You For</h2>
               <p className="lead">
-                A demo is a great place to learn, but it is not the same as live trading. Without real money on the
-                line, it is easier to stay calm. Live trades can also face slippage and costs that a demo may not
-                fully show. When you go live, start small and keep the same settings you tested.
+                A demo is an excellent place to learn, though it differs from live trading. When no real money is at
+                stake, staying calm comes more easily. Live trades may also encounter slippage and costs that a demo
+                might not fully reproduce. Once you go live, begin small and retain the settings you tested.
               </p>
             </div>
             <div className="card redflag-card">
-              <h3>Remember</h3>
+              <h3>Keep in Mind</h3>
               <ul className="cross-list" style={{ marginBottom: 0 }}>
-                <li>Live trades can face slippage</li>
-                <li>Live trading includes real costs</li>
-                <li>Real money means real emotions</li>
+                <li>Slippage can affect live trades</li>
+                <li>Real costs apply when trading live</li>
+                <li>Real money brings real emotions</li>
               </ul>
             </div>
           </div>
@@ -242,11 +242,11 @@ export default function DemoAccount() {
         <div className="container">
           <div className="cta-panel">
             <div>
-              <h2>Ready to Go Live?</h2>
+              <h2>Prepared to Trade Live?</h2>
               <p className="lead">
-                When you feel confident, switch to a live account with a minimum deposit of AU$250. Your account
-                manager can help you carry your demo settings across. Read about our{' '}
-                <Link to="/risk-management-tools">Risk Management Tools</Link> before you start.
+                Once you feel confident, move to a live account with a minimum deposit of AU$250. Your account manager
+                can assist you in carrying your demo settings over. Read about our{' '}
+                <Link to="/risk-management-tools">Risk Management Tools</Link> before you begin.
               </p>
             </div>
             <div className="grid-2" style={{ gridTemplateColumns: '1fr' }}>
@@ -260,7 +260,7 @@ export default function DemoAccount() {
                 <span className="stat-value" style={{ display: 'block', marginBottom: 4 }}>
                   AU$250
                 </span>
-                <p style={{ marginBottom: 0 }}>Minimum deposit to go live.</p>
+                <p style={{ marginBottom: 0 }}>Smallest deposit needed to trade live.</p>
               </div>
               <div className="card">
                 <span className="icon-tile">
@@ -272,9 +272,9 @@ export default function DemoAccount() {
                   </svg>
                 </span>
                 <span className="stat-value" style={{ display: 'block', marginBottom: 4 }}>
-                  Same settings
+                  Keep your settings
                 </span>
-                <p style={{ marginBottom: 0 }}>Carry your demo settings across with your account manager’s help.</p>
+                <p style={{ marginBottom: 0 }}>Your account manager can help you transfer your demo settings.</p>
               </div>
             </div>
           </div>
@@ -286,10 +286,10 @@ export default function DemoAccount() {
         <div className="container">
           <div className="cta-panel">
             <div>
-              <h2>Start Practising Today</h2>
+              <h2>Begin Practising Today</h2>
               <p className="lead">
-                Open a free Stakemoor Equity demo account in 2 minutes. No risk, no pressure, just a simple way to see
-                AI trading in action.
+                Open a free Stakemoor Equity demo account in 2 minutes. No risk, no pressure, simply an easy way to
+                watch AI trading at work.
               </p>
             </div>
             <RegistrationForm compact cta="Open My Free Demo Account" />
@@ -300,7 +300,7 @@ export default function DemoAccount() {
       {/* FAQ */}
       <section className="section">
         <div className="container">
-          <h2>Frequently Asked Questions</h2>
+          <h2>Questions You Might Have</h2>
           <FaqList items={FAQ} />
           <RiskBox>
             Demo trading uses virtual funds and does not reflect real trading conditions in full. Live trading of

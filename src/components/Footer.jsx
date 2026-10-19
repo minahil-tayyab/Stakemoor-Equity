@@ -4,6 +4,8 @@ import { SITE } from '../config';
 const EXPLORE = [
   { to: '/about', label: 'About Us' },
   { to: '/how-it-works', label: 'How It Works' },
+  { to: '/features', label: 'Features' },
+  { to: '/reviews', label: 'Reviews' },
   { to: '/what-is-ai-trading', label: 'What Is AI Trading' },
   { to: '/ai-trading-for-beginners', label: 'AI Trading for Beginners' },
   { to: '/review', label: 'Stakemoor Equity Review' },

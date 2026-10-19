@@ -13,8 +13,8 @@ const STEPS = [
         <path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5" />
       </svg>
     ),
-    title: 'Step 1: Create Your Free Account',
-    text: 'Fill in the short form with your name, email and Australian phone number. Registration is free and takes under 2 minutes.',
+    title: 'Step 1: Open Your Account at No Cost',
+    text: 'Complete the brief form with your name, email and Australian phone number. Signing up is free and takes under 2 minutes.',
   },
   {
     icon: (
@@ -23,12 +23,12 @@ const STEPS = [
         <path d="M7 6l5 3 5-3" />
       </svg>
     ),
-    title: 'Step 2: Get a Call from Your Account Manager',
-    text: 'A Stakemoor Equity account manager will call you, usually within 24 hours. They will:',
+    title: 'Step 2: Receive a Call from Your Account Manager',
+    text: 'An account manager from Stakemoor Equity will phone you, normally within 24 hours. During the call they will:',
     list: [
-      'Explain how the platform works',
-      'Ask about your goals and how much risk you are comfortable with',
-      'Help you verify your identity',
+      'Walk you through how the platform operates',
+      'Discuss your goals and the level of risk you are comfortable taking',
+      'Assist you with identity verification',
     ],
   },
   {
@@ -38,8 +38,8 @@ const STEPS = [
         <path d="M3 10h18M7 15h4" />
       </svg>
     ),
-    title: 'Step 3: Fund Your Account',
-    text: 'Deposit a minimum of AU$250 with our partner broker, Vertex Markets. Your money is held by the broker in your own trading account, not by Stakemoor Equity.',
+    title: 'Step 3: Add Funds to Your Account',
+    text: 'Make a deposit of at least AU$250 with our partner broker, Vertex Markets. The broker, rather than Stakemoor Equity, holds your money in your own trading account.',
   },
   {
     icon: (
@@ -48,67 +48,67 @@ const STEPS = [
         <path d="M15 7h6v6" />
       </svg>
     ),
-    title: 'Step 4: Choose a Mode and Start Trading',
-    text: 'Pick Automated mode or Signal mode, set your risk limits, and the AI gets to work. You can track every trade from your dashboard.',
+    title: 'Step 4: Pick a Mode and Begin Trading',
+    text: 'Select Automated mode or Signal mode, define your risk limits, and the AI takes over. Every trade can be followed from your dashboard.',
   },
 ];
 
 const PIPELINE = [
-  ['Collects data', 'Live prices, charts, volume and market news from across crypto, forex, stocks and commodities.'],
-  ['Analyses patterns', 'Machine learning models look for trends, momentum and price patterns.'],
-  ['Checks your rules', 'Every idea is filtered through your risk limits and chosen markets.'],
-  ['Creates a signal', 'A clear buy or sell idea with a suggested entry, stop-loss and take-profit.'],
-  ['Acts or alerts', 'In Automated mode it places the trade. In Signal mode it waits for your approval.'],
+  ['Gathers data', 'Real-time prices, charts, volume and market news covering crypto, forex, stocks and commodities.'],
+  ['Studies patterns', 'Machine learning models search for trends, momentum and price formations.'],
+  ['Applies your rules', 'Each idea passes through your risk limits and selected markets.'],
+  ['Generates a signal', 'A straightforward buy or sell suggestion, complete with a proposed entry, stop-loss and take-profit.'],
+  ['Takes action or alerts you', 'In Automated mode the trade is placed for you. In Signal mode it awaits your approval.'],
 ];
 
 const MODES = [
   {
     title: 'Automated Mode',
     points: [
-      'Who places trades: the AI, within your limits',
-      'Time needed: very little',
-      'Best for: busy people and beginners',
-      'Can you switch? Yes, at any time',
+      'Who opens trades: the AI, within the limits you set',
+      'Time required: minimal',
+      'Ideal for: busy people and those new to trading',
+      'Can you change modes? Yes, whenever you like',
     ],
   },
   {
     title: 'Signal Mode',
     points: [
-      'Who places trades: you, after reviewing the signal',
-      'Time needed: a few minutes a day',
-      'Best for: people who want full control',
-      'Can you switch? Yes, at any time',
+      'Who opens trades: you, once you have reviewed the signal',
+      'Time required: a few minutes each day',
+      'Ideal for: people who prefer complete control',
+      'Can you change modes? Yes, whenever you like',
     ],
   },
 ];
 
 const CONTROLS = [
-  ['Stop-loss', 'Closes a trade if the price moves too far against you'],
-  ['Take-profit', 'Locks in gains when a price target is hit'],
-  ['Daily limit', 'Caps how much can be traded each day'],
-  ['Market choice', 'Turn markets on or off, such as crypto only'],
-  ['Pause button', 'Stop all automated trading with one click'],
+  ['Stop-loss', 'Ends a trade when the price moves too far against your position'],
+  ['Take-profit', 'Secures your gains once a price target is reached'],
+  ['Daily limit', 'Sets a ceiling on how much can be traded per day'],
+  ['Market selection', 'Switch individual markets on or off, for example crypto only'],
+  ['Pause control', 'Halt all automated trading with a single click'],
 ];
 
 const DASHBOARD = [
-  'Open and closed trades in real time',
-  'Account balance and trade history',
-  'Current AI signals and settings',
-  'Deposit and withdrawal requests',
+  'Active and completed trades as they happen',
+  'Your account balance and trading history',
+  'Live AI signals along with your settings',
+  'Requests to deposit or withdraw funds',
 ];
 
 const TRADES = [
-  { sym: 'XAU/USD', meta: 'Buy · Automated mode', pnl: '+AU$42.10', up: true },
-  { sym: 'AUD/USD', meta: 'Sell · Signal mode', pnl: '-AU$8.60', up: false },
-  { sym: 'BTC/USD', meta: 'Buy · Automated mode', pnl: '+AU$95.40', up: true },
+  { sym: 'XAU/USD', meta: 'Buy order · Automated mode', pnl: '+AU$42.10', up: true },
+  { sym: 'AUD/USD', meta: 'Sell order · Signal mode', pnl: '-AU$8.60', up: false },
+  { sym: 'BTC/USD', meta: 'Buy order · Automated mode', pnl: '+AU$95.40', up: true },
 ];
 
 const MONEY = [
-  ['Minimum deposit', 'AU$250'],
-  ['Deposit methods', 'Bank transfer, debit/credit card'],
-  ['Where funds are held', 'With Vertex Markets, in your own account'],
-  ['Withdrawals', 'Request any time from your dashboard'],
-  ['Withdrawal time', '1–3 business days'],
+  ['Smallest deposit', 'AU$250'],
+  ['Ways to deposit', 'Bank transfer, debit/credit card'],
+  ['Who holds your funds', 'Vertex Markets, in an account in your name'],
+  ['Withdrawing funds', 'Request any time from your dashboard'],
+  ['Time to withdraw', '1–3 business days'],
 ];
 
 const NEEDS = [
@@ -120,8 +120,8 @@ const NEEDS = [
         <path d="M5 17l3.5-3 3 2 4-3.5" />
       </svg>
     ),
-    title: 'Be 18 or older',
-    text: 'And live in Australia',
+    title: 'Be at least 18 years old',
+    text: 'And reside in Australia',
   },
   {
     icon: (
@@ -130,8 +130,8 @@ const NEEDS = [
         <path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5" />
       </svg>
     ),
-    title: 'A valid photo ID',
-    text: 'Such as a driver licence or passport',
+    title: 'Current photo identification',
+    text: 'For example, a driver licence or passport',
   },
   {
     icon: (
@@ -140,8 +140,8 @@ const NEEDS = [
         <path d="M5 9.5V20h14V9.5" />
       </svg>
     ),
-    title: 'Proof of address',
-    text: 'Such as a recent bill or bank statement',
+    title: 'Evidence of your address',
+    text: 'For example, a recent utility bill or bank statement',
   },
   {
     icon: (
@@ -150,8 +150,8 @@ const NEEDS = [
         <path d="M12 7v10M15.5 9.5c-.7-1-2-1.5-3.5-1.5-1.7 0-3 .8-3 2s1.2 1.7 3 2 3.5.8 3.5 2-1.3 2-3.5 2c-1.5 0-2.8-.5-3.5-1.5" />
       </svg>
     ),
-    title: 'A minimum deposit',
-    text: 'Of AU$250',
+    title: 'An initial deposit',
+    text: 'Of AU$250 or more',
   },
   {
     icon: (
@@ -160,40 +160,40 @@ const NEEDS = [
         <path d="M8 20h8M12 16v4" />
       </svg>
     ),
-    title: 'A device with a web browser',
-    text: 'No app download needed',
+    title: 'A device that can access the web',
+    text: 'No app download required',
   },
 ];
 
 const FAQ = [
   [
-    'How does Stakemoor Equity work?',
+    'How does the Stakemoor Equity platform operate?',
     <p key="a">
-      Stakemoor Equity uses AI to scan markets 24/7 and create trade signals. You either approve each trade yourself or
-      let the platform trade automatically within your limits.
+      Stakemoor Equity relies on AI to monitor markets 24/7 and generate trade signals. You can approve every trade
+      personally or allow the platform to trade automatically within your limits.
     </p>,
   ],
   [
-    'Do I need trading experience?',
+    'Is prior trading experience necessary?',
     <p key="a">
-      No. The platform is built for beginners, and your account manager helps you set everything up.
+      No. The platform is designed with beginners in mind, and your account manager assists with setting everything up.
     </p>,
   ],
   [
-    'How long does it take to start?',
+    'How much time is needed before I can begin?',
     <p key="a">
-      Registration takes about 2 minutes. Most users are verified and ready to trade within 1–2 business days.
+      Signing up takes around 2 minutes. Most users complete verification and are ready to trade within 1–2 business days.
     </p>,
   ],
   [
-    'Can I stop the AI at any time?',
-    <p key="a">Yes. You can pause automated trading or switch to Signal mode whenever you want.</p>,
+    'Am I able to pause the AI whenever I want?',
+    <p key="a">Yes. Automated trading can be paused, or you can move to Signal mode, at any point.</p>,
   ],
   [
-    'Does the AI always make profitable trades?',
+    'Will every AI trade be a winner?',
     <p key="a">
-      No. AI improves speed and analysis, but some trades will lose money. Always set limits and only trade what you
-      can afford to lose.
+      No. AI enhances speed and analysis, yet some trades will still lose money. Always set limits and trade only with
+      funds you can afford to lose.
     </p>,
   ],
 ];
@@ -203,19 +203,19 @@ export default function HowItWorks() {
     <>
       <Seo
         title="How Does Stakemoor Equity Work? AI Trading Explained in 4 Steps"
-        description="See how Stakemoor Equity works, from free sign-up to your first AI trade. Learn what the AI does, how to set risk limits and how deposits and withdrawals work."
+        description="See how Stakemoor Equity works, from free sign-up to your first AI trade. Learn what the AI does, risk limits and deposits and withdrawals."
       />
 
       <PageHero
-        title="How Does Stakemoor Equity Work? AI Trading Made Simple"
-        lead="Stakemoor Equity does the hard part of trading for you: it watches the markets, studies the data and spots possible trades. You stay in control of your money, your limits and every setting. Here is exactly how Stakemoor Equity works, step by step."
+        title="How Does Stakemoor Equity Work? AI Trading Explained Simply"
+        lead="Stakemoor Equity takes care of the difficult side of trading: it monitors the markets, analyses the data and identifies potential trades. You remain in charge of your funds, your limits and every setting. Here is precisely how Stakemoor Equity works, one step at a time."
         cta="Register Free in 2 Minutes"
       />
 
       {/* 4 steps - icon cards */}
       <section className="section">
         <div className="container">
-          <h2>Getting Started with Stakemoor Equity in 4 Steps</h2>
+          <h2>Begin with Stakemoor Equity in 4 Steps</h2>
           <div className="grid-4" style={{ marginTop: 22 }}>
             {STEPS.map((s) => (
               <div className="card" key={s.title}>
@@ -240,17 +240,17 @@ export default function HowItWorks() {
         <div className="container">
           <div className="split">
             <div>
-              <h2>What the Stakemoor Equity AI Does Behind the Scenes</h2>
+              <h2>How the Stakemoor Equity AI Works Behind the Scenes</h2>
               <p>
-                Here is what happens every time the AI looks for a trade. This loop runs 24/7, so the platform keeps
-                watching the markets even when you are not.
+                This is what takes place each time the AI searches for a trade. The cycle runs 24/7, so the platform
+                keeps an eye on the markets even while you are away.
               </p>
               <ul className="check-list">
-                <li>Collects data: live prices, charts, volume and market news from across crypto, forex, stocks and commodities.</li>
-                <li>Analyses patterns: machine learning models look for trends, momentum and price patterns.</li>
-                <li>Checks your rules: every idea is filtered through your risk limits and chosen markets.</li>
-                <li>Creates a signal: a clear buy or sell idea with a suggested entry, stop-loss and take-profit.</li>
-                <li>Acts or alerts: in Automated mode it places the trade. In Signal mode it waits for your approval.</li>
+                <li>Gathers data: real-time prices, charts, volume and market news across crypto, forex, stocks and commodities.</li>
+                <li>Studies patterns: machine learning models search for trends, momentum and price formations.</li>
+                <li>Applies your rules: each idea passes through your risk limits and selected markets.</li>
+                <li>Generates a signal: a straightforward buy or sell suggestion with a proposed entry, stop-loss and take-profit.</li>
+                <li>Takes action or alerts you: in Automated mode the trade is placed. In Signal mode it awaits your approval.</li>
               </ul>
             </div>
             <div className="pipeline">
@@ -271,7 +271,7 @@ export default function HowItWorks() {
       {/* Modes - compare cards */}
       <section className="section">
         <div className="container">
-          <h2>Automated Mode vs Signal Mode</h2>
+          <h2>Automated Mode Compared with Signal Mode</h2>
           <div className="compare">
             {MODES.map((m) => (
               <div className="card" key={m.title}>
@@ -290,8 +290,8 @@ export default function HowItWorks() {
       {/* Risk controls - full-width icon rows */}
       <section className="section section-alt">
         <div className="container">
-          <h2>You Stay in Control of Risk</h2>
-          <p className="lead">The AI only works inside the rules you set. You can adjust these at any time:</p>
+          <h2>Risk Stays Under Your Control</h2>
+          <p className="lead">The AI operates solely within the rules you establish. You are free to adjust them whenever you like:</p>
           <div style={{ marginTop: 22 }}>
             {CONTROLS.map(([title, text]) => (
               <div className="protect-row" key={title}>
@@ -316,9 +316,9 @@ export default function HowItWorks() {
         <div className="container">
           <div className="split">
             <div>
-              <h2>Your Stakemoor Equity Dashboard</h2>
+              <h2>Inside Your Stakemoor Equity Dashboard</h2>
               <p className="lead">
-                Everything is in one simple, browser-based dashboard. No app download needed.
+                It all sits in a single, easy-to-use dashboard that runs in your browser. There is no app to download.
               </p>
               <ul className="check-list">
                 {DASHBOARD.map((d) => (
@@ -328,8 +328,8 @@ export default function HowItWorks() {
             </div>
             <div className="trades-card">
               <div className="trades-head">
-                <span>Recent trades</span>
-                <span style={{ color: 'var(--ok)' }}>● Live</span>
+                <span>Latest trades</span>
+                <span style={{ color: 'var(--ok)' }}>● Real time</span>
               </div>
               {TRADES.map((t) => (
                 <div className="trade-row" key={t.sym}>
@@ -348,13 +348,13 @@ export default function HowItWorks() {
       {/* Deposits & withdrawals */}
       <section className="section section-alt">
         <div className="container">
-          <h2>How Deposits and Withdrawals Work</h2>
+          <h2>Deposits and Withdrawals Explained</h2>
           <div className="table-wrap">
             <table>
               <thead>
                 <tr>
-                  <th>Item</th>
-                  <th>Details</th>
+                  <th>Topic</th>
+                  <th>Information</th>
                 </tr>
               </thead>
               <tbody>
@@ -373,7 +373,7 @@ export default function HowItWorks() {
       {/* What you need - full-width icon rows */}
       <section className="section">
         <div className="container">
-          <h2>What You Need to Get Started</h2>
+          <h2>What You Will Need Before You Begin</h2>
           <div style={{ marginTop: 22 }}>
             {NEEDS.map((n) => (
               <div className="protect-row" key={n.title}>
@@ -393,13 +393,13 @@ export default function HowItWorks() {
         <div className="container">
           <div className="cta-panel">
             <div>
-                            <h2>Ready to See How Stakemoor Equity Works for You?</h2>
+                            <h2>Ready to Find Out How Stakemoor Equity Could Work for You?</h2>
               <p className="lead">
-                Sign up free, talk to your account manager, and decide if AI trading fits your goals. There is no cost
-                to register.
+                Register at no cost, speak with your account manager and decide whether AI trading suits your goals.
+                Registration is completely free.
               </p>
               <p>
-                Want to know more first? Read our full <Link to="/review">Stakemoor Equity Review</Link>.
+                Would you like more detail first? Read our full <Link to="/review">Stakemoor Equity Review</Link>.
               </p>
             </div>
             <RegistrationForm compact cta="Start My Free Registration" />
@@ -410,7 +410,7 @@ export default function HowItWorks() {
       {/* FAQ */}
       <section className="section">
         <div className="container">
-          <h2>How Stakemoor Equity Works: FAQs</h2>
+          <h2>Stakemoor Equity: Common Questions</h2>
           <FaqList items={FAQ} />
           <RiskBox>
             Trading crypto, forex and CFDs involves high risk and may not suit every investor. You could lose some or

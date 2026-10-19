@@ -10,16 +10,16 @@ import danielPhoto from '../assets/team/daniel-ross.jpg';
 import sarahPhoto from '../assets/team/sarah-bennett.jpg';
 
 const TEAM = [
-  { photo: marcusPhoto, name: 'Marcus Hale', role: 'Founder & CEO - 10+ years in financial markets' },
-  { photo: priyaPhoto, name: 'Priya Nair', role: 'Head of AI / Data Science - background in machine learning' },
+  { photo: marcusPhoto, name: 'Marcus Hale', role: 'Founder & CEO - 10+ years working in financial markets' },
+  { photo: priyaPhoto, name: 'Priya Nair', role: 'Head of AI / Data Science - machine learning background' },
   { photo: danielPhoto, name: 'Daniel Ross', role: 'Head of Compliance - AML/KYC and regulatory experience' },
-  { photo: sarahPhoto, name: 'Sarah Bennett', role: 'Client Success Lead - manages the account manager team' },
+  { photo: sarahPhoto, name: 'Sarah Bennett', role: 'Client Success Lead - leads our account manager team' },
 ];
 
 const TIMELINE = [
-  ['2024', 'Stakemoor Equity is founded by our team after seeing how little everyday Australians could rely on the AI tools professionals use.'],
-  ['2025', 'The platform launches: AI scanning across crypto, forex, stocks, commodities and indices in one browser-based dashboard.'],
-  ['Today', 'We help Australians trade with AI-assisted signals, clear risk limits and real human support on Australian hours.'],
+  ['2024', 'Stakemoor Equity is founded by our team after we saw how little access everyday Australians had to the AI tools used by professionals.'],
+  ['2025', 'The platform launches: AI scanning for crypto, forex, stocks, commodities and indices, all within a single browser-based dashboard.'],
+  ['Today', 'We help Australians trade using AI-assisted signals, defined risk limits and genuine human support during Australian hours.'],
 ];
 
 const VALUES = [
@@ -30,8 +30,8 @@ const VALUES = [
         <circle cx="12" cy="12" r="3" />
       </svg>
     ),
-    title: 'Transparency First',
-    text: 'No hidden fees, no fake promises. We show the risks as clearly as the benefits.',
+    title: 'Honesty Comes First',
+    text: 'There are no hidden charges and no empty promises. We explain the risks just as clearly as the benefits.',
   },
   {
     icon: (
@@ -42,8 +42,8 @@ const VALUES = [
         <path d="M15 17.4H7a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3h11a3 3 0 0 1 3 3v3" />
       </svg>
     ),
-    title: 'You Stay in Control',
-    text: 'The AI works for you, inside the limits you set. You can pause, change or withdraw at any time.',
+    title: 'Control Stays with You',
+    text: 'The AI operates for you, within the limits you define. You may pause, adjust or withdraw whenever you wish.',
   },
   {
     icon: (
@@ -52,8 +52,8 @@ const VALUES = [
         <path d="M9 12l2 2 4-4" />
       </svg>
     ),
-    title: 'Safety Over Speed',
-    text: 'We would rather grow slowly with happy, well-informed users than fast with surprised ones.',
+    title: 'Safety Before Speed',
+    text: 'We would rather expand gradually with satisfied, well-informed users than quickly with people caught off guard.',
   },
   {
     icon: (
@@ -64,8 +64,8 @@ const VALUES = [
         <path d="M19 20v-2.5a3.5 3.5 0 0 0-3.5-3.5h-7A3.5 3.5 0 0 0 5 17.5V20" />
       </svg>
     ),
-    title: 'Real Human Support',
-    text: 'Every user gets a dedicated account manager on Australian hours.',
+    title: 'Genuine Human Help',
+    text: 'Each user is assigned a dedicated account manager available during Australian hours.',
   },
 ];
 
@@ -76,8 +76,8 @@ const PROTECTS = [
         <path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z" />
       </svg>
     ),
-    title: 'Licensed Broker Partner',
-    text: 'Your funds are held by Vertex Markets, AFSL 412345, not by Stakemoor Equity.',
+    title: 'Regulated Broker Partner',
+    text: 'It is Vertex Markets, AFSL 412345, that holds your money, not Stakemoor Equity.',
   },
   {
     icon: (
@@ -87,8 +87,8 @@ const PROTECTS = [
         <path d="M5 17l3.5-3 3 2 4-3.5" />
       </svg>
     ),
-    title: 'Identity Checks (KYC/AML)',
-    text: 'Every account is verified to stop fraud and money laundering.',
+    title: 'Identity Verification (KYC/AML)',
+    text: 'We verify every account to guard against fraud and money laundering.',
   },
   {
     icon: (
@@ -97,8 +97,8 @@ const PROTECTS = [
         <path d="M8 11V7.5a4 4 0 0 1 8 0V11" />
       </svg>
     ),
-    title: 'Bank-Level Encryption',
-    text: '256-bit SSL across the entire platform.',
+    title: 'Bank-Grade Encryption',
+    text: 'The whole platform uses 256-bit SSL.',
   },
   {
     icon: (
@@ -108,8 +108,8 @@ const PROTECTS = [
         <path d="M8.5 12.5l2.5 2.5 4.5-5" />
       </svg>
     ),
-    title: 'No Pressure Selling',
-    text: 'Our team will never push you to deposit more than you are comfortable with.',
+    title: 'No Pushy Sales Tactics',
+    text: 'Our team will never pressure you into depositing beyond what feels right for you.',
   },
   {
     icon: (
@@ -118,55 +118,55 @@ const PROTECTS = [
         <path d="M8 20h8M12 16v4" />
       </svg>
     ),
-    title: 'We Never Ask for Passwords',
-    text: 'No bank PINs or remote access to your device. Ever.',
+    title: 'Passwords Are Never Requested',
+    text: 'We will never ask for bank PINs or remote access to your device.',
   },
 ];
 
 const FACTS = [
-  ['Company name', 'Stakemoor Equity Pty Ltd'],
-  ['ABN', '51 234 567 890'],
-  ['Registered address', 'Level 12, 123 Collins Street, Melbourne VIC 3000'],
-  ['Broker partner', 'Vertex Markets, AFSL 412345'],
-  ['Markets', 'Crypto, forex, stocks, commodities, indices'],
-  ['Minimum deposit', 'AU$250'],
-  ['Support hours', 'Mon–Fri, 9am–6pm AEST'],
-  ['Contact', 'support@stakemoorequity-au.net | 1800 786 456'],
+  ['Registered company', 'Stakemoor Equity Pty Ltd'],
+  ['Australian Business Number (ABN)', '51 234 567 890'],
+  ['Registered office', 'Level 12, 123 Collins Street, Melbourne VIC 3000'],
+  ['Partner broker', 'Vertex Markets, AFSL 412345'],
+  ['Trading markets', 'Crypto, forex, stocks, commodities, indices'],
+  ['Smallest deposit', 'AU$250'],
+  ['When support is available', 'Mon–Fri, 9am–6pm AEST'],
+  ['How to reach us', 'support@stakemoorequity-au.net | 1800 786 456'],
 ];
 
 const FAQ = [
   [
-    'Who owns Stakemoor Equity?',
+    'Whose company is Stakemoor Equity?',
     <p key="a">
-      Stakemoor Equity is operated by Stakemoor Equity Pty Ltd, ABN 51 234 567 890. Our leadership team is listed on
-      this page.
+      Stakemoor Equity is operated by Stakemoor Equity Pty Ltd, ABN 51 234 567 890. You can find our leadership team
+      listed on this page.
     </p>,
   ],
   [
-    'Where is Stakemoor Equity based?',
+    'What is the location of Stakemoor Equity?',
     <p key="a">
-      Stakemoor Equity serves Australian users only. Our registered address is Level 12, 123 Collins Street, Melbourne
-      VIC 3000.
+      Stakemoor Equity serves Australian users exclusively. Our registered address is Level 12, 123 Collins Street,
+      Melbourne VIC 3000.
     </p>,
   ],
   [
-    'Is Stakemoor Equity regulated?',
+    'Does Stakemoor Equity fall under regulation?',
     <p key="a">
-      Stakemoor Equity is a technology platform. Client funds are held and trades are executed by our partner broker,
-      Vertex Markets, which holds AFSL 412345 issued by ASIC.
+      Stakemoor Equity is a technology platform. Our partner broker, Vertex Markets, holds client funds and executes
+      trades under AFSL 412345, issued by ASIC.
     </p>,
   ],
   [
-    'How can I contact Stakemoor Equity?',
+    'What is the best way to reach Stakemoor Equity?',
     <p key="a">
-      Email support@stakemoorequity-au.net, call 1800 786 456, or use the form on our Contact page.
+      You can email support@stakemoorequity-au.net, phone 1800 786 456, or complete the form on our Contact page.
     </p>,
   ],
   [
-    'Does Stakemoor Equity give financial advice?',
+    'Is financial advice offered by Stakemoor Equity?',
     <p key="a">
-      No. Stakemoor Equity provides AI tools and general information only. Consider speaking with a licensed financial
-      adviser before investing.
+      No. Stakemoor Equity supplies AI tools and general information only. Before investing, consider consulting a
+      licensed financial adviser.
     </p>,
   ],
 ];
@@ -176,12 +176,12 @@ export default function About() {
     <>
       <Seo
         title="About Stakemoor Equity | The Team Behind Australia's AI Trading Platform"
-        description="About Stakemoor Equity: who we are, who is behind the platform, how we protect Australian investors and why we built simple, transparent AI trading."
+        description="About Stakemoor Equity: the team behind Australia's AI trading platform, how we protect investors and why we built simple, transparent trading."
       />
 
       <PageHero
-        title="About Stakemoor Equity: Making AI Trading Clear and Safe for Australians"
-        lead="Stakemoor Equity is an Australian-focused AI trading platform. We built it for one reason: to give everyday people access to the same kind of data-driven trading tools that big investors use, without the jargon, the hype or the hidden catches."
+        title="About Stakemoor Equity: AI Trading Made Clear and Secure for Australians"
+        lead="Stakemoor Equity is an AI trading platform focused on Australia. We created it for a single purpose: to bring everyday people the same data-driven trading tools that large investors enjoy, free of jargon, hype and hidden catches."
         cta="Register Free"
       />
 
@@ -190,16 +190,17 @@ export default function About() {
         <div className="container">
           <div className="split">
             <div>
-                            <h2>Our Story</h2>
+              <h2>How We Began</h2>
               <p>
-                Stakemoor Equity started in 2024 when our founding team saw a gap in the market. Professional traders
-                had powerful AI tools. Everyday Australians had confusing apps, endless charts and, too often, risky
-                “get rich quick” offers.
+                Stakemoor Equity began in 2024, when our founding team noticed a clear gap. Professional traders had
+                access to powerful AI tools. Everyday Australians, by contrast, faced confusing apps, endless charts
+                and, all too often, risky “get rich quick” offers.
               </p>
               <p>
-                We set out to build something different: a platform that does the heavy research with AI, keeps the
-                investor in control and is honest about risk from day one. Today, Stakemoor Equity helps Australians
-                trade crypto, forex, stocks, commodities and indices from one simple, browser-based dashboard.
+                We set out to create something different: a platform that handles the demanding research through AI,
+                leaves the investor in charge and is upfront about risk from the very start. Today, Stakemoor Equity
+                helps Australians trade crypto, forex, stocks, commodities and indices from a single, straightforward,
+                browser-based dashboard.
               </p>
             </div>
             <div className="timeline">
@@ -221,13 +222,13 @@ export default function About() {
         <div className="container">
           <div className="mission-panel">
                         <p className="mission-statement">
-              To make smart, AI-assisted trading simple, transparent and accessible for every Australian.
+              To make intelligent, AI-assisted trading straightforward, transparent and available to every Australian.
             </p>
             <div className="badge-row" style={{ justifyContent: 'center', marginTop: 4 }}>
-              <span className="badge">AU$250 starting point</span>
-              <span className="badge">Plain-English signals</span>
-              <span className="badge">Clear fees</span>
-              <span className="badge">Real people to talk to</span>
+              <span className="badge">AU$250 to begin</span>
+              <span className="badge">Signals in plain English</span>
+              <span className="badge">Transparent fees</span>
+              <span className="badge">Actual people to speak with</span>
             </div>
           </div>
         </div>
@@ -236,10 +237,9 @@ export default function About() {
       {/* Team - avatar cards */}
       <section className="section">
         <div className="container">
-          <h2>Who Is Behind Stakemoor Equity?</h2>
+          <h2>Who Runs Stakemoor Equity?</h2>
           <p className="lead">
-            Stakemoor Equity is run by a team of traders, data scientists and support specialists. Our leadership
-            team:
+            Stakemoor Equity is led by traders, data scientists and support specialists. Meet our leadership team:
           </p>
           <div className="grid-4">
             {TEAM.map((t) => (
@@ -256,7 +256,7 @@ export default function About() {
       {/* Values */}
       <section className="section section-alt">
         <div className="container">
-          <h2>What We Believe In</h2>
+          <h2>The Values We Hold</h2>
           <div className="grid-2">
             {VALUES.map((v) => (
               <div className="card" key={v.title}>
@@ -272,7 +272,7 @@ export default function About() {
       {/* Safety - full-width icon rows */}
       <section className="section">
         <div className="container">
-          <h2>How Stakemoor Equity Protects Australian Investors</h2>
+          <h2>How We Safeguard Australian Investors</h2>
           <div style={{ marginTop: 22 }}>
             {PROTECTS.map((p) => (
               <div className="protect-row" key={p.title}>
@@ -292,16 +292,16 @@ export default function About() {
         <div className="container">
           <div className="split">
             <div>
-              <h2>Our Stand Against Investment Scams</h2>
-              <p>Fake websites and callers sometimes copy trusted brand names. To stay safe:</p>
+              <h2>Our Position on Investment Scams</h2>
+              <p>Fraudulent websites and callers sometimes misuse well-known brand names. To protect yourself:</p>
               <ul className="check-list">
-                <li>Only use our official website: stakemoorequity-au.net</li>
-                <li>Only trust emails from @stakemoorequity-au.net</li>
-                <li>If in doubt, hang up and call us back on 1800 786 456</li>
-                <li>Report suspected scams to Scamwatch (scamwatch.gov.au)</li>
+                <li>Use only our official website: stakemoorequity-au.net</li>
+                <li>Treat only emails from @stakemoorequity-au.net as genuine</li>
+                <li>When unsure, end the call and ring us back on 1800 786 456</li>
+                <li>Report any suspected scam to Scamwatch (scamwatch.gov.au)</li>
               </ul>
               <p>
-                Learn more in our <Link to="/review">Stakemoor Equity Review</Link>.
+                You can read more in our <Link to="/review">Stakemoor Equity Review</Link>.
               </p>
             </div>
             <div className="grid-2" style={{ gridTemplateColumns: '1fr' }}>
@@ -310,7 +310,7 @@ export default function About() {
                   $2.18B
                 </span>
                 <p style={{ marginBottom: 0 }}>
-                  Australians reported $2.18 billion in scam losses in 2025, according to the ACCC.
+                  According to the ACCC, Australians reported $2.18 billion in losses to scams during 2025.
                 </p>
               </div>
               <div className="card">
@@ -318,7 +318,8 @@ export default function About() {
                   $837.7M
                 </span>
                 <p style={{ marginBottom: 0 }}>
-                  Investment scams were the biggest category, according to the ACCC. We take that seriously.
+                  The ACCC reports that investment scams made up the largest category. We treat this issue with the
+                  seriousness it deserves.
                 </p>
               </div>
             </div>
@@ -329,7 +330,7 @@ export default function About() {
       {/* Company facts - fact cards */}
       <section className="section">
         <div className="container">
-          <h2>Stakemoor Equity at a Glance</h2>
+          <h2>Stakemoor Equity in Brief</h2>
           <div className="fact-grid">
             {FACTS.map(([label, value]) => (
               <div className="fact-card" key={label}>
@@ -346,15 +347,15 @@ export default function About() {
         <div className="container">
           <div className="cta-panel">
             <div>
-                            <h2>Our Promise to You</h2>
+                            <h2>Our Commitment to You</h2>
               <p className="lead">
-                Four commitments we make to every Australian who trades with Stakemoor Equity:
+                These are the four commitments we make to every Australian trading with Stakemoor Equity:
               </p>
             </div>
             <div className="grid-2">
               {[
                 {
-                  text: 'We will always tell you the risks before you invest.',
+                  text: 'We will always explain the risks before you invest.',
                   icon: (
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                       <path d="M12 3l10 18H2z" />
@@ -363,7 +364,7 @@ export default function About() {
                   ),
                 },
                 {
-                  text: 'We will never promise guaranteed profits.',
+                  text: 'We will never claim that profits are guaranteed.',
                   icon: (
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                       <path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z" />
@@ -372,7 +373,7 @@ export default function About() {
                   ),
                 },
                 {
-                  text: 'We will make withdrawals simple and clear.',
+                  text: 'We will keep withdrawals straightforward and transparent.',
                   icon: (
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                       <rect x="3" y="6" width="18" height="13" rx="2" />
@@ -381,7 +382,7 @@ export default function About() {
                   ),
                 },
                 {
-                  text: 'We will treat your data and money with care.',
+                  text: 'We will handle your data and money responsibly.',
                   icon: (
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                       <rect x="4" y="11" width="16" height="10" rx="2" />
@@ -405,13 +406,13 @@ export default function About() {
         <div className="container">
           <div className="cta-panel">
             <div>
-                            <h2>Join Stakemoor Equity Today</h2>
+                            <h2>Become Part of Stakemoor Equity Today</h2>
               <p className="lead">
-                See how AI-assisted trading can work for you. Registration is free, takes 2 minutes, and your account
-                manager will guide you from there.
+                Discover how AI-assisted trading could work for you. Signing up is free, takes 2 minutes, and your
+                account manager will support you from that point on.
               </p>
               <p>
-                Want to see the process first? Read{' '}
+                Would you like to see the process first? Read{' '}
                 <Link to="/how-it-works">How Stakemoor Equity Works</Link>.
               </p>
             </div>
@@ -423,7 +424,7 @@ export default function About() {
       {/* FAQ */}
       <section className="section section-alt">
         <div className="container">
-          <h2>About Stakemoor Equity: FAQs</h2>
+          <h2>Stakemoor Equity: Your Questions Answered</h2>
           <FaqList items={FAQ} />
           <RiskBox>
             Trading crypto, forex and CFDs involves high risk and may not suit every investor. You could lose some or

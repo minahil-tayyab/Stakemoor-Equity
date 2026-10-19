@@ -11,10 +11,10 @@ import jamesPhoto from '../assets/testimonials/james.jpg';
 import priyaPhoto from '../assets/testimonials/priya.jpg';
 
 const TRUST = [
-  'Start from AU$250 - a small, sensible first step',
-  'No app needed - works in any web browser',
-  'Bank-level encryption - your details stay protected',
-  'Support on Aussie hours - real help when you need it',
+  'Begin with just AU$250 - a modest, sensible first step',
+  'Nothing to download - it runs in any web browser',
+  'Bank-grade encryption - your information remains secure',
+  'Help during Australian hours - genuine support whenever you need it',
 ];
 
 const MARKETS = [
@@ -26,7 +26,7 @@ const MARKETS = [
       </svg>
     ),
     title: 'Crypto',
-    text: 'Trade Bitcoin, Ethereum and other popular coins. The AI tracks fast price swings that are hard to follow by hand.',
+    text: 'Buy and sell Bitcoin, Ethereum and other well-known coins. The AI follows rapid price moves that are difficult to track manually.',
     to: '/ai-crypto-trading',
   },
   {
@@ -37,7 +37,7 @@ const MARKETS = [
       </svg>
     ),
     title: 'Forex',
-    text: 'Follow major pairs like AUD/USD and EUR/USD. Signals are timed with the Sydney, London and New York sessions in mind.',
+    text: 'Watch leading pairs such as AUD/USD and EUR/USD. Signals are timed around the Sydney, London and New York sessions.',
     to: '/ai-forex-trading',
   },
   {
@@ -47,7 +47,7 @@ const MARKETS = [
       </svg>
     ),
     title: 'Stocks',
-    text: 'Keep an eye on big names from Australia and overseas. The AI flags trend changes and unusual volume.',
+    text: 'Stay across major companies at home and abroad. The AI highlights shifts in trends and out-of-the-ordinary volume.',
     to: '/ai-stock-trading',
   },
   {
@@ -57,7 +57,7 @@ const MARKETS = [
       </svg>
     ),
     title: 'Commodities',
-    text: 'Gold, oil and other raw materials often move with world news. The AI helps you spot those shifts early.',
+    text: 'Gold, oil and other raw materials tend to react to global news. The AI helps you notice those changes early.',
     to: '/ai-gold-trading',
   },
 ];
@@ -69,8 +69,8 @@ const FEATURES = [
         <path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z" />
       </svg>
     ),
-    title: 'AI Market Scanning',
-    text: 'Checks thousands of price movements every minute, day and night.',
+    title: 'AI Market Monitoring',
+    text: 'Reviews thousands of price changes every minute, around the clock.',
   },
   {
     icon: (
@@ -79,8 +79,8 @@ const FEATURES = [
         <path d="M15 7h6v6" />
       </svg>
     ),
-    title: 'Clear Trade Signals',
-    text: 'Simple buy or sell ideas with the reason behind each one.',
+    title: 'Straightforward Trade Signals',
+    text: 'Easy-to-follow buy or sell suggestions, each with the reasoning behind it.',
   },
   {
     icon: (
@@ -91,8 +91,8 @@ const FEATURES = [
         <path d="M15 17.4H7a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3h11a3 3 0 0 1 3 3v3" />
       </svg>
     ),
-    title: 'Risk Controls',
-    text: 'Set stop-loss and take-profit levels before you trade.',
+    title: 'Risk Management Tools',
+    text: 'Choose stop-loss and take-profit levels ahead of every trade.',
   },
   {
     icon: (
@@ -102,8 +102,8 @@ const FEATURES = [
         <circle cx="12" cy="15.5" r="0.5" />
       </svg>
     ),
-    title: 'Real-Time Alerts',
-    text: 'Get notified when a market you follow starts to move.',
+    title: 'Live Alerts',
+    text: 'Receive a heads-up when a market on your watchlist begins to shift.',
   },
   {
     icon: (
@@ -112,8 +112,8 @@ const FEATURES = [
         <path d="M3 9h18M8 17h8" />
       </svg>
     ),
-    title: 'Easy Dashboard',
-    text: 'See your balance, open trades and results on one screen.',
+    title: 'Simple Dashboard',
+    text: 'View your balance, active trades and performance all in one place.',
   },
   {
     icon: (
@@ -122,8 +122,8 @@ const FEATURES = [
         <path d="M8 20h8M12 16v4" />
       </svg>
     ),
-    title: 'Works on Any Device',
-    text: 'Use it on your laptop, tablet or phone browser.',
+    title: 'Runs on Every Device',
+    text: 'Access it through the browser on your laptop, tablet or phone.',
   },
 ];
 
@@ -135,8 +135,8 @@ const WHY_AU = [
         <path d="M12 7v5l3 2" />
       </svg>
     ),
-    title: 'Aussie time zones',
-    text: 'Alerts and support fit your day, from Perth to Brisbane.',
+    title: 'Australian time zones',
+    text: 'Support and alerts are timed around your day, from Perth to Brisbane.',
   },
   {
     icon: (
@@ -145,8 +145,8 @@ const WHY_AU = [
         <path d="M12 7v10M15.5 9.5c-.7-1-2-1.5-3.5-1.5-1.7 0-3 .8-3 2s1.2 1.7 3 2 3.5.8 3.5 2-1.3 2-3.5 2c-1.5 0-2.8-.5-3.5-1.5" />
       </svg>
     ),
-    title: 'AUD-friendly',
-    text: 'See your account in Australian dollars and fund it with ease.',
+    title: 'Built for AUD',
+    text: 'Your account is shown in Australian dollars, and adding funds is straightforward.',
   },
   {
     icon: (
@@ -155,8 +155,8 @@ const WHY_AU = [
         <circle cx="12" cy="10" r="2.5" />
       </svg>
     ),
-    title: 'Local focus',
-    text: 'Market coverage includes the ASX and AUD currency pairs.',
+    title: 'Focus on Australia',
+    text: 'Coverage takes in the ASX along with AUD currency pairs.',
   },
   {
     icon: (
@@ -165,43 +165,43 @@ const WHY_AU = [
         <path d="M8 8h8M8 11h5" />
       </svg>
     ),
-    title: 'Plain English',
-    text: 'No heavy jargon. Every signal is easy to understand.',
+    title: 'Everyday Language',
+    text: 'No complicated terminology. Each signal is simple to follow.',
   },
 ];
 
 const COMPARE = [
-  ['Market watching', 'A few hours a day', '24/7'],
-  ['Markets covered', 'Usually one or two', 'Crypto, forex, stocks, commodities'],
-  ['Decision basis', 'Gut feel and news', 'Price data and patterns'],
-  ['Emotional bias', 'High', 'Reduced'],
-  ['Time needed', 'Hours of research', 'Minutes to review signals'],
-  ['Final decision', 'You', 'Still you'],
+  ['Time spent watching markets', 'A few hours each day', '24/7'],
+  ['Markets available', 'Typically one or two', 'Crypto, forex, stocks and commodities'],
+  ['What drives decisions', 'Instinct and headlines', 'Price data and market patterns'],
+  ['Emotional influence', 'Significant', 'Lower'],
+  ['Time required', 'Hours of research', 'A few minutes reviewing signals'],
+  ['Who makes the final call', 'You', 'You, as well'],
 ];
 
 const SAFETY = [
-  ['Encrypted data', 'All personal details are protected with SSL encryption.'],
-  ['Secure accounts', 'Login protection keeps your account private.'],
-  ['Clear terms', 'No hidden fees. Our terms, privacy policy and risk disclosure are easy to find.'],
-  ['You stay in control', 'The AI suggests. You decide. Nothing is traded without your settings.'],
+  ['Data encryption', 'Every personal detail is safeguarded by SSL encryption.'],
+  ['Account security', 'Sign-in safeguards keep your account confidential.'],
+  ['Open terms', 'There are no hidden charges. Our terms, privacy policy and risk disclosure are simple to locate.'],
+  ['Control remains yours', 'The AI makes suggestions. You make the choices. No trade happens outside your settings.'],
 ];
 
 const TESTIMONIALS = [
   {
     photo: sarahPhoto,
-    quote: 'The signals are easy to follow and I never feel rushed into a trade. It just fits around my day.',
+    quote: 'I find the signals simple to follow, and I never feel pushed into a trade. It works around my daily routine.',
     name: 'Sarah',
     city: 'Melbourne, VIC',
   },
   {
     photo: jamesPhoto,
-    quote: 'I had no trading experience at all. The account manager walked me through everything, and I started small.',
+    quote: 'I had never traded before. My account manager guided me through each stage, and I began with a small amount.',
     name: 'James',
     city: 'Brisbane, QLD',
   },
   {
     photo: priyaPhoto,
-    quote: 'I like that it runs in the browser and keeps me updated while I am at work. Withdrawals have been simple too.',
+    quote: 'I appreciate that it works in the browser and keeps me informed while I am at work. Taking money out has been easy as well.',
     name: 'Priya',
     city: 'Perth, WA',
   },
@@ -209,45 +209,45 @@ const TESTIMONIALS = [
 
 const FAQ = [
   [
-    'Is Stakemoor Equity AI available in Australia?',
+    'Can Australians use Stakemoor Equity AI?',
     <p key="a">
-      Yes. Stakemoor Equity AI is built for Australian users and works in every state and territory.
+      Yes. Stakemoor Equity AI is designed for Australians and is available in every state and territory.
     </p>,
   ],
-  ['What is the minimum deposit?', <p key="a">You can start trading from AU$250.</p>],
+  ['How much do I need to deposit to begin?', <p key="a">Trading starts from AU$250.</p>],
   [
-    'Is there a Stakemoor Equity app?',
+    'Does Stakemoor Equity offer an app?',
     <p key="a">
-      No download is needed. Stakemoor Equity AI runs in your web browser on any phone, tablet or computer.
-    </p>,
-  ],
-  [
-    'Do I need trading experience?',
-    <p key="a">
-      No. Signals come with simple explanations, and an account manager can help you get started.
+      Nothing needs to be downloaded. Stakemoor Equity AI works in your web browser on any phone, tablet or computer.
     </p>,
   ],
   [
-    'Is Stakemoor Equity AI legit?',
+    'Is prior trading experience necessary?',
     <p key="a">
-      Stakemoor Equity AI is a real platform with secure sign-up, clear terms and a full risk disclosure. As with
-      any trading, your capital is at risk.
+      Not at all. Each signal includes a plain explanation, and an account manager is available to help you begin.
     </p>,
   ],
   [
-    'How does the AI choose trades?',
+    'Is Stakemoor Equity AI trustworthy?',
     <p key="a">
-      It studies price history, trends and market volume to spot patterns. It then shows you trade ideas you can
-      accept or ignore.
+      Stakemoor Equity AI is a genuine platform offering secure registration, transparent terms and a complete risk
+      disclosure. As with all trading, your capital is at risk.
     </p>,
   ],
   [
-    'Can I withdraw my money?',
-    <p key="a">Yes. You can request a withdrawal from your dashboard at any time.</p>,
+    'How does the AI decide which trades to suggest?',
+    <p key="a">
+      It examines price history, trends and market volume to identify patterns. From there, it presents trade ideas
+      that you are free to accept or disregard.
+    </p>,
   ],
   [
-    'How long does sign-up take?',
-    <p key="a">Less than two minutes. Just fill in the form at the top of this page.</p>,
+    'Am I able to withdraw my funds?',
+    <p key="a">Yes. A withdrawal can be requested from your dashboard whenever you like.</p>,
+  ],
+  [
+    'How much time does registration take?',
+    <p key="a">Under two minutes. Simply complete the form near the top of this page.</p>,
   ],
 ];
 
@@ -256,7 +256,7 @@ export default function Home() {
     <>
       <Seo
         title="Stakemoor Equity AI | AI Trading Platform in Australia from AU$250"
-        description="Stakemoor Equity AI is a browser-based AI trading platform for Australians. Trade crypto, forex, stocks and commodities with AI market insights. Start from AU$250."
+        description="Stakemoor Equity AI is a browser-based AI trading platform for Australians. Trade crypto, forex, stocks and commodities with AI insights from AU$250."
       />
 
       {/* Hero + registration form */}
@@ -265,11 +265,11 @@ export default function Home() {
         <div className="container">
           <div className="hero-grid">
             <div>
-              <span className="tag">Made for Australia</span>
-              <h1>The AI Trading Platform Australia Can Count On</h1>
+              <span className="tag">Designed for Australia</span>
+              <h1>The AI Trading Platform Australians Can Rely On</h1>
               <p className="lead">
-                A straightforward AI trading platform for Australians. It studies the markets, highlights
-                opportunities, and leaves the final call to you.
+                A clear and simple AI trading platform made for Australians. It watches the markets, points out
+                opportunities and lets you make the final decision.
               </p>
               <div className="hero-cta-row">
                 <a href="#register" className="btn">
@@ -305,11 +305,11 @@ export default function Home() {
         <div className="container">
           <div className="split">
             <div>
-              <h2>What Is Stakemoor Equity AI?</h2>
+              <h2>What Exactly Is Stakemoor Equity AI?</h2>
               <p className="lead">
-                Stakemoor Equity AI is an online trading platform built for people in Australia. It uses artificial
-                intelligence to scan crypto, forex, stock and commodity markets, then shows you trade ideas based on
-                real price data. You choose what to act on. There is no app to download, and you can open an account
+                Stakemoor Equity AI is an online trading platform created for Australians. Artificial intelligence
+                scans the crypto, forex, stock and commodity markets, then presents trade ideas grounded in real price
+                data. The choice of what to act on is yours. No app download is required, and accounts can be opened
                 from AU$250.
               </p>
             </div>
@@ -318,26 +318,26 @@ export default function Home() {
         </div>
       </section>
 
-      {/* How it works — 3 steps */}
+      {/* How it works - 3 steps */}
       <section className="section section-alt">
         <div className="container">
-          <h2>Get Started in 3 Simple Steps</h2>
+          <h2>Get Underway in 3 Easy Steps</h2>
           <div className="steps" style={{ marginTop: 22 }}>
             <div className="step">
-              <h3>Step 1 - Sign Up Free</h3>
-              <p>Fill in the short form with your name, email and phone number. It takes less than two minutes.</p>
+              <h3>Step 1 - Register at No Cost</h3>
+              <p>Complete the brief form with your name, email and phone number. The whole process takes under two minutes.</p>
             </div>
             <div className="step">
-              <h3>Step 2 - Fund Your Account</h3>
+              <h3>Step 2 - Add Funds</h3>
               <p>
-                Add from AU$250 using a payment method that suits you. Your account manager can walk you through it.
+                Deposit AU$250 or more with a payment method you prefer. Your account manager is on hand to guide you.
               </p>
             </div>
             <div className="step">
-              <h3>Step 3 - Trade with AI Support</h3>
+              <h3>Step 3 - Trade with AI Assistance</h3>
               <p>
-                The AI watches the markets and flags opportunities. You review them, set your limits, and decide when
-                to trade.
+                The AI monitors the markets and points out opportunities. You look them over, set your limits and choose
+                when to trade.
               </p>
             </div>
           </div>
@@ -349,10 +349,10 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Markets — one platform, four markets */}
+      {/* Markets - one platform, four markets */}
       <section className="section">
         <div className="container">
-          <h2>One Platform, Four Markets</h2>
+          <h2>A Single Platform, Four Markets</h2>
           <LiveTicker />
           <div className="grid-4" style={{ marginTop: 22 }}>
             {MARKETS.map((m) => (
@@ -369,7 +369,7 @@ export default function Home() {
       {/* Key features */}
       <section className="section section-alt">
         <div className="container">
-          <h2>Tools That Make Trading Easier</h2>
+          <h2>Features That Simplify Trading</h2>
           <div className="grid-3" style={{ marginTop: 22 }}>
             {FEATURES.map((f) => (
               <div className="card" key={f.title}>
@@ -385,9 +385,10 @@ export default function Home() {
       {/* Why Australians choose */}
       <section className="section">
         <div className="container">
-          <h2>Built Around How Australians Trade</h2>
+          <h2>Designed Around the Australian Way of Trading</h2>
           <p className="lead">
-            Most trading tools are made for US or European hours. Stakemoor Equity AI is set up for life in Australia.
+            Many trading tools are designed around US or European hours. Stakemoor Equity AI is built for everyday life
+            in Australia.
           </p>
           <div className="grid-4" style={{ marginTop: 22 }}>
             {WHY_AU.map((w) => (
@@ -399,8 +400,8 @@ export default function Home() {
             ))}
           </div>
           <p style={{ marginTop: 20 }}>
-            That is why more people are looking for an AI trading platform Australia can relate to, not one built for
-            somewhere else.
+            That is why an increasing number of people want an AI trading platform that understands Australia, rather
+            than one designed for another market.
           </p>
         </div>
       </section>
@@ -408,13 +409,13 @@ export default function Home() {
       {/* AI vs manual trading */}
       <section className="section section-alt">
         <div className="container">
-          <h2>AI-Assisted Trading vs Doing It All Yourself</h2>
+          <h2>AI-Assisted Trading Compared with Trading Solo</h2>
           <div className="table-wrap" style={{ marginTop: 22 }}>
             <table>
               <thead>
                 <tr>
                   <th></th>
-                  <th>Manual Trading</th>
+                  <th>Trading by Hand</th>
                   <th>Stakemoor Equity AI</th>
                 </tr>
               </thead>
@@ -435,8 +436,8 @@ export default function Home() {
       {/* Safe */}
       <section className="section">
         <div className="container">
-          <h2>Is Stakemoor Equity AI Safe to Use?</h2>
-          <p className="lead">We know trust matters before you sign up. Here is how we protect you:</p>
+          <h2>Can You Use Stakemoor Equity AI with Confidence?</h2>
+          <p className="lead">We understand that trust is essential before you register. Here is how we keep you protected:</p>
           <div style={{ marginTop: 22 }}>
             {SAFETY.map(([title, text]) => (
               <div className="protect-row" key={title}>
@@ -454,8 +455,8 @@ export default function Home() {
             ))}
           </div>
           <p style={{ marginTop: 18 }}>
-            Stakemoor Equity AI is a genuine AI trading platform in Australia that puts honesty first. Trading always
-            carries risk, and we will never promise guaranteed profits.
+            Stakemoor Equity AI is a legitimate AI trading platform in Australia that places honesty above all. Trading
+            always involves risk, and we will never claim that profits are guaranteed.
           </p>
           <a href="#register" className="btn" style={{ marginTop: 6 }}>
             Open My Free Account
@@ -466,7 +467,7 @@ export default function Home() {
       {/* Testimonials */}
       <section className="section section-alt">
         <div className="container">
-          <h2>What Our Users Say</h2>
+          <h2>Hear from Our Users</h2>
           <div className="grid-3" style={{ marginTop: 22 }}>
             {TESTIMONIALS.map((t) => (
               <div className="card" key={t.name}>
@@ -491,7 +492,7 @@ export default function Home() {
       {/* FAQ */}
       <section className="section section-alt">
         <div className="container">
-          <h2>Frequently Asked Questions</h2>
+          <h2>Common Questions, Answered</h2>
           <FaqList items={FAQ} />
           <RiskBox>
             Trading crypto, forex, stocks and commodities involves significant risk and may not suit every investor.
@@ -506,10 +507,10 @@ export default function Home() {
         <div className="container">
           <div className="cta-panel">
             <div>
-              <h2>Ready to Try a Smarter AI Trading Platform in Australia?</h2>
+              <h2>Ready to Explore a Smarter AI Trading Platform in Australia?</h2>
               <p className="lead">
-                Join Stakemoor Equity AI today. Sign up for free, start from AU$250, and let AI do the heavy market
-                research for you.
+                Join Stakemoor Equity AI today. Registration costs nothing, you can begin from AU$250, and the AI can
+                handle the demanding market research on your behalf.
               </p>
             </div>
             <RegistrationForm compact cta="Create My Free Account" />
