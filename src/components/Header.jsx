@@ -1,5 +1,8 @@
+'use client';
+
 import { useState } from 'react';
-import { Link, NavLink } from 'react-router-dom';
+import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 
 function LogoMark() {
   return (
@@ -25,21 +28,27 @@ const NAV = [
 
 export default function Header() {
   const [open, setOpen] = useState(false);
+  const pathname = usePathname();
+  const isActive = (item) => (item.end ? pathname === item.to : pathname.startsWith(item.to));
 
   return (
     <header className="header">
       <div className="container header-inner">
-        <Link to="/" className="brand" onClick={() => setOpen(false)}>
+        <Link href="/" className="brand" onClick={() => setOpen(false)}>
           <LogoMark />
           Stakemoor Equity
         </Link>
         <nav className="nav">
           {NAV.map((item) => (
-            <NavLink key={item.to} to={item.to} end={item.end} className={({ isActive }) => (isActive ? 'active' : '')}>
+            <Link
+              key={item.to}
+              href={item.to}
+              className={isActive(item) ? 'active' : ''}
+            >
               {item.label}
-            </NavLink>
+            </Link>
           ))}
-          <Link to="/" className="btn nav-cta">
+          <Link href="/" className="btn nav-cta">
             Register Free
           </Link>
         </nav>
@@ -49,11 +58,11 @@ export default function Header() {
       </div>
       <div className={`mobile-nav${open ? ' open' : ''}`}>
         {NAV.map((item) => (
-          <Link key={item.to} to={item.to} onClick={() => setOpen(false)}>
+          <Link key={item.to} href={item.to} onClick={() => setOpen(false)}>
             {item.label}
           </Link>
         ))}
-        <Link to="/" className="btn" style={{ marginTop: 14 }} onClick={() => setOpen(false)}>
+        <Link href="/" className="btn" style={{ marginTop: 14 }} onClick={() => setOpen(false)}>
           Register Free
         </Link>
       </div>

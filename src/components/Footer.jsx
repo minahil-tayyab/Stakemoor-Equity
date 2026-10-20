@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import { SITE } from '../config';
 
 const EXPLORE = [
@@ -50,7 +50,7 @@ export default function Footer() {
             <ul>
               {EXPLORE.map((l) => (
                 <li key={l.to}>
-                  <Link to={l.to}>{l.label}</Link>
+                  <Link href={l.to}>{l.label}</Link>
                 </li>
               ))}
             </ul>
@@ -60,7 +60,7 @@ export default function Footer() {
             <ul>
               {MARKETS.map((l) => (
                 <li key={l.to}>
-                  <Link to={l.to}>{l.label}</Link>
+                  <Link href={l.to}>{l.label}</Link>
                 </li>
               ))}
             </ul>
@@ -70,7 +70,7 @@ export default function Footer() {
             <ul>
               {SUPPORT.map((l) => (
                 <li key={l.to}>
-                  <Link to={l.to}>{l.label}</Link>
+                  <Link href={l.to}>{l.label}</Link>
                 </li>
               ))}
             </ul>

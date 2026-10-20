@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/risk-disclosure/layout,_N_T_/risk-disclosure/page,_N_T_/risk-disclosure"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/7e8daad3beb38023b346bffc17cf7a34b272b85eb00300dd94d9ce705df1988b/$/risk-disclosure",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/risk-disclosure/page"
+    },
+    "isFallback": false
+  }
+}

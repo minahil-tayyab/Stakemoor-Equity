@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/ai-stock-trading/layout,_N_T_/ai-stock-trading/page,_N_T_/ai-stock-trading"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/071d040739e3688f328e87c4cc054c059005b673dac2b4ac9f821588af46a8bb/$/ai-stock-trading",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/ai-stock-trading/page"
+    },
+    "isFallback": false
+  }
+}

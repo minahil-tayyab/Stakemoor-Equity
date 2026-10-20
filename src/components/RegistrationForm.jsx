@@ -1,5 +1,7 @@
+'use client';
+
 import { useEffect, useRef, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useRouter } from 'next/navigation';
 import { SITE } from '../config';
 
 const STATUS = { idle: 'idle', loading: 'loading', success: 'success', error: 'error' };
@@ -26,7 +28,7 @@ export default function RegistrationForm({
   cta = 'Create My Free Account',
   note = 'Your data is protected with 256-bit SSL encryption',
 }) {
-  const navigate = useNavigate();
+  const router = useRouter();
   const [fields, setFields] = useState(initialFields);
   const [status, setStatus] = useState(STATUS.idle);
   const [errors, setErrors] = useState({});
@@ -155,7 +157,7 @@ export default function RegistrationForm({
       setStatus(STATUS.success);
       setFields(initialFields);
       iti?.setNumber('');
-      navigate('/thank-you');
+      router.push('/thank-you');
     } catch {
       // Endpoint rate-limits to 3 attempts / 5 min per IP.
       setStatus(STATUS.error);

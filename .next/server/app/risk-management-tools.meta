@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/risk-management-tools/layout,_N_T_/risk-management-tools/page,_N_T_/risk-management-tools"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/ea441d760a83264372390c77fffd1ec919f2683bfd19ebb2a5e792a386464b70/$/risk-management-tools",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/risk-management-tools/page"
+    },
+    "isFallback": false
+  }
+}

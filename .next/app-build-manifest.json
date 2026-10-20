@@ -1,0 +1,229 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/webpack-81a0fd0667fb530f.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-b1e2483a7e02feee.js",
+      "static/chunks/main-app-cdc17ce6779b95c2.js",
+      "static/chunks/app/_not-found/page-d31278e1204f1451.js"
+    ],
+    "/not-found": [
+      "static/chunks/webpack-81a0fd0667fb530f.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-b1e2483a7e02feee.js",
+      "static/chunks/main-app-cdc17ce6779b95c2.js",
+      "static/chunks/app/not-found-d31278e1204f1451.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-81a0fd0667fb530f.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-b1e2483a7e02feee.js",
+      "static/chunks/main-app-cdc17ce6779b95c2.js",
+      "static/css/02eae7688cf9e38e.css",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/app/layout-b27287080febe687.js"
+    ],
+    "/ai-gold-trading/page": [
+      "static/chunks/webpack-81a0fd0667fb530f.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-b1e2483a7e02feee.js",
+      "static/chunks/main-app-cdc17ce6779b95c2.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/340-b3451b970e05a3b9.js",
+      "static/chunks/app/ai-gold-trading/page-45738501880a0f62.js"
+    ],
+    "/about/page": [
+      "static/chunks/webpack-81a0fd0667fb530f.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-b1e2483a7e02feee.js",
+      "static/chunks/main-app-cdc17ce6779b95c2.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/340-b3451b970e05a3b9.js",
+      "static/chunks/app/about/page-698d6a952b6cf101.js"
+    ],
+    "/ai-forex-trading/page": [
+      "static/chunks/webpack-81a0fd0667fb530f.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-b1e2483a7e02feee.js",
+      "static/chunks/main-app-cdc17ce6779b95c2.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/340-b3451b970e05a3b9.js",
+      "static/chunks/app/ai-forex-trading/page-45738501880a0f62.js"
+    ],
+    "/ai-crypto-trading/page": [
+      "static/chunks/webpack-81a0fd0667fb530f.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-b1e2483a7e02feee.js",
+      "static/chunks/main-app-cdc17ce6779b95c2.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/340-b3451b970e05a3b9.js",
+      "static/chunks/app/ai-crypto-trading/page-45738501880a0f62.js"
+    ],
+    "/ai-stock-trading/page": [
+      "static/chunks/webpack-81a0fd0667fb530f.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-b1e2483a7e02feee.js",
+      "static/chunks/main-app-cdc17ce6779b95c2.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/340-b3451b970e05a3b9.js",
+      "static/chunks/app/ai-stock-trading/page-45738501880a0f62.js"
+    ],
+    "/ai-trading-signals/page": [
+      "static/chunks/webpack-81a0fd0667fb530f.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-b1e2483a7e02feee.js",
+      "static/chunks/main-app-cdc17ce6779b95c2.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/340-b3451b970e05a3b9.js",
+      "static/chunks/app/ai-trading-signals/page-f49cef917433bcf8.js"
+    ],
+    "/automated-trading/page": [
+      "static/chunks/webpack-81a0fd0667fb530f.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-b1e2483a7e02feee.js",
+      "static/chunks/main-app-cdc17ce6779b95c2.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/340-b3451b970e05a3b9.js",
+      "static/chunks/app/automated-trading/page-f49cef917433bcf8.js"
+    ],
+    "/ai-trading-for-beginners/page": [
+      "static/chunks/webpack-81a0fd0667fb530f.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-b1e2483a7e02feee.js",
+      "static/chunks/main-app-cdc17ce6779b95c2.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/340-b3451b970e05a3b9.js",
+      "static/chunks/app/ai-trading-for-beginners/page-f49cef917433bcf8.js"
+    ],
+    "/contact/page": [
+      "static/chunks/webpack-81a0fd0667fb530f.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-b1e2483a7e02feee.js",
+      "static/chunks/main-app-cdc17ce6779b95c2.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/340-b3451b970e05a3b9.js",
+      "static/chunks/app/contact/page-f49cef917433bcf8.js"
+    ],
+    "/demo-account/page": [
+      "static/chunks/webpack-81a0fd0667fb530f.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-b1e2483a7e02feee.js",
+      "static/chunks/main-app-cdc17ce6779b95c2.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/340-b3451b970e05a3b9.js",
+      "static/chunks/app/demo-account/page-45738501880a0f62.js"
+    ],
+    "/faq/page": [
+      "static/chunks/webpack-81a0fd0667fb530f.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-b1e2483a7e02feee.js",
+      "static/chunks/main-app-cdc17ce6779b95c2.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/340-b3451b970e05a3b9.js",
+      "static/chunks/app/faq/page-6761e4814c9b127d.js"
+    ],
+    "/features/page": [
+      "static/chunks/webpack-81a0fd0667fb530f.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-b1e2483a7e02feee.js",
+      "static/chunks/main-app-cdc17ce6779b95c2.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/340-b3451b970e05a3b9.js",
+      "static/chunks/app/features/page-45738501880a0f62.js"
+    ],
+    "/how-it-works/page": [
+      "static/chunks/webpack-81a0fd0667fb530f.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-b1e2483a7e02feee.js",
+      "static/chunks/main-app-cdc17ce6779b95c2.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/340-b3451b970e05a3b9.js",
+      "static/chunks/app/how-it-works/page-f49cef917433bcf8.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-81a0fd0667fb530f.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-b1e2483a7e02feee.js",
+      "static/chunks/main-app-cdc17ce6779b95c2.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/340-b3451b970e05a3b9.js",
+      "static/chunks/app/page-0df1e0854b258caa.js"
+    ],
+    "/privacy-policy/page": [
+      "static/chunks/webpack-81a0fd0667fb530f.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-b1e2483a7e02feee.js",
+      "static/chunks/main-app-cdc17ce6779b95c2.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/app/privacy-policy/page-d19c632560f9b246.js"
+    ],
+    "/review/page": [
+      "static/chunks/webpack-81a0fd0667fb530f.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-b1e2483a7e02feee.js",
+      "static/chunks/main-app-cdc17ce6779b95c2.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/app/review/page-a1fe269ddf453d5a.js"
+    ],
+    "/reviews/page": [
+      "static/chunks/webpack-81a0fd0667fb530f.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-b1e2483a7e02feee.js",
+      "static/chunks/main-app-cdc17ce6779b95c2.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/340-b3451b970e05a3b9.js",
+      "static/chunks/app/reviews/page-1b29233b34d5f792.js"
+    ],
+    "/risk-disclosure/page": [
+      "static/chunks/webpack-81a0fd0667fb530f.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-b1e2483a7e02feee.js",
+      "static/chunks/main-app-cdc17ce6779b95c2.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/app/risk-disclosure/page-d19c632560f9b246.js"
+    ],
+    "/risk-management-tools/page": [
+      "static/chunks/webpack-81a0fd0667fb530f.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-b1e2483a7e02feee.js",
+      "static/chunks/main-app-cdc17ce6779b95c2.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/340-b3451b970e05a3b9.js",
+      "static/chunks/app/risk-management-tools/page-f49cef917433bcf8.js"
+    ],
+    "/terms-and-conditions/page": [
+      "static/chunks/webpack-81a0fd0667fb530f.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-b1e2483a7e02feee.js",
+      "static/chunks/main-app-cdc17ce6779b95c2.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/app/terms-and-conditions/page-d19c632560f9b246.js"
+    ],
+    "/thank-you/page": [
+      "static/chunks/webpack-81a0fd0667fb530f.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-b1e2483a7e02feee.js",
+      "static/chunks/main-app-cdc17ce6779b95c2.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/app/thank-you/page-d19c632560f9b246.js"
+    ],
+    "/what-is-ai-trading/page": [
+      "static/chunks/webpack-81a0fd0667fb530f.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-b1e2483a7e02feee.js",
+      "static/chunks/main-app-cdc17ce6779b95c2.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/340-b3451b970e05a3b9.js",
+      "static/chunks/app/what-is-ai-trading/page-f49cef917433bcf8.js"
+    ],
+    "/why-invest/page": [
+      "static/chunks/webpack-81a0fd0667fb530f.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-b1e2483a7e02feee.js",
+      "static/chunks/main-app-cdc17ce6779b95c2.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/340-b3451b970e05a3b9.js",
+      "static/chunks/app/why-invest/page-f49cef917433bcf8.js"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/ai-gold-trading/layout,_N_T_/ai-gold-trading/page,_N_T_/ai-gold-trading"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/817714e3c2d421e35b4ca05f77a9325e60a4608708f3e0180cc10207127196d2/$/ai-gold-trading",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/ai-gold-trading/page"
+    },
+    "isFallback": false
+  }
+}

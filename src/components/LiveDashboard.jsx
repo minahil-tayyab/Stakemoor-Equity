@@ -1,3 +1,5 @@
+'use client';
+
 import { useEffect, useRef, useState } from 'react';
 
 // Simulated live dashboard. Prices random-walk around a base every few
@@ -30,11 +32,25 @@ function smoothPath(pts) {
   return d.join(' ');
 }
 
+// Deterministic seeded PRNG so the server-rendered chart matches the
+// client's first render exactly (avoids hydration mismatches).
+function mulberry32(seed) {
+  let a = seed;
+  return function () {
+    a |= 0;
+    a = (a + 0x6d2b79f5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
 function makeSeries(inst, n = MAX_POINTS) {
+  const rnd = mulberry32(42);
   const pts = [];
   let p = inst.base;
   for (let i = 0; i < n; i++) {
-    p = p * (1 + (Math.random() - 0.5) * 2 * inst.vol * 0.8);
+    p = p * (1 + (rnd() - 0.5) * 2 * inst.vol * 0.8);
     pts.push(p);
   }
   pts[n - 1] = inst.base;

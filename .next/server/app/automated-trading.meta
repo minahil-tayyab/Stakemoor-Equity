@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/automated-trading/layout,_N_T_/automated-trading/page,_N_T_/automated-trading"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/78ffa070f45fb2e58dc7c8d187e92bfb3a15d6d8e0257cfca940a118d635373d/$/automated-trading",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/automated-trading/page"
+    },
+    "isFallback": false
+  }
+}

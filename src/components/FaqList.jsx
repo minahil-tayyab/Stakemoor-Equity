@@ -1,3 +1,5 @@
+'use client';
+
 import { useState } from 'react';
 
 // Accordion: only one question is open at a time.
