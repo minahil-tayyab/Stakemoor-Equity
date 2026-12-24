@@ -57,6 +57,11 @@ export default function RegistrationForm({
           separateDialCode: true,
           placeholderNumberPolicy: 'AGGRESSIVE', // country-specific example placeholder
           placeholderNumberType: 'MOBILE',
+          // Keep the country selector as a dropdown attached to the field on
+          // mobile (flips above/below) instead of the fullscreen popup, and
+          // carry our dark theme wherever the selector gets rendered.
+          countrySelectorMode: 'DROPDOWN',
+          classNames: { countrySelector: 'phone-iti-theme' },
         });
         itiRef.current = iti;
 

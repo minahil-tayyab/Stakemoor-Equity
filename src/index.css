@@ -2285,3 +2285,78 @@ td:first-child {
     flex-wrap: wrap;
   }
 }
+
+/* --------------------------- Mobile UX fixes ----------------------------- */
+
+/* intl-tel-input country selector when it detaches from the form on mobile
+   (the fullscreen popup is disabled via countrySelectorMode: DROPDOWN, but
+   the dropdown can still be re-parented to body when it flips above the
+   field - keep the dark theme there too). */
+.phone-iti-theme .iti__country-list {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.phone-iti-theme .iti__country,
+.phone-iti-theme .iti__country-name,
+.phone-iti-theme .iti__selected-dial-code {
+  color: var(--text);
+}
+
+.phone-iti-theme .iti__dial-code {
+  color: var(--muted);
+}
+
+.phone-iti-theme .iti__search-input {
+  background: var(--bg-soft);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.phone-iti-theme .iti__country.iti__highlight {
+  background-color: var(--accent-soft);
+}
+
+/* Small screens: give the registration form more usable width and keep the
+   submit button text on one line. */
+@media (max-width: 760px) {
+  .cta-panel {
+    padding: 22px 14px;
+  }
+
+  .form-card {
+    padding: 22px 16px;
+  }
+
+  .mission-panel {
+    padding: 40px 20px;
+  }
+
+  .reg-form button[type='submit'] {
+    white-space: nowrap;
+    font-size: 15px;
+    padding: 14px 12px;
+  }
+
+  .flow-step {
+    padding: 18px;
+    gap: 16px;
+  }
+
+  .flow-step h3 {
+    font-size: 16px;
+  }
+
+  .flow-step > div {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 16px;
+  }
+}
