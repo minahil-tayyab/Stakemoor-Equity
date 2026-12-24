@@ -244,7 +244,7 @@ export default function About() {
           <div className="grid-4">
             {TEAM.map((t) => (
               <div className="card" key={t.name}>
-                <img className="team-photo" src={t.photo} alt={t.name} loading="lazy" width="128" height="128" />
+                <img className="team-photo" src={t.photo.src} alt={t.name} loading="lazy" width="128" height="128" />
                 <h3>{t.name}</h3>
                 <p style={{ marginBottom: 0 }}>{t.role}</p>
               </div>

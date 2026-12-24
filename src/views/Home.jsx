@@ -342,7 +342,7 @@ export default function Home() {
             </div>
           </div>
           <div style={{ marginTop: 30 }}>
-            <a href="https://vectorai360.com/" className="btn" target="_blank" rel="noopener noreferrer">
+            <a href="#register" className="btn">
               Start Step 1 Now
             </a>
           </div>
@@ -458,9 +458,14 @@ export default function Home() {
             Stakemoor Equity AI is a legitimate AI trading platform in Australia that places honesty above all. Trading
             always involves risk, and we will never claim that profits are guaranteed.
           </p>
-          <a href="#register" className="btn" style={{ marginTop: 6 }}>
-            Open My Free Account
-          </a>
+          <div className="hero-cta-row" style={{ marginTop: 6 }}>
+            <a href="#register" className="btn">
+              Open My Free Account
+            </a>
+            <a href="https://vectorai360.com/" className="btn btn-outline" target="_blank" rel="noopener noreferrer">
+              Visit VectorAI 360
+            </a>
+          </div>
         </div>
       </section>
 
@@ -472,7 +477,7 @@ export default function Home() {
             {TESTIMONIALS.map((t) => (
               <div className="card" key={t.name}>
                 <div className="t-head">
-                  <img className="tphoto" src={t.photo} alt={t.name} loading="lazy" width="128" height="128" />
+                  <img className="tphoto" src={t.photo.src} alt={t.name} loading="lazy" width="128" height="128" />
                   <div>
                     <div className="tstars" aria-label="5 star rating">
                       ★★★★★

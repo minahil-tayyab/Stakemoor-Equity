@@ -2195,7 +2195,9 @@ td:first-child {
   }
 }
 
-@media (max-width: 760px) {
+/* The nav links + CTA don't fit beside the brand between 761-900px,
+   so switch to the hamburger menu at that point. */
+@media (max-width: 900px) {
   .nav {
     display: none;
   }
@@ -2203,7 +2205,9 @@ td:first-child {
   .nav-toggle {
     display: block;
   }
+}
 
+@media (max-width: 760px) {
   .grid-2,
   .compare,
   .form-row {

@@ -135,7 +135,7 @@ export default function Reviews() {
             {REVIEWS.map((r) => (
               <div className="card" key={r.name}>
                 <div className="t-head">
-                  <img className="tphoto" src={r.photo} alt={r.name} loading="lazy" width="128" height="128" />
+                  <img className="tphoto" src={r.photo.src} alt={r.name} loading="lazy" width="128" height="128" />
                   <div>
                     <div className="tstars" aria-label={`${r.stars} out of 5 rating`}>
                       {'★'.repeat(r.stars)}
