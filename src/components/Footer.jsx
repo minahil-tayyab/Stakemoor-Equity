@@ -46,7 +46,7 @@ export default function Footer() {
             </p>
           </div>
           <div>
-            <h4>Explore</h4>
+            <h2>Explore</h2>
             <ul>
               {EXPLORE.map((l) => (
                 <li key={l.to}>
@@ -56,7 +56,7 @@ export default function Footer() {
             </ul>
           </div>
           <div>
-            <h4>Markets</h4>
+            <h2>Markets</h2>
             <ul>
               {MARKETS.map((l) => (
                 <li key={l.to}>
@@ -66,7 +66,7 @@ export default function Footer() {
             </ul>
           </div>
           <div>
-            <h4>Support</h4>
+            <h2>Support</h2>
             <ul>
               {SUPPORT.map((l) => (
                 <li key={l.to}>

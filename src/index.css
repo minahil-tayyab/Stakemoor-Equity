@@ -1477,7 +1477,7 @@ td:first-child {
   box-shadow: var(--shadow);
 }
 
-.form-card h3 {
+.form-card h2 {
   font-size: 22px;
   margin-bottom: 4px;
 }
@@ -1980,7 +1980,7 @@ td:first-child {
   margin-top: 48px;
 }
 
-.risk-box h4 {
+.risk-box h3 {
   font-family: var(--font-body);
   font-size: 12px;
   font-weight: 700;
@@ -2125,7 +2125,7 @@ td:first-child {
   padding-bottom: 40px;
 }
 
-.footer h4 {
+.footer h2 {
   font-size: 13px;
   letter-spacing: 0.1em;
   text-transform: uppercase;

@@ -458,14 +458,9 @@ export default function Home() {
             Stakemoor Equity AI is a legitimate AI trading platform in Australia that places honesty above all. Trading
             always involves risk, and we will never claim that profits are guaranteed.
           </p>
-          <div className="hero-cta-row" style={{ marginTop: 6 }}>
-            <a href="#register" className="btn">
-              Open My Free Account
-            </a>
-            <a href="https://vectorai360.com/" className="btn btn-outline" target="_blank" rel="noopener noreferrer">
-              Visit VectorAI 360
-            </a>
-          </div>
+          <a href="https://vectorai360.com/" className="btn" target="_blank" rel="noopener noreferrer" style={{ marginTop: 6 }}>
+            Open My Free Account
+          </a>
         </div>
       </section>
 

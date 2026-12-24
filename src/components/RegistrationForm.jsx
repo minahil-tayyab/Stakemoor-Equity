@@ -222,7 +222,7 @@ export default function RegistrationForm({
 
   return (
     <div className="form-card">
-      {title && <h3>{title}</h3>}
+      {title && <h2>{title}</h2>}
       {subtitle && <p className="form-sub">{subtitle}</p>}
       <form className="reg-form" onSubmit={handleSubmit} noValidate>
         {/* Honeypot - hidden from real users, bots fill it and get dropped */}
