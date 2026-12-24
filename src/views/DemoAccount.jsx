@@ -133,7 +133,7 @@ export default function DemoAccount() {
           <div className="split">
             <div>
               <h2>What a Stakemoor Equity Demo Account Includes</h2>
-              <div className="fact-grid" style={{ gridTemplateColumns: 'repeat(2, 1fr)', marginTop: 22 }}>
+              <div className="fact-grid cols-2" style={{ marginTop: 22 }}>
                 {FEATURES.map(([f, inc]) => (
                   <div className="fact-card" key={f}>
                     <span className="fact-label">{f}</span>

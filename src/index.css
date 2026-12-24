@@ -2222,3 +2222,62 @@ td:first-child {
     padding: 68px 0;
   }
 }
+
+/* --------------------------- Campaign fixes ------------------------------ */
+
+/* Let grid columns shrink below their content's minimum width so the
+   .split / .hero-grid / .cta-panel rows never push the page wider than
+   the viewport on small screens. */
+.split > *,
+.hero-grid > *,
+.cta-panel > * {
+  min-width: 0;
+}
+
+/* fact-grid column modifiers (replace per-page inline overrides) */
+.fact-grid.cols-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.fact-grid.cols-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+@media (max-width: 960px) {
+  .fact-grid,
+  .fact-grid.cols-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 760px) {
+  .fact-grid,
+  .fact-grid.cols-2,
+  .fact-grid.cols-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .signal-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .protect-row {
+    flex-wrap: wrap;
+  }
+
+  .protect-row > div {
+    min-width: 0;
+  }
+
+  .protect-note {
+    margin-left: 0;
+    text-align: left;
+  }
+
+  .live-stats,
+  .live-price-row,
+  .live-tabs,
+  .chart-head {
+    flex-wrap: wrap;
+  }
+}

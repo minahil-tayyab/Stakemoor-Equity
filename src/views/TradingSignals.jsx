@@ -259,7 +259,7 @@ export default function TradingSignals() {
       <section className="section">
         <div className="container">
           <h2>Making Sense of a Trading Signal</h2>
-          <div className="fact-grid" style={{ gridTemplateColumns: 'repeat(3, 1fr)', marginTop: 22 }}>
+          <div className="fact-grid cols-3" style={{ marginTop: 22 }}>
             {READ_FIELDS.map(([t, w]) => (
               <div className="fact-card" key={t}>
                 <span className="fact-label">{t}</span>

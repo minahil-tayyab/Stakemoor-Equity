@@ -17,8 +17,9 @@ const TOPICS = ['New account', 'Existing account', 'Deposits and withdrawals', '
  * - required first/last name, email, valid international phone, consent
  * - honeypot "website" field: bots that fill it get silently dropped
  * - phone auto-detected via ipwho.is (ipapi.co fallback), validated with libphonenumber
- * - POSTs JSON {firstName, lastName, email, phone, country, bestTime, topic, offerName, domain}
- *   to SITE.endpoint with the phone in full international format
+ * - POSTs JSON {firstName, lastName, email, phone, country, bestTime, topic, offerName,
+ *   custom1, custom2, custom3} to SITE.endpoint with the phone in full international format;
+ *   the custom* campaign fields are read from window.location at submit time
  */
 export default function RegistrationForm({
   title = 'Create Your Free Account',
@@ -150,7 +151,11 @@ export default function RegistrationForm({
           bestTime: fields.bestTime || '',
           topic: fields.topic || '',
           offerName: SITE.offerName,
-          domain: SITE.domain,
+          // Campaign fields - read at submit time so they always reflect the
+          // page the visitor actually submitted from.
+          custom1: window.location.hostname,
+          custom2: window.location.href,
+          custom3: 'a',
         }),
       });
       if (!res.ok) throw new Error(`Request failed (${res.status})`);

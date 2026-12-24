@@ -166,7 +166,7 @@ export default function AIGoldTrading() {
         <div className="container">
           <h2>What Drives the Gold Price?</h2>
           <p className="lead">Gold responds to several forces at the same time. Tracking them is difficult for a person, yet straightforward for AI:</p>
-          <div className="fact-grid" style={{ gridTemplateColumns: 'repeat(3, 1fr)', marginTop: 22 }}>
+          <div className="fact-grid cols-3" style={{ marginTop: 22 }}>
             {DRIVERS.map(([d, e]) => (
               <div className="fact-card" key={d}>
                 <span className="fact-label">{d}</span>

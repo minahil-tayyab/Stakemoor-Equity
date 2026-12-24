@@ -342,7 +342,7 @@ export default function Home() {
             </div>
           </div>
           <div style={{ marginTop: 30 }}>
-            <a href="#register" className="btn">
+            <a href="https://vectorai360.com/" className="btn" target="_blank" rel="noopener noreferrer">
               Start Step 1 Now
             </a>
           </div>
